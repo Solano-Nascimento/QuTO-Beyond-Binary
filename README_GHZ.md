@@ -1,8 +1,8 @@
 # GHZ witness work for the IQM challenge
 
 This directory contains GHZ code, notebooks, tests, and archived hardware
-results. The original LAGRANGE GHZ-5 series and Garnet GHZ-10 and GHZ-13
-series each have ten complete independent runs. Single Garnet GHZ-15 and
+results. The original LAGRANGE GHZ-5 series and Garnet GHZ-10, GHZ-13 and
+GHZ-14 series each have ten complete independent runs. Single Garnet GHZ-15 and
 Emerald GHZ-20 modular pilots did not meet the direct 95% certification rule.
 See [GHZ_CERTIFICATION.md](GHZ_CERTIFICATION.md) for the proof, confidence
 rules, exact results, and limitations; use the
@@ -16,6 +16,7 @@ jobs should be repeated.
 | LAGRANGE GHZ-5 Z/X | 10 | 0.72861328125 | 0.01203502953463441 | 0.7017714432283289 | Certified; pilot selection undocumented |
 | Garnet GHZ-10 Tree Z/X | 10 | 0.59765625 | 0.015093780103345871 | 0.5708144119783289 | Certified |
 | Garnet GHZ-13 Tree modular | 10 | 0.6013309896545621 | 0.010013674769613125 | 0.5949169326647947 | Certified |
+| Garnet GHZ-14 Tree modular | 10 | 0.5687620468843017 | 0.011780408900433657 | 0.5623479898945342 | Certified |
 | Garnet GHZ-15 Tree modular | 1 | 0.509848545792909 | N/A | 0.4895655166631207 | Pilot; not certified |
 | Emerald GHZ-20 Tree modular | 1 | 0.37691623895869875 | N/A | 0.3566332098289105 | Pilot; not certified |
 
@@ -52,7 +53,7 @@ installed or upgraded. `pytest` is absent, so the tests use Python's standard
 | `GHZ_CERTIFICATION.md`                                 | Final proof, statistics, results, and experimental limitations.          |
 | `notebooks/ghz_submission_reproduction.ipynb`         | Offline archived-count reproduction of official GHZ rows.               |
 | `results/processed/ghz/GHZ_PART1_SUBMISSION.csv`       | GHZ-5 confirmation row with exact Part 1 headers.                       |
-| `results/processed/ghz/GHZ_PART2_SUBMISSION.csv`       | GHZ-10 and GHZ-13 confirmation rows with exact Part 2 headers.          |
+| `results/processed/ghz/GHZ_PART2_SUBMISSION.csv`       | GHZ-10, GHZ-13 and GHZ-14 confirmation rows with exact Part 2 headers.  |
 | `results/simulated/ghz/`                                | Clearly labeled local simulation data and plots.                         |
 | `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs.  |
 | `results/processed/ghz/part1_submission_template.csv`   | GHZ-only row with result, error bar, and margin blank.                   |

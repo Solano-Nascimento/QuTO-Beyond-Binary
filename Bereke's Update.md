@@ -43,3 +43,11 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Created [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) from `feature/bereke-ghz` into `feature/ghz` using the prepared integration description. The GHZ reconciliation commit `930deac` is included.
 - Refreshed the read-only base reference to `6388f2c`. Reviewed all 360 PR paths through GitHub's paginated file API: no unrelated paths. GitHub reports the PR as `MERGEABLE` / `CLEAN`.
 - Preserved existing local edits. No merge, rebase, QPU job, or experimental-record change was made.
+
+## 12 December 2026 — GHZ-14 Garnet confirmation audit
+
+- Fetched `origin/feature/ghz` at `83529ee` and read Bekzhan's existing GHZ-14 pilot and nine follow-up archives without copying or modifying raw data.
+- Recomputed ten complete `k=14` modular runs: 20 unique job IDs, 81,920 shots, mean score `0.5687620468843017`, sample SD `0.011780408900433657`, standardized margin `5.836983033905589`, pooled direct 95% lower `0.5623479898945342`; all ten runs certify. Nine-follow-up-only values are retained in the derived validation JSON.
+- Checked fixed layout, direct wiring, 13 CZ gates, depth 11/12, common preparation and circuit hashes, and matching manifest calibration. Per-job result calibration and submitted QPY are absent from this archive; this limitation is documented.
+- Updated the GHZ-only Part 2 CSV, offline submission notebook, proof, README, reconciliation report and prepared PR #5 description. The notebook executed six code cells without errors; focused archive/CSV/syntax checks passed.
+- No QPU jobs, optimizer changes, raw-data edits, merge or rebase.
