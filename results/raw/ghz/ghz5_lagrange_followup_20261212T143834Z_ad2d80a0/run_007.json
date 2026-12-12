@@ -1,0 +1,121 @@
+{
+  "data_origin": "hardware",
+  "experiment_id": "ghz5_lagrange_followup_20261212T143834Z_ad2d80a0",
+  "fidelity_lower_bound": 0.734375,
+  "hardware_backend": "Links Foundation Spark at Polito",
+  "job_ids": [
+    "01a26ab1-2eeb-7203-b077-a051bf223854"
+  ],
+  "n_qubits": 5,
+  "p_x": 0.90234375,
+  "p_z": 0.83203125,
+  "physical_qubit_mapping": [
+    {
+      "final": "QB3",
+      "initial": "QB3",
+      "logical": 0
+    },
+    {
+      "final": "QB1",
+      "initial": "QB1",
+      "logical": 1
+    },
+    {
+      "final": "QB2",
+      "initial": "QB2",
+      "logical": 2
+    },
+    {
+      "final": "QB4",
+      "initial": "QB4",
+      "logical": 3
+    },
+    {
+      "final": "QB5",
+      "initial": "QB5",
+      "logical": 4
+    }
+  ],
+  "run_id": 7,
+  "settings": {
+    "X": {
+      "circuit_depth": 7,
+      "measurement_basis": "X",
+      "raw_counts": {
+        "00000": 55,
+        "00001": 23,
+        "00010": 5,
+        "00011": 65,
+        "00100": 6,
+        "00101": 50,
+        "00110": 49,
+        "00111": 7,
+        "01000": 2,
+        "01001": 79,
+        "01010": 66,
+        "01011": 12,
+        "01100": 58,
+        "01101": 7,
+        "01110": 3,
+        "01111": 54,
+        "10000": 6,
+        "10001": 56,
+        "10010": 48,
+        "10011": 5,
+        "10100": 48,
+        "10101": 9,
+        "10110": 2,
+        "10111": 57,
+        "11000": 60,
+        "11001": 5,
+        "11010": 3,
+        "11011": 62,
+        "11100": 3,
+        "11101": 59,
+        "11110": 58,
+        "11111": 2
+      },
+      "requested_shots": 1024,
+      "returned_shots": 1024,
+      "swap_operations": 0,
+      "two_qubit_gate_count": 4
+    },
+    "Z": {
+      "circuit_depth": 7,
+      "measurement_basis": "Z",
+      "raw_counts": {
+        "00000": 503,
+        "00001": 1,
+        "00010": 3,
+        "00011": 2,
+        "00100": 9,
+        "00101": 2,
+        "00111": 9,
+        "01000": 9,
+        "01010": 1,
+        "01011": 4,
+        "01101": 3,
+        "01110": 1,
+        "01111": 12,
+        "10000": 8,
+        "10001": 2,
+        "10010": 1,
+        "10011": 2,
+        "10101": 4,
+        "10110": 1,
+        "10111": 39,
+        "11011": 32,
+        "11101": 20,
+        "11110": 7,
+        "11111": 349
+      },
+      "requested_shots": 1024,
+      "returned_shots": 1024,
+      "swap_operations": 0,
+      "two_qubit_gate_count": 4
+    }
+  },
+  "standard_error": 0.014917571560710574,
+  "status": "completed",
+  "timestamp_utc": "2026-12-12T14:38:48+00:00"
+}

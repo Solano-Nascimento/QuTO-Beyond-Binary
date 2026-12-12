@@ -1,0 +1,87 @@
+{
+  "experiment_id": "ghz5_lagrange_followup_20261212T143834Z_ad2d80a0",
+  "run_id": 6,
+  "job_id": "01a26ab1-26cb-7630-89de-0521d9978c94",
+  "backend": "Links Foundation Spark at Polito",
+  "calibration_set_id": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "result_calibration_set_ids": [
+    "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+    "78ca3e2f-e0df-4052-97f9-9072f9c10c58"
+  ],
+  "native_circuit_sha256": "14143f3a61080a5eb0e1de15d8432a850554471b6b93a72ee4368fac06f8961c",
+  "qpu_execution_seconds": 0.87851,
+  "job_parameters": {
+    "max_circuit_duration_over_t2": null,
+    "heralding_mode": "none",
+    "move_gate_validation": "strict",
+    "move_gate_frame_tracking": "full",
+    "active_reset_cycles": null,
+    "dd_mode": "disabled",
+    "dd_strategy": null,
+    "shots": 1024,
+    "calibration_set_id": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+    "qubit_mapping": null
+  },
+  "timeline": [
+    {
+      "source": "iqm-server",
+      "status": "created",
+      "timestamp": "2026-12-12T14:38:44.438248Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "received",
+      "timestamp": "2026-12-12T14:38:44.484643Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_started",
+      "timestamp": "2026-12-12T14:38:44.516977Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_ended",
+      "timestamp": "2026-12-12T14:38:44.518255Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_started",
+      "timestamp": "2026-12-12T14:38:44.543369Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_ended",
+      "timestamp": "2026-12-12T14:38:44.575102Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_started",
+      "timestamp": "2026-12-12T14:38:44.642497Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_ended",
+      "timestamp": "2026-12-12T14:38:45.521007Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_started",
+      "timestamp": "2026-12-12T14:38:45.522295Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_ended",
+      "timestamp": "2026-12-12T14:38:45.535451Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "ready",
+      "timestamp": "2026-12-12T14:38:45.539625Z"
+    },
+    {
+      "source": "iqm-server",
+      "status": "completed",
+      "timestamp": "2026-12-12T14:38:45.586352Z"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "experiment_id": "ghz5_lagrange_10runs_20261212T143834Z_ad2d80a0",
+    "data_origin": "hardware",
+    "independent_runs": 10,
+    "mean_fidelity_lower_bound": 0.72861328125,
+    "sample_standard_deviation_ddof1": 0.01203502953463441,
+    "standard_error_of_mean": 0.003805810503684104,
+    "entanglement_threshold": 0.5,
+    "margin": 18.995656021623933,
+    "margin_note": null
+  },
+  "pooled_confidence_bound": {
+    "alpha": 0.05,
+    "pooled_fidelity_lower_bound_estimate": 0.7286132812499999,
+    "one_sided_fidelity_lower_bound": 0.7017714432283289,
+    "total_z_shots": 10240,
+    "total_x_shots": 10240
+  },
+  "total_qpu_execution_seconds": 8.737676,
+  "total_shots_per_basis": 10240,
+  "calibration_set_id": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "calibration_set_snapshot": "results/raw/ghz/calibration_sets/78ca3e2f-e0df-4052-97f9-9072f9c10c58_calibration_set.json",
+  "quality_metric_snapshot": "results/raw/ghz/calibration_sets/78ca3e2f-e0df-4052-97f9-9072f9c10c58_quality_metric_set.json",
+  "run_manifest": "results/processed/ghz/ghz5_lagrange_10runs_20261212T143834Z_ad2d80a0_run_manifest.json"
+}
