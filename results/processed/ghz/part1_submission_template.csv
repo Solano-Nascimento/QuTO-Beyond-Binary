@@ -1,0 +1,2 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),Error bar (of different runs for your result),Margin,Raw / processed,optimizations
+GHZ-5,Two-setting stabilizer witness,,0.5,,,Raw,Star-topology-aware mapping

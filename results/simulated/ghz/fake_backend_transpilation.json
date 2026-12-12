@@ -1,0 +1,167 @@
+{
+  "data_origin": "simulated",
+  "backend_topology": {
+    "backend": "IQMFakeAdonisBackend",
+    "index_to_name": [
+      "QB1",
+      "QB2",
+      "QB3",
+      "QB4",
+      "QB5"
+    ],
+    "couplings": [
+      [
+        "QB1",
+        "QB3"
+      ],
+      [
+        "QB2",
+        "QB3"
+      ],
+      [
+        "QB3",
+        "QB4"
+      ],
+      [
+        "QB3",
+        "QB5"
+      ]
+    ]
+  },
+  "default": {
+    "Z": {
+      "depth": 7,
+      "total_gate_count": 13,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 1,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 2,
+          "initial": "QB2",
+          "final": "QB2"
+        },
+        {
+          "logical": 3,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 4,
+          "initial": "QB5",
+          "final": "QB5"
+        }
+      ]
+    },
+    "X": {
+      "depth": 7,
+      "total_gate_count": 10,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 1,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 2,
+          "initial": "QB2",
+          "final": "QB2"
+        },
+        {
+          "logical": 3,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 4,
+          "initial": "QB5",
+          "final": "QB5"
+        }
+      ]
+    }
+  },
+  "star_mapping": {
+    "Z": {
+      "depth": 7,
+      "total_gate_count": 13,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 1,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 2,
+          "initial": "QB2",
+          "final": "QB2"
+        },
+        {
+          "logical": 3,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 4,
+          "initial": "QB5",
+          "final": "QB5"
+        }
+      ]
+    },
+    "X": {
+      "depth": 7,
+      "total_gate_count": 10,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 1,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 2,
+          "initial": "QB2",
+          "final": "QB2"
+        },
+        {
+          "logical": 3,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 4,
+          "initial": "QB5",
+          "final": "QB5"
+        }
+      ]
+    }
+  }
+}
