@@ -55,3 +55,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 2026-12-13 · LAGRANGE GHZ-5 tomography
 - Prepared a 243-setting offline cross-check from the verified native star prefix. Documented the root phase frame, fresh-count requirement, reconstruction, uncertainty and resource estimates in `results/processed/ghz/GHZ5_TOMOGRAPHY.md`.
 - Both focused tests and all three notebook code cells passed. Ideal, white-noise and separable results are synthetic. No QPU use or changes to certified records.
+
+## 2026-12-13 · LAGRANGE live tomography preflight
+- Authenticated read-only. Validated one local 243-circuit IQM definition against the archived star preparation and wiring. Frozen manifest and calibration guards in ghz5_lagrange_tomography_manifest.json and src/ghz5_live_preflight.py. Rebuild with prepare(backend) and check_default(backend) at each poll. Compare only a complete matched return via compare(counts, returned_calibration).
+- Provider policy limits concurrent shots to 2.5 million. No 20-circuit cap found. Plan 248,832 shots, about 102–105 execution seconds. Hold for Cluster-5, queue and budget. No jobs submitted.
