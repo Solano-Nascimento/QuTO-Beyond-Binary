@@ -1,0 +1,38 @@
+[
+  {
+    "n": 5,
+    "version": "naive",
+    "cz": 4,
+    "depth": 7,
+    "population": 0.9205,
+    "mean": 0.91275,
+    "std": 0.008548066708001564
+  },
+  {
+    "n": 5,
+    "version": "optimized",
+    "cz": 4,
+    "depth": 7,
+    "population": 0.88825,
+    "mean": 0.8905000000000001,
+    "std": 0.00684348838921593
+  },
+  {
+    "n": 10,
+    "version": "naive",
+    "cz": 15,
+    "depth": 24,
+    "population": 0.63975,
+    "mean": 0.6405000000000001,
+    "std": 0.008647414514048572
+  },
+  {
+    "n": 10,
+    "version": "optimized",
+    "cz": 9,
+    "depth": 9,
+    "population": 0.798,
+    "mean": 0.7988000000000001,
+    "std": 0.0063429751168779976
+  }
+]
