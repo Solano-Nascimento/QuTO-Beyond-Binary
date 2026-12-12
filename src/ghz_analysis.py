@@ -29,6 +29,38 @@ def load_run_records(experiment_dir: str | Path) -> list[dict[str, Any]]:
     return [json.loads(path.read_text(encoding="utf-8")) for path in paths]
 
 
+def summarize_single_run(record: dict[str, Any], alpha: float = 0.05) -> dict[str, Any]:
+    """Report one complete pilot job without inventing across-run statistics.
+
+    The confidence bound assumes independent shots and trusted measurements.
+    Raw Z and X counts are retained in the returned report.
+    """
+    if record["status"] != "completed":
+        raise ValueError(f"pilot run is not complete: {record['status']}")
+    n_qubits = record["n_qubits"]
+    z_counts = record["settings"]["Z"]["raw_counts"]
+    x_counts = record["settings"]["X"]["raw_counts"]
+    estimate = estimate_witness(z_counts, x_counts, n_qubits)
+    return {
+        "experiment_id": record["experiment_id"],
+        "run_id": record["run_id"],
+        "data_origin": record["data_origin"],
+        "hardware_backend": record["hardware_backend"],
+        "job_ids": record["job_ids"],
+        "n_qubits": n_qubits,
+        "p_z": estimate.p_z,
+        "p_x": estimate.p_x,
+        "fidelity_lower_bound": estimate.fidelity_lower_bound,
+        "one_sided_confidence_level": 1 - alpha,
+        "one_sided_confidence_lower_bound": hoeffding_fidelity_lower_bound(estimate, alpha),
+        "shot_standard_error": estimate.standard_error,
+        "entanglement_threshold": GME_THRESHOLD,
+        "sample_standard_deviation_ddof1": "N/A",
+        "margin": "N/A",
+        "raw_counts": {"Z": dict(z_counts), "X": dict(x_counts)},
+    }
+
+
 def summarize_runs(records: Sequence[dict[str, Any]]) -> dict[str, Any]:
     """Summarize a completed independent run set with sample SD (ddof=1).
 

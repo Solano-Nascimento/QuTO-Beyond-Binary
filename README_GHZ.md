@@ -32,11 +32,12 @@ installed or upgraded. `pytest` is absent, so the tests use Python's standard
 | `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs. |
 | `results/processed/ghz/part1_submission_template.csv` | GHZ-only row with result, error bar, and margin blank. |
 
-The root `.gitignore` excludes `tokens.json` and `.env` files. The existing
-`tokens.json` is used only through the IQM client's `IQM_TOKENS_FILE` mechanism;
-its contents are never printed or saved by this work. Do not run the local
-`хакатон/user login/__main__.py` helper in a shared output stream: that helper
-prints the access token after login.
+The root `.gitignore` excludes `tokens.json` and `.env` files. The pilot notebook
+points to the existing external `~/Desktop/untitled folder/tokens.json`; it is
+used through the IQM client's `IQM_TOKENS_FILE` mechanism and is never copied
+into this repository. Its contents are never printed or saved by this work.
+Do not run the local `хакатон/user login/__main__.py` helper in a shared output
+stream: that helper prints the access token after login.
 
 ## Witness and interpretation
 
@@ -210,32 +211,40 @@ describes the five-qubit star with QB3 in the center and CZ as the native
 two-qubit gate. The [IQM Client 37 Qiskit guide](https://docs.iqm.tech/iqm-client/user_guide_qiskit.html)
 documents `IQMProvider`, `transpile`, and batched `backend.run` calls.
 
-1. Open `notebooks/ghz_lagrange.ipynb` in the `lagrange` kernel. Keep
-   `EXECUTE_QPU=False`. Set `CONNECT_BACKEND=True` and run the first two code
-   cells. The first is a read-only metadata request. The topology check reads
+1. Open the `QuTO-Beyond-Binary` checkout in VS Code and select the `lagrange`
+   kernel for `notebooks/ghz_lagrange.ipynb`. The configured
+   `TOKEN_FILE` points to the external file above; the setup cell reports whether
+   it is present without displaying its contents. Keep `EXECUTE_QPU=False`.
+   Set `CONNECT_BACKEND=True` and run the first two code cells. The backend
+   connection is a read-only metadata request. The topology check reads
    the real index-to-name mapping and coupling graph, then requires the
    documented QB3-centered star. Inspect both default and explicit-layout
    transpilation reports, including gate depth, total gates, two-qubit gates,
    SWAPs, and initial/final physical mappings. If topology differs, stop and
    revisit the mapping.
 2. Obtain explicit approval to consume QPU resources. Set a fresh
-   `EXPERIMENT_ID`, then set `EXECUTE_QPU=True` and run the gated cell. Defaults
-   are 10 independent jobs, each batching one Z and one X circuit with 1024
-   shots each: 20 circuit executions and 20,480 requested shots. IQM heralding
-   is explicitly disabled, and no post-selection or readout mitigation is
-   applied.
+   `EXPERIMENT_ID`, then set `EXECUTE_QPU=True` and run the gated cell. The
+   configured pilot default is **one job** containing Z and X circuits with
+   1024 shots each: two circuit executions and 2048 requested shots. For the
+   full challenge experiment, set `INDEPENDENT_RUNS` to at least 10 before
+   execution (10 jobs, 20 circuit executions, and 20,480 requested shots at
+   the default shot count). IQM heralding is explicitly disabled, and no
+   post-selection or readout mitigation is applied.
 3. Check every `results/raw/ghz/<experiment_id>/run_XXX.json` and matching CSV.
    Each job is persisted before the next submission. A failed or short-shot
    run is recorded with its status and stops the sequence; it is never silently
    replaced. The raw counts retain every returned outcome. Use a new
    experiment identifier for a new attempt; the runner refuses to overwrite an
    existing experiment directory.
-4. When all runs are complete, the notebook plots histograms and run witnesses,
-   calculates the mean, sample SD (`ddof=1`), threshold, margin, and a
-   conservative one-sided pooled bound, then writes a new GHZ-only Part 1 CSV
-   in `results/processed/ghz/`. It does not modify the shared team table.
-   Review statistical uncertainty before describing the hardware result as a
-   GME certification.
+4. After one pilot job, the notebook reports $P_Z$, $P_X$, the fidelity lower
+   bound, a one-sided 95% confidence lower bound, every raw count, and a Z/X
+   histogram. It marks across-run standard deviation and margin as **N/A** and
+   saves a separate pilot summary. After at least 10 completed runs, it also
+   plots run witnesses, calculates the mean, sample SD (`ddof=1`), margin, and
+   pooled bound, then writes a new GHZ-only Part 1 CSV in
+   `results/processed/ghz/`. It does not modify the shared team table. Review
+   statistical uncertainty before describing a hardware result as GME
+   certification.
 
 The live backend indexing and connectivity were confirmed in a read-only
 request. The pilot notebook repeats that check before execution, since backend
