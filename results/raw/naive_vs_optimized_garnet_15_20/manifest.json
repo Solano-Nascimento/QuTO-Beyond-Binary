@@ -1,0 +1,42 @@
+{
+  "backend": "garnet",
+  "shots": 2000,
+  "plan": [
+    {
+      "n": 15,
+      "version": "naive",
+      "cz": 29,
+      "depth": 41
+    },
+    {
+      "n": 15,
+      "version": "optimized",
+      "cz": 14,
+      "depth": 11
+    },
+    {
+      "n": 20,
+      "version": "naive",
+      "cz": 49,
+      "depth": 65
+    },
+    {
+      "n": 20,
+      "version": "optimized",
+      "cz": 19,
+      "depth": 15
+    }
+  ],
+  "job_ids": [
+    "01a26b40-2a2d-71b6-9399-538e86c29bd7",
+    "01a26b40-2b76-7156-b26e-13ac5b911fa7",
+    "01a26b40-2cfa-779e-9d51-c377b5531c09",
+    "01a26b40-2ea6-74f4-923f-922f313d2363",
+    "01a26b40-3037-73fa-88b9-ed100e616378",
+    "01a26b40-33f4-7523-aa7f-de920d6194b3",
+    "01a26b40-351a-742c-bc3b-9d54e352a897",
+    "01a26b40-36c0-71c6-95a5-dbffe4a9ae50",
+    "01a26b40-380b-702a-92bd-0a612bcf0726",
+    "01a26b40-3943-7655-9cb9-b2fe5fbf8553"
+  ]
+}
