@@ -23,6 +23,144 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 - [ ] Reconcile [GHZ evidence](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) before export. Note missing per-job calibration responses and submitted circuit files for GHZ-14.
 - [ ] Finalize the GHZ proof, limitations and submission notebook.
 
+Current confirmed results
+
+State
+
+Backend
+
+Runs
+
+Mean score
+
+95% lower bound
+
+GHZ-5
+
+LAGRANGE
+
+10
+
+0.72861
+
+0.70177
+
+Cluster-5
+
+LAGRANGE
+
+10
+
+0.58359
+
+0.57150
+
+GHZ-10
+
+Garnet
+
+10
+
+0.59766
+
+0.57081
+
+GHZ-13
+
+Garnet
+
+10
+
+0.60133
+
+0.59492
+
+GHZ-14
+
+Garnet
+
+10
+
+0.56876
+
+0.56235
+
+Cluster-20
+
+Emerald
+
+10
+
+0.54641
+
+0.53786
+
+All results are raw, without post-selection or readout mitigation.
+
+Team record: 20 genuinely entangled qubits.
+
+GHZ record: 14 genuinely entangled qubits.
+
+Total confirmation data: 60 repetitions and 327,680 shots.
+
+What I am currently working on — Bereke
+
+GHZ-5 full quantum state tomography on LAGRANGE to cross-check our original witness and target Level 4 in Part 1.
+
+The tomography implementation and live preflight are complete: 243 measurement settings, 512 shots per setting, 124,416 total shots, planned as one QPU job.
+
+Cluster-5 results have been independently reproduced from the GitHub archives. All ten individual lower confidence bounds exceed 0.5.
+
+GHZ reconciliation, mathematical proofs, submission CSVs and reproducible notebooks are ready in PR #5.
+
+The next step is tomography execution after checking the remaining project budget, queue and calibration.
+
+Parallel work
+
+Bekzhan:
+
+Garnet readout calibration and readout-aware GHZ-15 layout selection.
+
+Compare the optimized layout against the previous GHZ-15 configuration.
+
+Prepare the next GHZ-15 raw certification pilot.
+
+Investigate the dominant hardware error source experimentally.
+
+Solano:
+
+Finalize Cluster-5 and Cluster-20 certification documentation.
+
+Investigate larger cluster states and potential improvements through readout mitigation.
+
+Continue mathematical validation of the certification methods.
+
+Remaining priorities
+
+Complete GHZ-5 tomography for Part 1.
+
+Attempt raw GHZ-15 certification using the improved layout.
+
+Experimentally identify the main limiting error source.
+
+Investigate additional orthogonal states for the flexibility criterion.
+
+Consider a properly calibrated GHZ-20 mitigation experiment if resources permit.
+
+Merge PR #5 and consolidate all experimental evidence.
+
+Assemble the final Part 1 and Part 2 submission tables.
+
+Prepare a unified README, final presentation and Google Form submission.
+
+Submission readiness
+
+We now have experimental evidence for two qualitatively distinct five-qubit states on LAGRANGE and a confirmed 20-qubit cluster state on Resonance.
+
+Our immediate priority is to secure the existing results, complete the additional scoring requirements and ensure that all claims are mathematically justified, statistically reproducible and accessible to the judges.
+
+We should avoid unnecessary repeated experiments and coordinate all new QPU submissions to prevent duplication and wasted resources.
+
 ## Solano · Cluster states and readout research
 
 - [x] Audit the ten GHZ-5 jobs and implement the modular GHZ estimator. [Audit](STAGE_0.md) · [Derivation and validation](STAGE_1.md)
