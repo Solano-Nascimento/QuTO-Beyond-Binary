@@ -65,6 +65,15 @@ These three commands run offline. Test counts depend on the branches present. Av
 - [ ] Safer raw path above GHZ-13: GHZ-14/15 on Garnet or GHZ-15/16 on Emerald.
 - [ ] Emerald limits (circuits per job, shots) and credit cost — checking on Resonance.
 
+- [x] GHZ-14 Garnet, modular witness k = 14, raw: 10 independent repetitions (pilot + 9),
+  mean 0.5688, SD 0.0118, margin 5.83, all single-run lower bounds > 0.5 (min 0.5300).
+  Layout QB2-QB11, QB13, QB14, QB15, QB19, root QB4; 13 CZ, 0 routing, depth 11/12.
+  Data: results/raw/ghz14_garnet_modular_pilot_20261213-024606 and
+  results/raw/ghz14_garnet_modular_9reps_20261213-030301.
+  Pending: official pooled bound and certification by Bereke.
+- [x] GHZ-15 Garnet modular pilot: score 0.5098, single-run lower 0.4896 - inconclusive, kept
+  (results/raw/ghz15_garnet_modular_pilot_20261213-022850).
+
 ## Joint review before hardware
 
 Agree on the target, witness, threshold, layout, allocation and confidence rule in advance. For confirmation plan at least ten independent runs and request explicit authorization for the budget. The ten LAGRANGE records support only the original Z/X analysis. The modular study is synthetic. For the second state family, Solano will compare the full cluster stabilizer expansion with a two-setting graph witness. Keep state-specific scoring separate even when measurement storage is shared.
