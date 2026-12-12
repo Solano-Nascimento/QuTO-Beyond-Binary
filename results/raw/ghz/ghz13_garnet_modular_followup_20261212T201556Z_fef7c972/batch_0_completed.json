@@ -1,0 +1,77 @@
+{
+  "job_id": "01a26be5-dec1-773b-a13d-259e66ca7629",
+  "status": "completed",
+  "settings": [
+    "Z"
+  ],
+  "requested_shots_per_circuit": 2732,
+  "returned_shots": {
+    "Z": 2732
+  },
+  "result_calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "heralding_mode": "none",
+  "qpu_execution_seconds": 1.056244,
+  "credits_if_available": {},
+  "timeline": [
+    {
+      "status": "created",
+      "source": "iqm-server",
+      "timestamp": "2026-12-12 20:15:56.609505+00:00"
+    },
+    {
+      "status": "received",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.721151+00:00"
+    },
+    {
+      "status": "validation_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.740640+00:00"
+    },
+    {
+      "status": "validation_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.742154+00:00"
+    },
+    {
+      "status": "compilation_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.756892+00:00"
+    },
+    {
+      "status": "compilation_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.812354+00:00"
+    },
+    {
+      "status": "execution_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:56.899199+00:00"
+    },
+    {
+      "status": "execution_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:57.955443+00:00"
+    },
+    {
+      "status": "post_processing_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:57.957490+00:00"
+    },
+    {
+      "status": "post_processing_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:57.981330+00:00"
+    },
+    {
+      "status": "ready",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:15:57.983592+00:00"
+    },
+    {
+      "status": "completed",
+      "source": "iqm-server",
+      "timestamp": "2026-12-12 20:15:58.247527+00:00"
+    }
+  ]
+}

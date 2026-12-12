@@ -1,0 +1,57 @@
+{
+  "experiment_id": "ghz13_garnet_modular_followup_20261212T201556Z_fef7c972",
+  "data_origin": "hardware",
+  "job_ids": [
+    "01a26be5-dec1-773b-a13d-259e66ca7629",
+    "01a26be5-ea66-768a-8a19-0c98f1459e00"
+  ],
+  "n_qubits": 13,
+  "topology": "tree",
+  "k": 13,
+  "shots": {
+    "Z": 2732,
+    "E0": 420,
+    "E1": 420,
+    "E2": 420,
+    "E3": 420,
+    "E4": 420,
+    "E5": 420,
+    "E6": 420,
+    "E7": 420,
+    "E8": 420,
+    "E9": 420,
+    "E10": 420,
+    "E11": 420,
+    "E12": 420
+  },
+  "total_returned_shots": 8192,
+  "p_z": 0.6650805270863837,
+  "coherence_filter": 0.5505494505494506,
+  "residue_correction_d": 0.0,
+  "modular_witness_score": 0.6078149888179172,
+  "one_sided_95pct_penalty": 0.020283029129788226,
+  "one_sided_95pct_lower": 0.587531959688129,
+  "certified_genuine_13_qubit_entanglement": true,
+  "qpu_execution_seconds": 2.9781329999999997,
+  "credits_if_available": [
+    {},
+    {}
+  ],
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "circuit_fingerprints": {
+    "Z": "96b5d37acd41c76c7016867c82084abc39e7370dc660afc81006d681f2f39b52",
+    "E0": "5a1bf7d47deec805d3cce4c118911b110f7260cf86c1d1803806ab8e4d989cef",
+    "E1": "618fb3410e23defe1fb925d3f6dc65c7a34fd179a63167ec17f4584a6e6c68de",
+    "E2": "8972d7347d63a8e18adb3fa01d0239cc019a6955a6e763837c2294d369b77711",
+    "E3": "80ba7a36eca9590c3694d153692b2e6245f5f45aaf2bbe2329ec5fa4060dd36f",
+    "E4": "4c2b9bd106403abf6032ecc4e175a16a1d6ab2e1b3f43c94f7b5202f03d64934",
+    "E5": "04126c28a46d265f3f3b042af6301c3d682f4d4a1e88ae7294d6766f0e0bfe25",
+    "E6": "28838b7d78e16c1ac615b01f2014febddb5fa6f2cec49bfae1547c586b94b6ce",
+    "E7": "d73b1e25820acc560629333d77c1654f0bb0950cddb8730970813301084095e5",
+    "E8": "ee4f43a79aeb30f357c2954c1892b5faa38f10eb4c8c3ba691279d257fa3d0f6",
+    "E9": "f2c23ff532f1eb3e0db83fd453a6a65025d0caf7e178e907fed2acba3705a640",
+    "E10": "4851e4da4adfbd552e5f83fe93fac2dedfff2984eec79f5f689bd9b82323f372",
+    "E11": "ccc3d4c38c3f54d491de752bd0398b97b32b67f8c14e01bf10a2558e816a6eef",
+    "E12": "c78ce81e67ae8e32454f3aa787bc961efee1d91413e8c0cbcaedd9c3c19f04ff"
+  }
+}

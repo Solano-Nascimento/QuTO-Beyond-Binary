@@ -1,0 +1,86 @@
+{
+  "source_commit": "87ce017044c8baa8054c88691f0f397a7a7ca92f",
+  "source_pr": 2,
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "n_qubits": 13,
+  "physical_mapping": [
+    "QB2",
+    "QB3",
+    "QB4",
+    "QB5",
+    "QB6",
+    "QB7",
+    "QB8",
+    "QB9",
+    "QB10",
+    "QB13",
+    "QB14",
+    "QB15",
+    "QB19"
+  ],
+  "tree_edges_physical": [
+    [
+      "QB15",
+      "QB19"
+    ],
+    [
+      "QB10",
+      "QB15"
+    ],
+    [
+      "QB9",
+      "QB10"
+    ],
+    [
+      "QB8",
+      "QB9"
+    ],
+    [
+      "QB9",
+      "QB14"
+    ],
+    [
+      "QB3",
+      "QB8"
+    ],
+    [
+      "QB8",
+      "QB13"
+    ],
+    [
+      "QB4",
+      "QB9"
+    ],
+    [
+      "QB4",
+      "QB5"
+    ],
+    [
+      "QB2",
+      "QB5"
+    ],
+    [
+      "QB5",
+      "QB6"
+    ],
+    [
+      "QB6",
+      "QB7"
+    ]
+  ],
+  "depth_per_basis": 10,
+  "native_cz_per_basis": 12,
+  "zero_routing_overhead": true,
+  "native_instruction_and_layout_sha256": {
+    "Z": "f26004af6a74dc572fcb3882fba532d40737d6379ab1dc58c11200c222749285",
+    "X": "027cc2c1eee02e3eb779631cf4ef882a2558dfdbf6c2dc32a1862500306ff78e"
+  },
+  "offline_qpy_sha256": {
+    "Z": "d7ae6025f16c48df81f0985a02599bdc3651a1f78734d0d63f467f95e203d06a",
+    "X": "67402dc48aec7220ba06fb24973b638e385276923bfacfba8d24b99bdb059b0f"
+  },
+  "canonical_CZ_instruction_and_layout_sha256": {
+    "Z": "2516cd7a937640741eb865777a91ad4b33608e3eb8b5fddc267b95e19d929c24",
+    "X": "f3169cd3cd29d8b20e02e847e20219d5a37ee92b4c1b3730a3eb8bac6347209f"
+  }
+}
