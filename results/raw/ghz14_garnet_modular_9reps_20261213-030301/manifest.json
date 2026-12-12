@@ -1,0 +1,2192 @@
+{
+  "name": "ghz14_garnet_modular_9reps",
+  "folder": "results/raw\\ghz14_garnet_modular_9reps_20261213-030301",
+  "created_at": "2026-12-12T22:03:01.717436+00:00",
+  "backend": "garnet",
+  "optimization_level": 3,
+  "initial_layout": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    18
+  ],
+  "meta": {
+    "n": 14,
+    "k": 14,
+    "root": "QB4",
+    "tree": [
+      [
+        "QB15",
+        "QB19"
+      ],
+      [
+        "QB10",
+        "QB15"
+      ],
+      [
+        "QB9",
+        "QB10"
+      ],
+      [
+        "QB8",
+        "QB9"
+      ],
+      [
+        "QB9",
+        "QB14"
+      ],
+      [
+        "QB3",
+        "QB8"
+      ],
+      [
+        "QB8",
+        "QB13"
+      ],
+      [
+        "QB4",
+        "QB9"
+      ],
+      [
+        "QB4",
+        "QB5"
+      ],
+      [
+        "QB2",
+        "QB5"
+      ],
+      [
+        "QB5",
+        "QB6"
+      ],
+      [
+        "QB6",
+        "QB7"
+      ],
+      [
+        "QB6",
+        "QB11"
+      ]
+    ],
+    "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+    "shots": {
+      "Z": 2732,
+      "E": 390
+    }
+  },
+  "settings": [
+    {
+      "label": "Z",
+      "shots": 2732,
+      "info": {
+        "angles": [],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 11,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "a6b4292d7b556b31"
+    },
+    {
+      "label": "E0",
+      "shots": 390,
+      "info": {
+        "angles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "e6d138fa8f639b52"
+    },
+    {
+      "label": "E1",
+      "shots": 390,
+      "info": {
+        "angles": [
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138,
+          0.2243994752564138
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "172fd7a7698f5afa"
+    },
+    {
+      "label": "E2",
+      "shots": 390,
+      "info": {
+        "angles": [
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276,
+          0.4487989505128276
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "fffae7102f1a796a"
+    },
+    {
+      "label": "E3",
+      "shots": 390,
+      "info": {
+        "angles": [
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414,
+          0.6731984257692414
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "45449ff55e7df478"
+    },
+    {
+      "label": "E4",
+      "shots": 390,
+      "info": {
+        "angles": [
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552,
+          0.8975979010256552
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "1e2e768561ea92ee"
+    },
+    {
+      "label": "E5",
+      "shots": 390,
+      "info": {
+        "angles": [
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069,
+          1.121997376282069
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "fdcca0ef1438a3bd"
+    },
+    {
+      "label": "E6",
+      "shots": 390,
+      "info": {
+        "angles": [
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828,
+          1.3463968515384828
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "553d708df003125d"
+    },
+    {
+      "label": "E7",
+      "shots": 390,
+      "info": {
+        "angles": [
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "e428dbd78cb8e241"
+    },
+    {
+      "label": "E8",
+      "shots": 390,
+      "info": {
+        "angles": [
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104,
+          1.7951958020513104
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "aaebd745d49d7dcf"
+    },
+    {
+      "label": "E9",
+      "shots": 390,
+      "info": {
+        "angles": [
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724,
+          2.019595277307724
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "e5556b888c6ac94c"
+    },
+    {
+      "label": "E10",
+      "shots": 390,
+      "info": {
+        "angles": [
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138,
+          2.243994752564138
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "e3151c4f2a1fb6db"
+    },
+    {
+      "label": "E11",
+      "shots": 390,
+      "info": {
+        "angles": [
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513,
+          2.4683942278205513
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "f0e32c0bfdbfb93e"
+    },
+    {
+      "label": "E12",
+      "shots": 390,
+      "info": {
+        "angles": [
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655,
+          2.6927937030769655
+        ],
+        "sign": 1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "ad139aa8b6f45ae1"
+    },
+    {
+      "label": "E13",
+      "shots": 390,
+      "info": {
+        "angles": [
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798,
+          2.9171931783333798
+        ],
+        "sign": -1,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "k": 14
+      },
+      "cz": 13,
+      "logical_2q": 13,
+      "extra_cz_from_routing": 0,
+      "depth": 12,
+      "virtual_to_physical": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 1
+        },
+        {
+          "clbit": 1,
+          "physical": 2
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 4
+        },
+        {
+          "clbit": 4,
+          "physical": 5
+        },
+        {
+          "clbit": 5,
+          "physical": 6
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 8
+        },
+        {
+          "clbit": 8,
+          "physical": 9
+        },
+        {
+          "clbit": 9,
+          "physical": 10
+        },
+        {
+          "clbit": 10,
+          "physical": 12
+        },
+        {
+          "clbit": 11,
+          "physical": 13
+        },
+        {
+          "clbit": 12,
+          "physical": 14
+        },
+        {
+          "clbit": 13,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "e90c206364f7ad37",
+      "circuit_hash": "560ab6d163c696dc"
+    }
+  ],
+  "same_preparation_prefix": true,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-0b3f-72cd-8d5d-d8c166a17be2",
+      "submitted_at": "2026-12-12T22:03:11.607925+00:00",
+      "collected_at": "2026-12-12T22:03:58.691935+00:00"
+    },
+    {
+      "rep": 0,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-0c67-748a-b33c-3e4825c9ae50",
+      "submitted_at": "2026-12-12T22:03:12.233499+00:00",
+      "collected_at": "2026-12-12T22:03:59.272652+00:00"
+    },
+    {
+      "rep": 1,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-0f80-73ca-8df5-247999a99d4e",
+      "submitted_at": "2026-12-12T22:03:12.661466+00:00",
+      "collected_at": "2026-12-12T22:04:00.000339+00:00"
+    },
+    {
+      "rep": 1,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-106b-700a-90ee-8e786c679b3b",
+      "submitted_at": "2026-12-12T22:03:12.906663+00:00",
+      "collected_at": "2026-12-12T22:04:00.318714+00:00"
+    },
+    {
+      "rep": 2,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-11f2-7701-8180-a873ef101c79",
+      "submitted_at": "2026-12-12T22:03:13.284929+00:00",
+      "collected_at": "2026-12-12T22:04:00.745612+00:00"
+    },
+    {
+      "rep": 2,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-12dd-71c8-92c0-8e7f640881a1",
+      "submitted_at": "2026-12-12T22:03:13.492886+00:00",
+      "collected_at": "2026-12-12T22:04:01.081861+00:00"
+    },
+    {
+      "rep": 3,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-13fe-758c-b02e-250992a11de1",
+      "submitted_at": "2026-12-12T22:03:13.786141+00:00",
+      "collected_at": "2026-12-12T22:04:01.771008+00:00"
+    },
+    {
+      "rep": 3,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-14b4-750f-b0f3-254c160e8bf6",
+      "submitted_at": "2026-12-12T22:03:13.972185+00:00",
+      "collected_at": "2026-12-12T22:04:02.068329+00:00"
+    },
+    {
+      "rep": 4,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-15bb-7402-b0d1-68cbc810a680",
+      "submitted_at": "2026-12-12T22:03:14.214452+00:00",
+      "collected_at": "2026-12-12T22:04:02.423003+00:00"
+    },
+    {
+      "rep": 4,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1680-7700-8699-3166ab64c0d3",
+      "submitted_at": "2026-12-12T22:03:14.486084+00:00",
+      "collected_at": "2026-12-12T22:04:02.775618+00:00"
+    },
+    {
+      "rep": 5,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-17cf-72ef-b362-649983121225",
+      "submitted_at": "2026-12-12T22:03:14.749939+00:00",
+      "collected_at": "2026-12-12T22:04:03.115893+00:00"
+    },
+    {
+      "rep": 5,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-188a-72d2-9dae-0ba055680aae",
+      "submitted_at": "2026-12-12T22:03:14.961497+00:00",
+      "collected_at": "2026-12-12T22:04:03.480315+00:00"
+    },
+    {
+      "rep": 6,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-19ab-712b-add3-28eca49cfc67",
+      "submitted_at": "2026-12-12T22:03:15.372271+00:00",
+      "collected_at": "2026-12-12T22:04:04.140775+00:00"
+    },
+    {
+      "rep": 6,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1afd-743d-b66a-ca03b7a0f73b",
+      "submitted_at": "2026-12-12T22:03:15.560420+00:00",
+      "collected_at": "2026-12-12T22:04:04.436436+00:00"
+    },
+    {
+      "rep": 7,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1c00-7083-8238-b1999f0df120",
+      "submitted_at": "2026-12-12T22:03:15.847392+00:00",
+      "collected_at": "2026-12-12T22:04:04.841007+00:00"
+    },
+    {
+      "rep": 7,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1cc1-73fb-9f11-5a9674c80bd9",
+      "submitted_at": "2026-12-12T22:03:16.028757+00:00",
+      "collected_at": "2026-12-12T22:04:05.222704+00:00"
+    },
+    {
+      "rep": 8,
+      "shots": 390,
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1dfe-7410-a711-9df070737a58",
+      "submitted_at": "2026-12-12T22:03:16.329814+00:00",
+      "collected_at": "2026-12-12T22:04:05.551932+00:00"
+    },
+    {
+      "rep": 8,
+      "shots": 2732,
+      "settings": [
+        0
+      ],
+      "status": "collected",
+      "job_id": "01a26c48-1eaf-7541-9a89-938547acba21",
+      "submitted_at": "2026-12-12T22:03:16.563159+00:00",
+      "collected_at": "2026-12-12T22:04:05.840681+00:00"
+    }
+  ]
+}
