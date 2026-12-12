@@ -42,7 +42,7 @@ def _save(exp):
 
 
 def prepare(name, settings, backend, initial_layout=None, optimization_level=1,
-            root="results/raw", meta=None):
+            root="results/raw", meta=None, transpile_options=None):
     """settings: list of dicts {"label": str, "circuit": QuantumCircuit,
     "shots": int, "info": dict (angles, signs, weights, ...)}.
     Creates a NEW folder; never reuses an existing one."""
@@ -52,7 +52,7 @@ def prepare(name, settings, backend, initial_layout=None, optimization_level=1,
 
     circuits = [s["circuit"] for s in settings]
     tqcs = transpile(circuits, backend, initial_layout=initial_layout,
-                     optimization_level=optimization_level)
+                     optimization_level=optimization_level, **(transpile_options or {}))
     records = []
     for s, logical, tqc in zip(settings, circuits, tqcs):
         ops = tqc.count_ops()
@@ -76,6 +76,7 @@ def prepare(name, settings, backend, initial_layout=None, optimization_level=1,
     prep_hashes = {r["prep_hash"] for r in records}
     exp = {"name": name, "folder": folder, "created_at": _now(),
            "backend": backend.name, "optimization_level": optimization_level,
+           "transpile_options": transpile_options or {},
            "initial_layout": initial_layout, "meta": meta or {},
            "settings": records,
            "same_preparation_prefix": len(prep_hashes) == 1,
