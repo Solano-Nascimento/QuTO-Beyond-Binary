@@ -1,0 +1,87 @@
+{
+  "layout": [
+    "QB24",
+    "QB25",
+    "QB17",
+    "QB9",
+    "QB8"
+  ],
+  "settings": [
+    {
+      "depth": 7,
+      "total_gate_count": 12,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB24",
+          "final": "QB24"
+        },
+        {
+          "logical": 1,
+          "initial": "QB25",
+          "final": "QB25"
+        },
+        {
+          "logical": 2,
+          "initial": "QB17",
+          "final": "QB17"
+        },
+        {
+          "logical": 3,
+          "initial": "QB9",
+          "final": "QB9"
+        },
+        {
+          "logical": 4,
+          "initial": "QB8",
+          "final": "QB8"
+        }
+      ],
+      "basis": "cluster_XZXZX"
+    },
+    {
+      "depth": 7,
+      "total_gate_count": 11,
+      "two_qubit_gate_count": 4,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB24",
+          "final": "QB24"
+        },
+        {
+          "logical": 1,
+          "initial": "QB25",
+          "final": "QB25"
+        },
+        {
+          "logical": 2,
+          "initial": "QB17",
+          "final": "QB17"
+        },
+        {
+          "logical": 3,
+          "initial": "QB9",
+          "final": "QB9"
+        },
+        {
+          "logical": 4,
+          "initial": "QB8",
+          "final": "QB8"
+        }
+      ],
+      "basis": "cluster_ZXZXZ"
+    }
+  ],
+  "preparation_sha256": "4261f1eae1078ebe8476ef38706f3b2d2503f7c928044f9d810167ba343da9cd",
+  "target": "emerald",
+  "backend": "emerald",
+  "live_calibration": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "snapshot": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "shots": 1024,
+  "total_shots": 2048,
+  "created_utc": "2026-12-12T18:56:23.366398+00:00"
+}

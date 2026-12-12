@@ -1,0 +1,338 @@
+{
+  "experiments": [
+    {
+      "layout": [
+        "QB4",
+        "QB3",
+        "QB9",
+        "QB17",
+        "QB18",
+        "QB26",
+        "QB34",
+        "QB33",
+        "QB25",
+        "QB24"
+      ],
+      "settings": [
+        {
+          "depth": 5,
+          "total_gate_count": 24,
+          "two_qubit_gate_count": 9,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB4",
+              "final": "QB4"
+            },
+            {
+              "logical": 1,
+              "initial": "QB3",
+              "final": "QB3"
+            },
+            {
+              "logical": 2,
+              "initial": "QB9",
+              "final": "QB9"
+            },
+            {
+              "logical": 3,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 4,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 5,
+              "initial": "QB26",
+              "final": "QB26"
+            },
+            {
+              "logical": 6,
+              "initial": "QB34",
+              "final": "QB34"
+            },
+            {
+              "logical": 7,
+              "initial": "QB33",
+              "final": "QB33"
+            },
+            {
+              "logical": 8,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 9,
+              "initial": "QB24",
+              "final": "QB24"
+            }
+          ],
+          "basis": "cluster_XZXZXZXZXZ"
+        },
+        {
+          "depth": 5,
+          "total_gate_count": 24,
+          "two_qubit_gate_count": 9,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB4",
+              "final": "QB4"
+            },
+            {
+              "logical": 1,
+              "initial": "QB3",
+              "final": "QB3"
+            },
+            {
+              "logical": 2,
+              "initial": "QB9",
+              "final": "QB9"
+            },
+            {
+              "logical": 3,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 4,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 5,
+              "initial": "QB26",
+              "final": "QB26"
+            },
+            {
+              "logical": 6,
+              "initial": "QB34",
+              "final": "QB34"
+            },
+            {
+              "logical": 7,
+              "initial": "QB33",
+              "final": "QB33"
+            },
+            {
+              "logical": 8,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 9,
+              "initial": "QB24",
+              "final": "QB24"
+            }
+          ],
+          "basis": "cluster_ZXZXZXZXZX"
+        }
+      ],
+      "preparation_sha256": "6a8c311613e0d1186e5db23d2a7436681145d9350a83f1b487af304e1ca13cda",
+      "cz_order": "even_then_odd"
+    },
+    {
+      "layout": [
+        "QB39",
+        "QB31",
+        "QB30",
+        "QB22",
+        "QB21",
+        "QB29",
+        "QB37",
+        "QB45",
+        "QB51",
+        "QB50",
+        "QB44",
+        "QB43",
+        "QB49",
+        "QB48",
+        "QB47"
+      ],
+      "settings": [
+        {
+          "depth": 5,
+          "total_gate_count": 37,
+          "two_qubit_gate_count": 14,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB39",
+              "final": "QB39"
+            },
+            {
+              "logical": 1,
+              "initial": "QB31",
+              "final": "QB31"
+            },
+            {
+              "logical": 2,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 3,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 4,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 5,
+              "initial": "QB29",
+              "final": "QB29"
+            },
+            {
+              "logical": 6,
+              "initial": "QB37",
+              "final": "QB37"
+            },
+            {
+              "logical": 7,
+              "initial": "QB45",
+              "final": "QB45"
+            },
+            {
+              "logical": 8,
+              "initial": "QB51",
+              "final": "QB51"
+            },
+            {
+              "logical": 9,
+              "initial": "QB50",
+              "final": "QB50"
+            },
+            {
+              "logical": 10,
+              "initial": "QB44",
+              "final": "QB44"
+            },
+            {
+              "logical": 11,
+              "initial": "QB43",
+              "final": "QB43"
+            },
+            {
+              "logical": 12,
+              "initial": "QB49",
+              "final": "QB49"
+            },
+            {
+              "logical": 13,
+              "initial": "QB48",
+              "final": "QB48"
+            },
+            {
+              "logical": 14,
+              "initial": "QB47",
+              "final": "QB47"
+            }
+          ],
+          "basis": "cluster_XZXZXZXZXZXZXZX"
+        },
+        {
+          "depth": 5,
+          "total_gate_count": 36,
+          "two_qubit_gate_count": 14,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB39",
+              "final": "QB39"
+            },
+            {
+              "logical": 1,
+              "initial": "QB31",
+              "final": "QB31"
+            },
+            {
+              "logical": 2,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 3,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 4,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 5,
+              "initial": "QB29",
+              "final": "QB29"
+            },
+            {
+              "logical": 6,
+              "initial": "QB37",
+              "final": "QB37"
+            },
+            {
+              "logical": 7,
+              "initial": "QB45",
+              "final": "QB45"
+            },
+            {
+              "logical": 8,
+              "initial": "QB51",
+              "final": "QB51"
+            },
+            {
+              "logical": 9,
+              "initial": "QB50",
+              "final": "QB50"
+            },
+            {
+              "logical": 10,
+              "initial": "QB44",
+              "final": "QB44"
+            },
+            {
+              "logical": 11,
+              "initial": "QB43",
+              "final": "QB43"
+            },
+            {
+              "logical": 12,
+              "initial": "QB49",
+              "final": "QB49"
+            },
+            {
+              "logical": 13,
+              "initial": "QB48",
+              "final": "QB48"
+            },
+            {
+              "logical": 14,
+              "initial": "QB47",
+              "final": "QB47"
+            }
+          ],
+          "basis": "cluster_ZXZXZXZXZXZXZXZ"
+        }
+      ],
+      "preparation_sha256": "2bbf934f7e6456e9d3ae8264ea15bdecf508dfc6e5f7aea6d587b422f3c4f8c5",
+      "cz_order": "even_then_odd"
+    }
+  ],
+  "target": "emerald",
+  "backend": "emerald",
+  "live_calibration": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "snapshot": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "shots": 1024,
+  "total_shots": 4096,
+  "created_utc": "2026-12-12T20:22:45.727660+00:00"
+}
