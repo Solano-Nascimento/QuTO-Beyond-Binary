@@ -1,0 +1,13 @@
+# Authentication and local environment files
+tokens.json
+**/tokens.json
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
