@@ -57,9 +57,11 @@ These three commands run offline. Test counts depend on the branches present. Av
   (dry run first, full records, no duplicates); Bereke runs the witness analysis.
 - [X] GHZ-20 Emerald pilot (run by Bereke): P_Z = 0.519, score 0.377,
   95% lower bound 0.357 < 0.5 → not certified; this configuration will not be repeated.
-- [X] Readout-mitigation feasibility for GHZ-20: offline estimate first (no credits),
-  waiting for pilot components (p_z, coherence, residue) from Bereke and per-qubit readout
-  errors of the 20 Emerald qubits; mitigation function owned by Solano.
+- [x] Readout-mitigation feasibility for GHZ-20 Emerald (offline, no credits): mean assignment
+  error 1.48%; readout keeps 74% of endpoint shots and 55% of parity contrast. Mitigated estimate:
+  score 0.377 -> 0.564, penalty 0.020 -> 0.034, single-run lower bound ~0.53. Feasibility only
+  (symmetric/independent model, calibration 15 h old). Recommendation: raw GHZ-15/16 first,
+  then a GHZ-20 pilot with same-job calibration if budget allows.
 - [ ] Safer raw path above GHZ-13: GHZ-14/15 on Garnet or GHZ-15/16 on Emerald.
 - [ ] Emerald limits (circuits per job, shots) and credit cost — checking on Resonance.
 
