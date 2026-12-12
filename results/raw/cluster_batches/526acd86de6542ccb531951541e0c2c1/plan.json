@@ -1,0 +1,470 @@
+{
+  "experiments": [
+    {
+      "layout": [
+        "QB39",
+        "QB31",
+        "QB30",
+        "QB22",
+        "QB21",
+        "QB20",
+        "QB12",
+        "QB11",
+        "QB10",
+        "QB9",
+        "QB17",
+        "QB18",
+        "QB26",
+        "QB34",
+        "QB33",
+        "QB25",
+        "QB24"
+      ],
+      "settings": [
+        {
+          "depth": 5,
+          "total_gate_count": 42,
+          "two_qubit_gate_count": 16,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB39",
+              "final": "QB39"
+            },
+            {
+              "logical": 1,
+              "initial": "QB31",
+              "final": "QB31"
+            },
+            {
+              "logical": 2,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 3,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 4,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 5,
+              "initial": "QB20",
+              "final": "QB20"
+            },
+            {
+              "logical": 6,
+              "initial": "QB12",
+              "final": "QB12"
+            },
+            {
+              "logical": 7,
+              "initial": "QB11",
+              "final": "QB11"
+            },
+            {
+              "logical": 8,
+              "initial": "QB10",
+              "final": "QB10"
+            },
+            {
+              "logical": 9,
+              "initial": "QB9",
+              "final": "QB9"
+            },
+            {
+              "logical": 10,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 11,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 12,
+              "initial": "QB26",
+              "final": "QB26"
+            },
+            {
+              "logical": 13,
+              "initial": "QB34",
+              "final": "QB34"
+            },
+            {
+              "logical": 14,
+              "initial": "QB33",
+              "final": "QB33"
+            },
+            {
+              "logical": 15,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 16,
+              "initial": "QB24",
+              "final": "QB24"
+            }
+          ],
+          "basis": "cluster_XZXZXZXZXZXZXZXZX"
+        },
+        {
+          "depth": 5,
+          "total_gate_count": 41,
+          "two_qubit_gate_count": 16,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB39",
+              "final": "QB39"
+            },
+            {
+              "logical": 1,
+              "initial": "QB31",
+              "final": "QB31"
+            },
+            {
+              "logical": 2,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 3,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 4,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 5,
+              "initial": "QB20",
+              "final": "QB20"
+            },
+            {
+              "logical": 6,
+              "initial": "QB12",
+              "final": "QB12"
+            },
+            {
+              "logical": 7,
+              "initial": "QB11",
+              "final": "QB11"
+            },
+            {
+              "logical": 8,
+              "initial": "QB10",
+              "final": "QB10"
+            },
+            {
+              "logical": 9,
+              "initial": "QB9",
+              "final": "QB9"
+            },
+            {
+              "logical": 10,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 11,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 12,
+              "initial": "QB26",
+              "final": "QB26"
+            },
+            {
+              "logical": 13,
+              "initial": "QB34",
+              "final": "QB34"
+            },
+            {
+              "logical": 14,
+              "initial": "QB33",
+              "final": "QB33"
+            },
+            {
+              "logical": 15,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 16,
+              "initial": "QB24",
+              "final": "QB24"
+            }
+          ],
+          "basis": "cluster_ZXZXZXZXZXZXZXZXZ"
+        }
+      ],
+      "preparation_sha256": "3c3e7a174611d469a24d5d5ac2d5f8a51e8c86fb37043a4d3ba55315480d52f4",
+      "cz_order": "even_then_odd"
+    },
+    {
+      "layout": [
+        "QB24",
+        "QB25",
+        "QB17",
+        "QB18",
+        "QB10",
+        "QB11",
+        "QB12",
+        "QB20",
+        "QB21",
+        "QB22",
+        "QB30",
+        "QB29",
+        "QB37",
+        "QB45",
+        "QB51",
+        "QB50",
+        "QB44",
+        "QB43",
+        "QB49",
+        "QB53"
+      ],
+      "settings": [
+        {
+          "depth": 5,
+          "total_gate_count": 49,
+          "two_qubit_gate_count": 19,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB24",
+              "final": "QB24"
+            },
+            {
+              "logical": 1,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 2,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 3,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 4,
+              "initial": "QB10",
+              "final": "QB10"
+            },
+            {
+              "logical": 5,
+              "initial": "QB11",
+              "final": "QB11"
+            },
+            {
+              "logical": 6,
+              "initial": "QB12",
+              "final": "QB12"
+            },
+            {
+              "logical": 7,
+              "initial": "QB20",
+              "final": "QB20"
+            },
+            {
+              "logical": 8,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 9,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 10,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 11,
+              "initial": "QB29",
+              "final": "QB29"
+            },
+            {
+              "logical": 12,
+              "initial": "QB37",
+              "final": "QB37"
+            },
+            {
+              "logical": 13,
+              "initial": "QB45",
+              "final": "QB45"
+            },
+            {
+              "logical": 14,
+              "initial": "QB51",
+              "final": "QB51"
+            },
+            {
+              "logical": 15,
+              "initial": "QB50",
+              "final": "QB50"
+            },
+            {
+              "logical": 16,
+              "initial": "QB44",
+              "final": "QB44"
+            },
+            {
+              "logical": 17,
+              "initial": "QB43",
+              "final": "QB43"
+            },
+            {
+              "logical": 18,
+              "initial": "QB49",
+              "final": "QB49"
+            },
+            {
+              "logical": 19,
+              "initial": "QB53",
+              "final": "QB53"
+            }
+          ],
+          "basis": "cluster_XZXZXZXZXZXZXZXZXZXZ"
+        },
+        {
+          "depth": 5,
+          "total_gate_count": 49,
+          "two_qubit_gate_count": 19,
+          "swap_operations": 0,
+          "physical_mapping": [
+            {
+              "logical": 0,
+              "initial": "QB24",
+              "final": "QB24"
+            },
+            {
+              "logical": 1,
+              "initial": "QB25",
+              "final": "QB25"
+            },
+            {
+              "logical": 2,
+              "initial": "QB17",
+              "final": "QB17"
+            },
+            {
+              "logical": 3,
+              "initial": "QB18",
+              "final": "QB18"
+            },
+            {
+              "logical": 4,
+              "initial": "QB10",
+              "final": "QB10"
+            },
+            {
+              "logical": 5,
+              "initial": "QB11",
+              "final": "QB11"
+            },
+            {
+              "logical": 6,
+              "initial": "QB12",
+              "final": "QB12"
+            },
+            {
+              "logical": 7,
+              "initial": "QB20",
+              "final": "QB20"
+            },
+            {
+              "logical": 8,
+              "initial": "QB21",
+              "final": "QB21"
+            },
+            {
+              "logical": 9,
+              "initial": "QB22",
+              "final": "QB22"
+            },
+            {
+              "logical": 10,
+              "initial": "QB30",
+              "final": "QB30"
+            },
+            {
+              "logical": 11,
+              "initial": "QB29",
+              "final": "QB29"
+            },
+            {
+              "logical": 12,
+              "initial": "QB37",
+              "final": "QB37"
+            },
+            {
+              "logical": 13,
+              "initial": "QB45",
+              "final": "QB45"
+            },
+            {
+              "logical": 14,
+              "initial": "QB51",
+              "final": "QB51"
+            },
+            {
+              "logical": 15,
+              "initial": "QB50",
+              "final": "QB50"
+            },
+            {
+              "logical": 16,
+              "initial": "QB44",
+              "final": "QB44"
+            },
+            {
+              "logical": 17,
+              "initial": "QB43",
+              "final": "QB43"
+            },
+            {
+              "logical": 18,
+              "initial": "QB49",
+              "final": "QB49"
+            },
+            {
+              "logical": 19,
+              "initial": "QB53",
+              "final": "QB53"
+            }
+          ],
+          "basis": "cluster_ZXZXZXZXZXZXZXZXZXZX"
+        }
+      ],
+      "preparation_sha256": "a0abc11f65ffc3d96ff4f27d424221b2e3d8ac8a7d99e4859d13e7e891bfc5e2",
+      "cz_order": "even_then_odd"
+    }
+  ],
+  "target": "emerald",
+  "backend": "emerald",
+  "live_calibration": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "snapshot": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "shots": 4096,
+  "total_shots": 16384,
+  "created_utc": "2026-12-12T21:47:05.398616+00:00"
+}
