@@ -3,7 +3,7 @@
 This directory adds only GHZ related code, notebooks, tests, and results. The
 existing LINKS examples and other team material remain untouched. Ten real
 LAGRANGE GHZ-5 jobs have been completed and their raw records are preserved
-under `results/raw/ghz/`. No Resonance quantum job has been submitted.
+under `results/raw/ghz/`. No Resonance quantum job has been submitted. .
 
 ## Environment and files
 
@@ -14,25 +14,25 @@ Matplotlib 3.11.2. These packages import successfully. No dependency was
 installed or upgraded. `pytest` is absent, so the tests use Python's standard
 `unittest` module.
 
-| File | Purpose |
-| --- | --- |
-| `src/ghz.py` | Backend independent GHZ preparation; no measurements. |
-| `src/ghz_witness.py` | Z/X measurement circuits and raw-count witness. |
-| `src/ghz_lagrange.py` | IQM connection, live topology check, and transpilation comparison. |
-| `src/ghz_experiments.py` | Explicitly gated independent jobs and immediate raw JSON/CSV saving. |
-| `src/ghz_analysis.py` | Run statistics, plots, and separate Part 1 export. |
-| `src/ghz_noise.py` | GHZ-only Aer stabilizer simulations with Pauli and readout noise. |
-| `src/ghz_plots.py` | Noise, scalability, and offline routing figures. |
-| `src/ghz_resonance.py` | GHZ transpilation preflight on a caller-supplied IQM backend; no jobs. |
-| `notebooks/ghz_simulation.ipynb` | Executed local Aer validation and illustrative simulated plots. |
-| `notebooks/ghz_noise_scaling.ipynb` | Executed local 5–50 qubit noise and topology study. |
-| `notebooks/ghz_lagrange.ipynb` | LAGRANGE workflow; connection and QPU execution default to disabled. |
-| `notebooks/ghz_resonance.ipynb` | Read-only Garnet topology, calibration, and GHZ transpilation preflight. |
-| `tests/test_ghz.py` | Positive, negative, routing, and persistence tests. |
-| `results/raw/ghz/` | LAGRANGE hardware records and calibration metadata. |
-| `results/simulated/ghz/` | Clearly labeled local simulation data and plots. |
-| `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs. |
-| `results/processed/ghz/part1_submission_template.csv` | GHZ-only row with result, error bar, and margin blank. |
+| File                                                      | Purpose                                                                  |
+| --------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `src/ghz.py`                                            | Backend independent GHZ preparation; no measurements.                    |
+| `src/ghz_witness.py`                                    | Z/X measurement circuits and raw-count witness.                          |
+| `src/ghz_lagrange.py`                                   | IQM connection, live topology check, and transpilation comparison.       |
+| `src/ghz_experiments.py`                                | Explicitly gated independent jobs and immediate raw JSON/CSV saving.     |
+| `src/ghz_analysis.py`                                   | Run statistics, plots, and separate Part 1 export.                       |
+| `src/ghz_noise.py`                                      | GHZ-only Aer stabilizer simulations with Pauli and readout noise.        |
+| `src/ghz_plots.py`                                      | Noise, scalability, and offline routing figures.                         |
+| `src/ghz_resonance.py`                                  | GHZ transpilation preflight on a caller-supplied IQM backend; no jobs.   |
+| `notebooks/ghz_simulation.ipynb`                        | Executed local Aer validation and illustrative simulated plots.          |
+| `notebooks/ghz_noise_scaling.ipynb`                     | Executed local 5–50 qubit noise and topology study.                     |
+| `notebooks/ghz_lagrange.ipynb`                          | LAGRANGE workflow; connection and QPU execution default to disabled.     |
+| `notebooks/ghz_resonance.ipynb`                         | Read-only Garnet topology, calibration, and GHZ transpilation preflight. |
+| `tests/test_ghz.py`                                     | Positive, negative, routing, and persistence tests.                      |
+| `results/raw/ghz/`                                      | LAGRANGE hardware records and calibration metadata.                      |
+| `results/simulated/ghz/`                                | Clearly labeled local simulation data and plots.                         |
+| `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs.  |
+| `results/processed/ghz/part1_submission_template.csv`   | GHZ-only row with result, error bar, and margin blank.                   |
 
 The root `.gitignore` excludes `tokens.json` and `.env` files. The pilot notebook
 points to the existing external `~/Desktop/untitled folder/tokens.json`; it is
@@ -88,11 +88,11 @@ undefined if sample SD is zero.
 1024 shots per setting with fixed simulator seeds. All figures and JSON in
 `results/simulated/ghz/` are local simulation outputs.
 
-| Case | Exact value | Sampled $\hat P_Z$ | Sampled $\hat P_X$ | Sampled $\hat F_{\mathrm{lower}}$ | One-sided 95% lower bound |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Ideal GHZ-5 | 1 | 1 | 1 | 1 | 0.915119 |
-| Product $|00000\rangle$ | 0.5 | 1 | 0.515625 | 0.515625 | 0.430744 |
-| Incoherent classical mixture | 0.5 | 1 | 0.515625 | 0.515625 | 0.430744 |
+| Case                         | Exact value | Sampled $\hat P_Z$ | Sampled $\hat P_X$ | Sampled $\hat F_{\mathrm{lower}}$ | One-sided 95% lower bound |
+| ---------------------------- | ----------: | -------------------: | -------------------: | ----------------------------------: | ------------------------: |
+| Ideal GHZ-5                  |           1 |                    1 |                    1 |                                   1 |                  0.915119 |
+| Product $|00000\rangle$    |         0.5 |                    1 |             0.515625 |                            0.515625 |                  0.430744 |
+| Incoherent classical mixture |         0.5 |                    1 |             0.515625 |                            0.515625 |                  0.430744 |
 
 Statevector fidelity was 1 to numerical precision for 2, 3, and 5 qubits.
 Ten separate illustrative noisy simulator jobs (85% GHZ, 15% maximally mixed)
@@ -108,9 +108,9 @@ layout is `[2, 0, 1, 3, 4]`. The saved live comparison found the same metrics
 for default and explicit QB3-centered transpilation:
 
 | Setting | Depth | Gates excluding measurement/delay | Two-qubit gates | SWAPs |
-| --- | ---: | ---: | ---: | ---: |
-| Z | 7 | 13 | 4 | 0 |
-| X | 7 | 10 | 4 | 0 |
+| ------- | ----: | --------------------------------: | --------------: | ----: |
+| Z       |     7 |                                13 |               4 |     0 |
+| X       |     7 |                                10 |               4 |     0 |
 
 Default Qiskit transpilation already put logical qubit 0 on QB3, so explicit
 placement did not improve these live circuit metrics. This is a compilation
@@ -152,12 +152,12 @@ the balanced binary tree depth is 10. Maximum logical degree is respectively
 49, 2, and 3.
 
 | Qubits | Tree depth | Largest tested CX depolarizing strength passing a per-point 95% bound | Exact critical symmetric readout flip, readout-only model |
-| ---: | ---: | ---: | ---: |
-| 5 | 4 | 2% | 5.968% |
-| 10 | 5 | 2% | 3.051% |
-| 20 | 7 | 2% | 1.542% |
-| 30 | 8 | 1% | 1.032% |
-| 50 | 10 | 0.5% | 0.621% |
+| -----: | ---------: | --------------------------------------------------------------------: | --------------------------------------------------------: |
+|      5 |          4 |                                                                    2% |                                                    5.968% |
+|     10 |          5 |                                                                    2% |                                                    3.051% |
+|     20 |          7 |                                                                    2% |                                                    1.542% |
+|     30 |          8 |                                                                    1% |                                                    1.032% |
+|     50 |         10 |                                                                  0.5% |                                                    0.621% |
 
 The gate column is the largest point in a coarse finite-shot sweep that passed
 the confidence check for each topology; it is **not an exact noise threshold**.
@@ -170,12 +170,12 @@ With illustrative CX depolarizing strength 0.005 and symmetric readout flip
 topology:
 
 | Qubits | Estimated $F_{\mathrm{lower}}$ | One-sided 95% lower bound | Bound above 0.5? |
-| ---: | ---: | ---: | :---: |
-| 5 | 0.891 | 0.848 | Yes |
-| 10 | 0.781 | 0.739 | Yes |
-| 20 | 0.584 | 0.542 | Yes |
-| 30 | 0.420 | 0.378 | No |
-| 50 | 0.156 | 0.114 | No |
+| -----: | -------------------------------: | ------------------------: | :--------------: |
+|      5 |                            0.891 |                     0.848 |       Yes       |
+|     10 |                            0.781 |                     0.739 |       Yes       |
+|     20 |                            0.584 |                     0.542 |       Yes       |
+|     30 |                            0.420 |                     0.378 |        No        |
+|     50 |                            0.156 |                     0.114 |        No        |
 
 The one-sided bounds are **per point**, not a simultaneous confidence claim
 for the entire sweep. Under the uniform logical CX noise model, topologies
@@ -184,11 +184,11 @@ entangling gates. Their physical routing costs can differ greatly.
 
 Offline profiles on representative fake IQM backends show this distinction:
 
-| Fake backend and GHZ size | Star Z depth / two-qubit gates | Chain | Tree |
-| --- | ---: | ---: | ---: |
-| Adonis, 5 | 7 / 4 | 16 / 7 | 14 / 7 |
-| Apollo, 20 | 81 / 46 | 60 / 31 | 23 / 34 |
-| Aphrodite, 50 | 339 / 205 | 187 / 133 | 79 / 145 |
+| Fake backend and GHZ size | Star Z depth / two-qubit gates |     Chain |     Tree |
+| ------------------------- | -----------------------------: | --------: | -------: |
+| Adonis, 5                 |                          7 / 4 |    16 / 7 |   14 / 7 |
+| Apollo, 20                |                        81 / 46 |   60 / 31 |  23 / 34 |
+| Aphrodite, 50             |                      339 / 205 | 187 / 133 | 79 / 145 |
 
 These are compilation metrics on fake backend topologies, **not IQM Resonance
 hardware results**. The transpiler can decompose routing into native CZ gates,
