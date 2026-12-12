@@ -1,0 +1,247 @@
+{
+  "name": "cluster5_lagrange_9reps",
+  "folder": "results/raw\\cluster5_lagrange_9reps_20261213-041920",
+  "created_at": "2026-12-12T23:19:20.648992+00:00",
+  "backend": "Links Foundation Spark at Polito",
+  "optimization_level": 3,
+  "transpile_options": {
+    "routing_method": "none",
+    "seed_transpiler": 0
+  },
+  "initial_layout": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "meta": {
+    "state": "linear cluster, 5 qubits",
+    "witness": "two-colour (src/cluster_two.py)",
+    "centre": "QB3",
+    "leaves": [
+      "QB1",
+      "QB2",
+      "QB4",
+      "QB5"
+    ],
+    "logical_to_physical": {
+      "0": "QB1",
+      "1": "QB2",
+      "2": "QB4",
+      "3": "QB3",
+      "4": "QB5"
+    }
+  },
+  "settings": [
+    {
+      "label": "even",
+      "shots": 2048,
+      "info": {
+        "basis_logical_order": "XZXZX",
+        "logical_to_physical": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 2,
+          "4": 4
+        }
+      },
+      "cz": 6,
+      "logical_2q": 6,
+      "extra_cz_from_routing": 0,
+      "depth": 14,
+      "virtual_to_physical": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 0
+        },
+        {
+          "clbit": 1,
+          "physical": 1
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 2
+        },
+        {
+          "clbit": 4,
+          "physical": 4
+        }
+      ],
+      "prep_hash": "38abeedfc41c78e9",
+      "circuit_hash": "3b31d6dd17991a3f"
+    },
+    {
+      "label": "odd",
+      "shots": 2048,
+      "info": {
+        "basis_logical_order": "ZXZXZ",
+        "logical_to_physical": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 2,
+          "4": 4
+        }
+      },
+      "cz": 6,
+      "logical_2q": 6,
+      "extra_cz_from_routing": 0,
+      "depth": 14,
+      "virtual_to_physical": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 0
+        },
+        {
+          "clbit": 1,
+          "physical": 1
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 2
+        },
+        {
+          "clbit": 4,
+          "physical": 4
+        }
+      ],
+      "prep_hash": "38abeedfc41c78e9",
+      "circuit_hash": "2ed3dd8efe5d9ede"
+    }
+  ],
+  "same_preparation_prefix": true,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-e511-75c6-9935-9fe279b17ba0",
+      "submitted_at": "2026-12-12T23:19:29.739905+00:00",
+      "collected_at": "2026-12-12T23:21:28.650367+00:00"
+    },
+    {
+      "rep": 1,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-e716-75ee-b4d3-83f1dd4c7eec",
+      "submitted_at": "2026-12-12T23:19:30.259479+00:00",
+      "collected_at": "2026-12-12T23:21:29.165010+00:00"
+    },
+    {
+      "rep": 2,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-e918-724e-b257-6f0aff68eb87",
+      "submitted_at": "2026-12-12T23:19:30.784580+00:00",
+      "collected_at": "2026-12-12T23:21:29.597574+00:00"
+    },
+    {
+      "rep": 3,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-eb2b-768d-ad82-0fee1e3d4818",
+      "submitted_at": "2026-12-12T23:19:31.247906+00:00",
+      "collected_at": "2026-12-12T23:21:29.981149+00:00"
+    },
+    {
+      "rep": 4,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-ecce-71b0-94dd-c3cb209cb6f2",
+      "submitted_at": "2026-12-12T23:19:31.693484+00:00",
+      "collected_at": "2026-12-12T23:21:30.236781+00:00"
+    },
+    {
+      "rep": 5,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-ee8e-7066-a2e3-039513e81d36",
+      "submitted_at": "2026-12-12T23:19:32.107756+00:00",
+      "collected_at": "2026-12-12T23:21:30.507650+00:00"
+    },
+    {
+      "rep": 6,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-f037-7217-b833-d02a18a39af6",
+      "submitted_at": "2026-12-12T23:19:32.609160+00:00",
+      "collected_at": "2026-12-12T23:21:30.713382+00:00"
+    },
+    {
+      "rep": 7,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-f22c-70be-9f55-a1847f6e5fee",
+      "submitted_at": "2026-12-12T23:19:33.094151+00:00",
+      "collected_at": "2026-12-12T23:21:30.977603+00:00"
+    },
+    {
+      "rep": 8,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8d-f41d-7669-853b-68d824b754ba",
+      "submitted_at": "2026-12-12T23:19:33.575205+00:00",
+      "collected_at": "2026-12-12T23:21:31.192292+00:00"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "cluster5_lagrange_pilot",
+  "folder": "results/raw\\cluster5_lagrange_pilot_20261213-041730",
+  "created_at": "2026-12-12T23:17:30.500762+00:00",
+  "backend": "Links Foundation Spark at Polito",
+  "optimization_level": 3,
+  "transpile_options": {
+    "routing_method": "none",
+    "seed_transpiler": 0
+  },
+  "initial_layout": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "meta": {
+    "state": "linear cluster, 5 qubits",
+    "witness": "two-colour (src/cluster_two.py)",
+    "centre": "QB3",
+    "leaves": [
+      "QB1",
+      "QB2",
+      "QB4",
+      "QB5"
+    ],
+    "logical_to_physical": {
+      "0": "QB1",
+      "1": "QB2",
+      "2": "QB4",
+      "3": "QB3",
+      "4": "QB5"
+    }
+  },
+  "settings": [
+    {
+      "label": "even",
+      "shots": 2048,
+      "info": {
+        "basis_logical_order": "XZXZX",
+        "logical_to_physical": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 2,
+          "4": 4
+        }
+      },
+      "cz": 6,
+      "logical_2q": 6,
+      "extra_cz_from_routing": 0,
+      "depth": 14,
+      "virtual_to_physical": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 0
+        },
+        {
+          "clbit": 1,
+          "physical": 1
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 2
+        },
+        {
+          "clbit": 4,
+          "physical": 4
+        }
+      ],
+      "prep_hash": "38abeedfc41c78e9",
+      "circuit_hash": "3b31d6dd17991a3f"
+    },
+    {
+      "label": "odd",
+      "shots": 2048,
+      "info": {
+        "basis_logical_order": "ZXZXZ",
+        "logical_to_physical": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 2,
+          "4": 4
+        }
+      },
+      "cz": 6,
+      "logical_2q": 6,
+      "extra_cz_from_routing": 0,
+      "depth": 14,
+      "virtual_to_physical": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 0
+        },
+        {
+          "clbit": 1,
+          "physical": 1
+        },
+        {
+          "clbit": 2,
+          "physical": 3
+        },
+        {
+          "clbit": 3,
+          "physical": 2
+        },
+        {
+          "clbit": 4,
+          "physical": 4
+        }
+      ],
+      "prep_hash": "38abeedfc41c78e9",
+      "circuit_hash": "2ed3dd8efe5d9ede"
+    }
+  ],
+  "same_preparation_prefix": true,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 2048,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26c8c-5766-7465-9f6b-9a2a7a7f892b",
+      "submitted_at": "2026-12-12T23:17:48.840603+00:00",
+      "collected_at": "2026-12-12T23:18:44.606101+00:00"
+    }
+  ]
+}
