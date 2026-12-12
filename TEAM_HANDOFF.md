@@ -78,3 +78,27 @@ Successfully certified GHZ-13 on Garnet using the modular witness: mean score 0.
 Tested GHZ-20 on Emerald, obtaining a witness score of 0.3769. Certification was unsuccessful.
 
 All experimental results were obtained without post-selection or readout mitigation. Raw counts, job IDs, calibration records and statistical analyses are preserved.
+
+## Bereke Progress Update --
+Here are the requested GHZ-20 Emerald pilot parameters:
+
+- P_Z = 0.5186676427525623
+- coherence_filter = 0.2351648351648352
+- Residue D = 0.0
+- Modular witness score = 0.37691623895869875
+- Direct 95% lower bound = 0.3566332098289105
+- Calibration ID: b578d9a8-71ee-43aa-84aa-603f88a4775f
+
+Physical mapping in logical order:
+QB3, QB4, QB7, QB8, QB9, QB10, QB12, QB13, QB16, QB17, QB18, QB19, QB20, QB21, QB24, QB25, QB26, QB33, QB34, QB42.
+
+Readout assignment errors in the same order:
+[0.0150, 0.0123, 0.0089, 0.0119, 0.0104, 0.0183, 0.0087, 0.0217, 0.0195, 0.0135, 0.0075, 0.0260, 0.0209, 0.0143, 0.0091, 0.0107, 0.0153, 0.0169, 0.0137, 0.0208]
+
+The full report includes asymmetric readout probabilities and calibration metadata:
+
+results/processed/ghz/ghz20_emerald_and_ghz15_garnet_handoff.md
+
+Branch: feature/bereke-ghz.
+
+The archived calibration predates the experiment by approximately 15 hours, so it should only be used for offline feasibility analysis, not final mitigated certification.
