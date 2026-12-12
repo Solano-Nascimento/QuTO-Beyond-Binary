@@ -1,0 +1,161 @@
+config,n,k,basis,cz,routing_cz,depth,physical,prep_hash,logical_to_classical_ok,same_prep_all_bases,same_layout_all_bases
+star/default,5,1,Z,4,0,9,8 3 13 7 9,70f43ea06ad3,True,False,False
+star/default,5,1,E0,4,0,11,8 9 7 13 3,f9d11d27f26e,True,False,False
+chain/default,5,1,Z,4,0,15,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,1,E0,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+tree/default,5,1,Z,4,0,10,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,1,E0,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+hw-tree/best-qubits,5,1,Z,4,0,10,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,1,E0,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+star/default,5,2,Z,4,0,9,8 3 13 7 9,70f43ea06ad3,True,False,False
+star/default,5,2,E0,4,0,11,8 9 7 13 3,f9d11d27f26e,True,False,False
+star/default,5,2,E1,4,0,11,8 3 13 7 9,70f43ea06ad3,True,False,False
+chain/default,5,2,Z,4,0,15,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,2,E0,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,2,E1,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+tree/default,5,2,Z,4,0,10,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,2,E0,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,2,E1,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+hw-tree/best-qubits,5,2,Z,4,0,10,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,2,E0,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,2,E1,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+star/default,5,4,Z,4,0,9,8 3 13 7 9,70f43ea06ad3,True,False,False
+star/default,5,4,E0,4,0,11,8 9 7 13 3,f9d11d27f26e,True,False,False
+star/default,5,4,E1,4,0,11,8 3 13 7 9,70f43ea06ad3,True,False,False
+star/default,5,4,E2,4,0,11,8 3 13 7 9,70f43ea06ad3,True,False,False
+star/default,5,4,E3,4,0,11,8 3 13 7 9,70f43ea06ad3,True,False,False
+chain/default,5,4,Z,4,0,15,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,4,E0,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,4,E1,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,4,E2,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+chain/default,5,4,E3,4,0,17,15 14 13 12 7,1b59d61a196d,True,True,True
+tree/default,5,4,Z,4,0,10,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,4,E0,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,4,E1,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,4,E2,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+tree/default,5,4,E3,4,0,12,13 8 12 3 7,b495fd79f98b,True,True,True
+hw-tree/best-qubits,5,4,Z,4,0,10,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,4,E0,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,4,E1,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,4,E2,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+hw-tree/best-qubits,5,4,E3,4,0,12,7 8 9 14 18,4002e21d3f8d,True,True,True
+star/default,10,1,Z,16,7,33,9 7 8 13 3 4 2 0 14 10,e5c6f4907c15,True,False,False
+star/default,10,1,E0,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+chain/default,10,1,Z,9,0,30,18 19 15 14 13 12 7 8 3 0,e0c198c057dd,True,False,False
+chain/default,10,1,E0,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+tree/default,10,1,Z,9,0,13,9 14 8 13 18 7 3 12 17 19,27bedccfda9e,True,False,False
+tree/default,10,1,E0,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+hw-tree/best-qubits,10,1,Z,9,0,12,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,1,E0,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+star/default,10,2,Z,16,7,33,9 7 8 13 3 4 2 0 14 10,e5c6f4907c15,True,False,False
+star/default,10,2,E0,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+star/default,10,2,E1,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+chain/default,10,2,Z,9,0,30,18 19 15 14 13 12 7 8 3 0,e0c198c057dd,True,False,False
+chain/default,10,2,E0,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+chain/default,10,2,E1,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+tree/default,10,2,Z,9,0,13,9 14 8 13 18 7 3 12 17 19,27bedccfda9e,True,False,False
+tree/default,10,2,E0,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+tree/default,10,2,E1,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+hw-tree/best-qubits,10,2,Z,9,0,12,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,2,E0,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,2,E1,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+star/default,10,4,Z,16,7,33,9 7 8 13 3 4 2 0 14 10,e5c6f4907c15,True,False,False
+star/default,10,4,E0,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+star/default,10,4,E1,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+star/default,10,4,E2,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+star/default,10,4,E3,16,7,35,3 5 4 1 9 8 14 10 0 2,d09553de09ea,True,False,False
+chain/default,10,4,Z,9,0,30,18 19 15 14 13 12 7 8 3 0,e0c198c057dd,True,False,False
+chain/default,10,4,E0,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+chain/default,10,4,E1,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+chain/default,10,4,E2,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+chain/default,10,4,E3,9,0,32,19 15 14 13 12 7 8 3 0 1,acb4bc45015b,True,False,False
+tree/default,10,4,Z,9,0,13,9 14 8 13 18 7 3 12 17 19,27bedccfda9e,True,False,False
+tree/default,10,4,E0,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+tree/default,10,4,E1,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+tree/default,10,4,E2,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+tree/default,10,4,E3,9,0,15,9 8 10 3 7 11 5 0 2 12,cbea6d8bc71a,True,False,False
+hw-tree/best-qubits,10,4,Z,9,0,12,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,4,E0,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,4,E1,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,4,E2,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+hw-tree/best-qubits,10,4,E3,9,0,14,2 3 4 7 8 9 12 13 14 18,1fb4675a468c,True,True,True
+star/default,15,1,Z,29,15,54,7 19 14 15 16 6 5 11 4 10 8 9 13 3 12,c79a364d3b7e,True,False,False
+star/default,15,1,E0,29,15,56,7 14 19 15 16 6 5 11 4 10 8 9 3 13 12,4c28033b2d27,True,False,False
+chain/default,15,1,Z,14,0,45,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,1,E0,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+tree/default,15,1,Z,14,0,15,9 10 8 15 11 13 3 14 19 16 6 17 12 2 0,9bee15bd1a8c,True,False,False
+tree/default,15,1,E0,14,0,17,9 10 8 15 11 13 3 14 19 16 6 12 17 2 0,afbae51653ce,True,False,False
+hw-tree/best-qubits,15,1,Z,14,0,15,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,1,E0,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+star/default,15,2,Z,29,15,54,7 19 14 15 16 6 5 11 4 10 8 9 13 3 12,c79a364d3b7e,True,False,False
+star/default,15,2,E0,29,15,56,7 14 19 15 16 6 5 11 4 10 8 9 3 13 12,4c28033b2d27,True,False,False
+star/default,15,2,E1,29,15,56,13 8 2 3 0 6 5 1 10 4 14 9 15 18 12,e94d36814531,True,False,False
+chain/default,15,2,Z,14,0,45,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,2,E0,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,2,E1,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+tree/default,15,2,Z,14,0,15,9 10 8 15 11 13 3 14 19 16 6 17 12 2 0,9bee15bd1a8c,True,False,False
+tree/default,15,2,E0,14,0,17,9 10 8 15 11 13 3 14 19 16 6 12 17 2 0,afbae51653ce,True,False,False
+tree/default,15,2,E1,14,0,17,9 10 8 15 11 13 3 19 14 16 6 17 12 2 0,07a105aaed20,True,False,False
+hw-tree/best-qubits,15,2,Z,14,0,15,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,2,E0,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,2,E1,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+star/default,15,4,Z,29,15,54,7 19 14 15 16 6 5 11 4 10 8 9 13 3 12,c79a364d3b7e,True,False,False
+star/default,15,4,E0,29,15,56,7 14 19 15 16 6 5 11 4 10 8 9 3 13 12,4c28033b2d27,True,False,False
+star/default,15,4,E1,29,15,56,13 8 2 3 0 6 5 1 10 4 14 9 15 18 12,e94d36814531,True,False,False
+star/default,15,4,E2,29,15,56,13 8 2 3 0 6 5 1 10 4 14 9 15 18 12,e94d36814531,True,False,False
+star/default,15,4,E3,29,15,56,13 8 2 3 0 6 5 1 10 4 14 9 15 18 12,e94d36814531,True,False,False
+chain/default,15,4,Z,14,0,45,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,4,E0,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,4,E1,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,4,E2,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+chain/default,15,4,E3,14,0,47,15 14 13 12 7 8 3 0 1 4 9 10 11 6 5,0b5820384743,True,True,True
+tree/default,15,4,Z,14,0,15,9 10 8 15 11 13 3 14 19 16 6 17 12 2 0,9bee15bd1a8c,True,False,False
+tree/default,15,4,E0,14,0,17,9 10 8 15 11 13 3 14 19 16 6 12 17 2 0,afbae51653ce,True,False,False
+tree/default,15,4,E1,14,0,17,9 10 8 15 11 13 3 19 14 16 6 17 12 2 0,07a105aaed20,True,False,False
+tree/default,15,4,E2,14,0,17,9 10 8 15 11 13 3 19 14 16 6 17 12 2 0,07a105aaed20,True,False,False
+tree/default,15,4,E3,14,0,17,9 10 8 15 11 13 3 19 14 16 6 17 12 2 0,07a105aaed20,True,False,False
+hw-tree/best-qubits,15,4,Z,14,0,15,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,4,E0,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,4,E1,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,4,E2,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+hw-tree/best-qubits,15,4,E3,14,0,17,0 1 2 3 4 5 6 7 8 9 10 12 13 14 18,ef52877c8fe8,True,True,True
+star/default,20,1,Z,46,27,81,13 0 2 6 3 5 4 1 7 11 8 9 10 19 16 14 15 18 12 17,142ff36e699a,True,False,False
+star/default,20,1,E0,46,27,83,13 0 2 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 17 12,991249a63517,True,False,False
+chain/default,20,1,Z,22,3,66,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,1,E0,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+tree/default,20,1,Z,31,12,30,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 19 16 8 12 0,bb2e1a4ff358,True,False,False
+tree/default,20,1,E0,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+hw-tree/best-qubits,20,1,Z,19,0,21,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,1,E0,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+star/default,20,2,Z,46,27,81,13 0 2 6 3 5 4 1 7 11 8 9 10 19 16 14 15 18 12 17,142ff36e699a,True,False,False
+star/default,20,2,E0,46,27,83,13 0 2 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 17 12,991249a63517,True,False,False
+star/default,20,2,E1,46,27,83,13 2 0 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 12 17,415043e67b09,True,False,False
+chain/default,20,2,Z,22,3,66,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,2,E0,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,2,E1,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+tree/default,20,2,Z,31,12,30,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 19 16 8 12 0,bb2e1a4ff358,True,False,False
+tree/default,20,2,E0,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+tree/default,20,2,E1,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+hw-tree/best-qubits,20,2,Z,19,0,21,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,2,E0,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,2,E1,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+star/default,20,4,Z,46,27,81,13 0 2 6 3 5 4 1 7 11 8 9 10 19 16 14 15 18 12 17,142ff36e699a,True,False,False
+star/default,20,4,E0,46,27,83,13 0 2 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 17 12,991249a63517,True,False,False
+star/default,20,4,E1,46,27,83,13 2 0 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 12 17,415043e67b09,True,False,False
+star/default,20,4,E2,46,27,83,13 2 0 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 12 17,415043e67b09,True,False,False
+star/default,20,4,E3,46,27,83,13 2 0 6 3 5 4 1 7 11 8 9 10 16 19 14 15 18 12 17,415043e67b09,True,False,False
+chain/default,20,4,Z,22,3,66,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,4,E0,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,4,E1,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,4,E2,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+chain/default,20,4,E3,22,3,68,9 10 11 6 5 4 1 0 3 2 7 8 14 12 13 17 18 19 15 16,49f166ecf136,True,True,True
+tree/default,20,4,Z,31,12,30,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 19 16 8 12 0,bb2e1a4ff358,True,False,False
+tree/default,20,4,E0,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+tree/default,20,4,E1,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+tree/default,20,4,E2,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+tree/default,20,4,E3,31,12,32,18 17 9 14 7 4 5 15 13 3 2 1 10 11 6 16 19 8 12 0,621f29526280,True,False,False
+hw-tree/best-qubits,20,4,Z,19,0,21,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,4,E0,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,4,E1,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,4,E2,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
+hw-tree/best-qubits,20,4,E3,19,0,23,0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,c2dcca28b1b7,True,True,True
