@@ -1,0 +1,260 @@
+{
+  "name": "dryrun_ghz5_test",
+  "folder": "../results/raw\\dryrun_ghz5_test_20261212-232209",
+  "created_at": "2026-12-12T18:22:09.505906+00:00",
+  "backend": "garnet",
+  "optimization_level": 1,
+  "initial_layout": [
+    7,
+    8,
+    9,
+    14,
+    18
+  ],
+  "meta": {},
+  "settings": [
+    {
+      "label": "Z",
+      "shots": 4096,
+      "info": {},
+      "cz": 4,
+      "logical_2q": 4,
+      "extra_cz_from_routing": 0,
+      "depth": 7,
+      "virtual_to_physical": [
+        7,
+        8,
+        9,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 7
+        },
+        {
+          "clbit": 1,
+          "physical": 8
+        },
+        {
+          "clbit": 2,
+          "physical": 9
+        },
+        {
+          "clbit": 3,
+          "physical": 14
+        },
+        {
+          "clbit": 4,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "70011bee9f82ca5a",
+      "circuit_hash": "c7f96b7195f86ca3"
+    },
+    {
+      "label": "X",
+      "shots": 2048,
+      "info": {},
+      "cz": 4,
+      "logical_2q": 4,
+      "extra_cz_from_routing": 0,
+      "depth": 8,
+      "virtual_to_physical": [
+        7,
+        8,
+        9,
+        14,
+        18
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 7
+        },
+        {
+          "clbit": 1,
+          "physical": 8
+        },
+        {
+          "clbit": 2,
+          "physical": 9
+        },
+        {
+          "clbit": 3,
+          "physical": 14
+        },
+        {
+          "clbit": 4,
+          "physical": 18
+        }
+      ],
+      "prep_hash": "70011bee9f82ca5a",
+      "circuit_hash": "795351ee12762c76"
+    }
+  ],
+  "same_preparation_prefix": true,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 0,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 1,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 1,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 2,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 2,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 3,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 3,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 4,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 4,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 5,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 5,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 6,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 6,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 7,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 7,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 8,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 8,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 9,
+      "shots": 2048,
+      "settings": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "rep": 9,
+      "shots": 4096,
+      "settings": [
+        0
+      ],
+      "status": "planned"
+    }
+  ]
+}
