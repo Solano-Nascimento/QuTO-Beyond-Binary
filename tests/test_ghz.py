@@ -18,7 +18,7 @@ from qiskit_aer.library import SetDensityMatrix
 
 from src.ghz import create_ghz, ghz_entangling_edges
 from src.ghz_analysis import (
-    pooled_hoeffding_bound, summarize_runs, write_hardware_submission,
+    pooled_hoeffding_bound, summarize_single_run, summarize_runs, write_hardware_submission,
     write_submission_template,
 )
 from src.ghz_experiments import experiment_plan, run_ghz_experiment
@@ -148,7 +148,16 @@ class TestGHZ(unittest.TestCase):
             self.assertEqual(first["status"], "completed")
             self.assertEqual(first["data_origin"], "simulated")
             self.assertEqual(first["fidelity_lower_bound"], 1.0)
+            pilot = summarize_single_run(first)
+            self.assertEqual((pilot["p_z"], pilot["p_x"], pilot["fidelity_lower_bound"]),
+                             (1.0, 1.0, 1.0))
+            self.assertGreater(pilot["one_sided_confidence_lower_bound"], GME_THRESHOLD)
+            self.assertEqual(pilot["sample_standard_deviation_ddof1"], "N/A")
+            self.assertEqual(pilot["margin"], "N/A")
+            self.assertEqual(pilot["raw_counts"]["Z"], first["settings"]["Z"]["raw_counts"])
             self.assertEqual(second["status"], "submission_failed")
+            with self.assertRaises(ValueError):
+                summarize_single_run(second)
             with (directory / "run_001.csv").open(newline="") as handle:
                 rows = list(csv.DictReader(handle))
             self.assertEqual(len(rows), 2)
@@ -160,9 +169,10 @@ class TestGHZ(unittest.TestCase):
         records = [
             {"run_id": run_id, "status": "completed", "experiment_id": "simulated",
              "data_origin": "simulated", "fidelity_lower_bound": 1.0}
-            for run_id in (1, 2)
+            for run_id in range(1, 11)
         ]
         summary = summarize_runs(records)
+        self.assertEqual(summary["independent_runs"], 10)
         self.assertEqual(summary["sample_standard_deviation_ddof1"], 0.0)
         self.assertIsNone(summary["margin"])
         with tempfile.TemporaryDirectory() as temporary:
