@@ -1,9 +1,28 @@
 # GHZ witness work for the IQM challenge
 
-This directory adds only GHZ related code, notebooks, tests, and results. The
-existing LINKS examples and other team material remain untouched. Ten real
-LAGRANGE GHZ-5 jobs have been completed and their raw records are preserved
-under `results/raw/ghz/`. No Resonance quantum job has been submitted. .
+This directory contains GHZ code, notebooks, tests, and archived hardware
+results. The original LAGRANGE GHZ-5 series and Garnet GHZ-10 and GHZ-13
+series each have ten complete independent runs. Single Garnet GHZ-15 and
+Emerald GHZ-20 modular pilots did not meet the direct 95% certification rule.
+See [GHZ_CERTIFICATION.md](GHZ_CERTIFICATION.md) for the proof, confidence
+rules, exact results, and limitations; use the
+[offline submission notebook](notebooks/ghz_submission_reproduction.ipynb) to
+recompute official GHZ rows from raw counts. The older execution and simulation
+sections below describe their original workflows and do not imply that QPU
+jobs should be repeated.
+
+| Hardware series | Runs | Mean/raw score | Sample SD | 95% pooled/direct lower | Status |
+|---|---:|---:|---:|---:|---|
+| LAGRANGE GHZ-5 Z/X | 10 | 0.72861328125 | 0.01203502953463441 | 0.7017714432283289 | Certified; pilot selection undocumented |
+| Garnet GHZ-10 Tree Z/X | 10 | 0.59765625 | 0.015093780103345871 | 0.5708144119783289 | Certified |
+| Garnet GHZ-13 Tree modular | 10 | 0.6013309896545621 | 0.010013674769613125 | 0.5949169326647947 | Certified |
+| Garnet GHZ-15 Tree modular | 1 | 0.509848545792909 | N/A | 0.4895655166631207 | Pilot; not certified |
+| Emerald GHZ-20 Tree modular | 1 | 0.37691623895869875 | N/A | 0.3566332098289105 | Pilot; not certified |
+
+The LAGRANGE pilot's circuit hash was recovered from the archived provider job
+definition and matches all nine follow-ups. Its historical sidecar still lacks
+that field, and its influence on protocol selection is undocumented. Preserve
+that caveat when presenting the ten-run result.
 
 ## Environment and files
 
@@ -29,14 +48,18 @@ installed or upgraded. `pytest` is absent, so the tests use Python's standard
 | `notebooks/ghz_lagrange.ipynb`                          | LAGRANGE workflow; connection and QPU execution default to disabled.     |
 | `notebooks/ghz_resonance.ipynb`                         | Read-only Garnet topology, calibration, and GHZ transpilation preflight. |
 | `tests/test_ghz.py`                                     | Positive, negative, routing, and persistence tests.                      |
-| `results/raw/ghz/`                                      | LAGRANGE hardware records and calibration metadata.                      |
+| `results/raw/ghz/`                                      | LAGRANGE, Garnet, and Emerald raw GHZ records and calibration metadata.  |
+| `GHZ_CERTIFICATION.md`                                 | Final proof, statistics, results, and experimental limitations.          |
+| `notebooks/ghz_submission_reproduction.ipynb`         | Offline archived-count reproduction of official GHZ rows.               |
+| `results/processed/ghz/GHZ_PART1_SUBMISSION.csv`       | GHZ-5 confirmation row with exact Part 1 headers.                       |
+| `results/processed/ghz/GHZ_PART2_SUBMISSION.csv`       | GHZ-10 and GHZ-13 confirmation rows with exact Part 2 headers.          |
 | `results/simulated/ghz/`                                | Clearly labeled local simulation data and plots.                         |
 | `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs.  |
 | `results/processed/ghz/part1_submission_template.csv`   | GHZ-only row with result, error bar, and margin blank.                   |
 
 The root `.gitignore` excludes `tokens.json` and `.env` files. The pilot notebook
-points to the existing external `~/Desktop/untitled folder/tokens.json`; it is
-used through the IQM client's `IQM_TOKENS_FILE` mechanism and is never copied
+uses a configured external credentials file through the IQM client's
+`IQM_TOKENS_FILE` mechanism; credentials are never copied
 into this repository. Its contents are never printed or saved by this work.
 Do not run the local `хакатон/user login/__main__.py` helper in a shared output
 stream: that helper prints the access token after login.
@@ -217,7 +240,7 @@ QPU execution switch remains disabled by default.
 
 1. Open the `QuTO-Beyond-Binary` checkout in VS Code and select the `lagrange`
    kernel for `notebooks/ghz_lagrange.ipynb`. The configured
-   `TOKEN_FILE` points to the external file above; the setup cell reports whether
+   `TOKEN_FILE` points to an external file; the setup cell reports whether
    it is present without displaying its contents. Keep `EXECUTE_QPU=False`.
    Set `CONNECT_BACKEND=True` and run the first two code cells. The backend
    connection is a read-only metadata request. The topology check reads

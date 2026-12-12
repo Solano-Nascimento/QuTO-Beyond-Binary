@@ -1,0 +1,292 @@
+{
+  "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_008",
+  "sequence": 8,
+  "job_id": "01a26b35-4ea8-7551-96b7-3a58acd495b1",
+  "backend": "garnet",
+  "topology": "tree",
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "result_calibration_set_ids": [
+    "a013d180-1e85-4d9b-a2ff-815de30795a4",
+    "a013d180-1e85-4d9b-a2ff-815de30795a4"
+  ],
+  "calibration_invalid_at_preflight": false,
+  "submitted_circuit_metrics": {
+    "Z": {
+      "depth": 9,
+      "total_gate_count": 28,
+      "two_qubit_gate_count": 9,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB9",
+          "final": "QB9"
+        },
+        {
+          "logical": 1,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 2,
+          "initial": "QB8",
+          "final": "QB8"
+        },
+        {
+          "logical": 3,
+          "initial": "QB5",
+          "final": "QB5"
+        },
+        {
+          "logical": 4,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 5,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 6,
+          "initial": "QB13",
+          "final": "QB13"
+        },
+        {
+          "logical": 7,
+          "initial": "QB10",
+          "final": "QB10"
+        },
+        {
+          "logical": 8,
+          "initial": "QB6",
+          "final": "QB6"
+        },
+        {
+          "logical": 9,
+          "initial": "QB2",
+          "final": "QB2"
+        }
+      ]
+    },
+    "X": {
+      "depth": 9,
+      "total_gate_count": 28,
+      "two_qubit_gate_count": 9,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB9",
+          "final": "QB9"
+        },
+        {
+          "logical": 1,
+          "initial": "QB4",
+          "final": "QB4"
+        },
+        {
+          "logical": 2,
+          "initial": "QB8",
+          "final": "QB8"
+        },
+        {
+          "logical": 3,
+          "initial": "QB5",
+          "final": "QB5"
+        },
+        {
+          "logical": 4,
+          "initial": "QB1",
+          "final": "QB1"
+        },
+        {
+          "logical": 5,
+          "initial": "QB3",
+          "final": "QB3"
+        },
+        {
+          "logical": 6,
+          "initial": "QB13",
+          "final": "QB13"
+        },
+        {
+          "logical": 7,
+          "initial": "QB10",
+          "final": "QB10"
+        },
+        {
+          "logical": 8,
+          "initial": "QB6",
+          "final": "QB6"
+        },
+        {
+          "logical": 9,
+          "initial": "QB2",
+          "final": "QB2"
+        }
+      ]
+    }
+  },
+  "submitted_circuit_qpy_sha256": {
+    "Z": "40e08de203eb533ff2fdfd64a8f8f809fbf6a54b1fef97187f0af8bd0dc7bad7",
+    "X": "f5cc86d71d214071b04a96f30fceec502d739126a9d9e36dc1f733f4f9f23b7e"
+  },
+  "submitted_circuit_cz_physical_edges": {
+    "Z": [
+      [
+        "QB4",
+        "QB9"
+      ],
+      [
+        "QB4",
+        "QB5"
+      ],
+      [
+        "QB4",
+        "QB1"
+      ],
+      [
+        "QB2",
+        "QB1"
+      ],
+      [
+        "QB8",
+        "QB9"
+      ],
+      [
+        "QB8",
+        "QB3"
+      ],
+      [
+        "QB10",
+        "QB5"
+      ],
+      [
+        "QB6",
+        "QB5"
+      ],
+      [
+        "QB8",
+        "QB13"
+      ]
+    ],
+    "X": [
+      [
+        "QB4",
+        "QB9"
+      ],
+      [
+        "QB4",
+        "QB5"
+      ],
+      [
+        "QB4",
+        "QB1"
+      ],
+      [
+        "QB2",
+        "QB1"
+      ],
+      [
+        "QB8",
+        "QB9"
+      ],
+      [
+        "QB8",
+        "QB3"
+      ],
+      [
+        "QB10",
+        "QB5"
+      ],
+      [
+        "QB6",
+        "QB5"
+      ],
+      [
+        "QB8",
+        "QB13"
+      ]
+    ]
+  },
+  "job_parameters": {
+    "max_circuit_duration_over_t2": null,
+    "heralding_mode": "none",
+    "move_gate_validation": "strict",
+    "move_gate_frame_tracking": "full",
+    "active_reset_cycles": null,
+    "dd_mode": "disabled",
+    "dd_strategy": null,
+    "shots": 1024,
+    "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+    "qubit_mapping": null
+  },
+  "timeline": [
+    {
+      "source": "iqm-server",
+      "status": "created",
+      "timestamp": "2026-12-12T17:03:05.384152Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "received",
+      "timestamp": "2026-12-12T17:03:05.441138Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_started",
+      "timestamp": "2026-12-12T17:03:05.468391Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_ended",
+      "timestamp": "2026-12-12T17:03:05.471197Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_started",
+      "timestamp": "2026-12-12T17:03:05.497454Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_ended",
+      "timestamp": "2026-12-12T17:03:05.570475Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_started",
+      "timestamp": "2026-12-12T17:03:05.645466Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_ended",
+      "timestamp": "2026-12-12T17:03:06.455193Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_started",
+      "timestamp": "2026-12-12T17:03:06.457342Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_ended",
+      "timestamp": "2026-12-12T17:03:06.478456Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "ready",
+      "timestamp": "2026-12-12T17:03:06.481458Z"
+    },
+    {
+      "source": "iqm-server",
+      "status": "completed",
+      "timestamp": "2026-12-12T17:03:06.758141Z"
+    }
+  ],
+  "qpu_execution_seconds": 0.809727,
+  "shots_returned": {
+    "Z": 1024,
+    "X": 1024
+  }
+}

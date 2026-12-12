@@ -1,0 +1,125 @@
+{
+  "batch_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771",
+  "backend": "garnet",
+  "topology": "tree",
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "physical_mapping": [
+    "QB9",
+    "QB4",
+    "QB8",
+    "QB5",
+    "QB1",
+    "QB3",
+    "QB13",
+    "QB10",
+    "QB6",
+    "QB2"
+  ],
+  "shots_per_basis": 1024,
+  "pilot_job_id": "01a26b2f-f24f-7287-bab0-16229a7a3989",
+  "new_runs": [
+    {
+      "sequence": 2,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_002",
+      "job_id": "01a26b34-99d0-73cc-b9dc-45f8d7a67c58",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_002/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.763376,
+      "p_z": 0.740234375,
+      "p_x": 0.8583984375,
+      "fidelity_lower_bound": 0.5986328125
+    },
+    {
+      "sequence": 3,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_003",
+      "job_id": "01a26b34-a817-7623-a64c-2055e666ebbb",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_003/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.492714,
+      "p_z": 0.6982421875,
+      "p_x": 0.8671875,
+      "fidelity_lower_bound": 0.5654296875
+    },
+    {
+      "sequence": 4,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_004",
+      "job_id": "01a26b34-e664-7095-bbaf-317f45caa0da",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_004/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.763973,
+      "p_z": 0.734375,
+      "p_x": 0.8564453125,
+      "fidelity_lower_bound": 0.5908203125
+    },
+    {
+      "sequence": 5,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_005",
+      "job_id": "01a26b34-fae9-7449-aa6f-7a9e2988d50c",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_005/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.788275,
+      "p_z": 0.744140625,
+      "p_x": 0.8623046875,
+      "fidelity_lower_bound": 0.6064453125
+    },
+    {
+      "sequence": 6,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_006",
+      "job_id": "01a26b35-091d-77c8-9379-88f727f6a469",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_006/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.491166,
+      "p_z": 0.724609375,
+      "p_x": 0.876953125,
+      "fidelity_lower_bound": 0.6015625
+    },
+    {
+      "sequence": 7,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_007",
+      "job_id": "01a26b35-40a1-76f4-a61c-beb0176535ac",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_007/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.761741,
+      "p_z": 0.7265625,
+      "p_x": 0.8740234375,
+      "fidelity_lower_bound": 0.6005859375
+    },
+    {
+      "sequence": 8,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_008",
+      "job_id": "01a26b35-4ea8-7551-96b7-3a58acd495b1",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_008/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.809727,
+      "p_z": 0.73046875,
+      "p_x": 0.861328125,
+      "fidelity_lower_bound": 0.591796875
+    },
+    {
+      "sequence": 9,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_009",
+      "job_id": "01a26b35-5cc0-701b-a294-6ee8e2ea99a8",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_009/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.269134,
+      "p_z": 0.7275390625,
+      "p_x": 0.8642578125,
+      "fidelity_lower_bound": 0.591796875
+    },
+    {
+      "sequence": 10,
+      "experiment_id": "ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_010",
+      "job_id": "01a26b35-989a-7607-9c96-e3904776c00f",
+      "raw_record": "results/raw/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_run_010/run_001.json",
+      "metadata_status": "saved",
+      "qpu_execution_seconds": 0.774464,
+      "p_z": 0.7451171875,
+      "p_x": 0.8798828125,
+      "fidelity_lower_bound": 0.625
+    }
+  ],
+  "status": "analysis_completed",
+  "summary_path": "results/processed/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_summary.json",
+  "part2_row_path": "results/processed/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_part2.csv",
+  "comparison_plot_path": "results/processed/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_star_vs_tree.png"
+}

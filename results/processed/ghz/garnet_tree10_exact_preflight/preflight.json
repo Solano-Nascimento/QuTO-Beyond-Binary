@@ -1,0 +1,156 @@
+{
+  "backend": "garnet",
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "topology": "tree",
+  "n_qubits": 10,
+  "shots_per_basis": 1024,
+  "circuit_info": {
+    "Z": {
+      "depth": 9,
+      "native_cz": 9,
+      "total_two_qubit": 9,
+      "initial_mapping": [
+        "QB9",
+        "QB4",
+        "QB8",
+        "QB5",
+        "QB1",
+        "QB3",
+        "QB13",
+        "QB10",
+        "QB6",
+        "QB2"
+      ],
+      "final_mapping": [
+        "QB9",
+        "QB4",
+        "QB8",
+        "QB5",
+        "QB1",
+        "QB3",
+        "QB13",
+        "QB10",
+        "QB6",
+        "QB2"
+      ],
+      "operations": {
+        "r": 19,
+        "measure": 10,
+        "cz": 9
+      },
+      "qpy_sha256": "40e08de203eb533ff2fdfd64a8f8f809fbf6a54b1fef97187f0af8bd0dc7bad7",
+      "cz_physical_edges": [
+        [
+          "QB4",
+          "QB9"
+        ],
+        [
+          "QB4",
+          "QB5"
+        ],
+        [
+          "QB4",
+          "QB1"
+        ],
+        [
+          "QB2",
+          "QB1"
+        ],
+        [
+          "QB8",
+          "QB9"
+        ],
+        [
+          "QB8",
+          "QB3"
+        ],
+        [
+          "QB10",
+          "QB5"
+        ],
+        [
+          "QB6",
+          "QB5"
+        ],
+        [
+          "QB8",
+          "QB13"
+        ]
+      ]
+    },
+    "X": {
+      "depth": 9,
+      "native_cz": 9,
+      "total_two_qubit": 9,
+      "initial_mapping": [
+        "QB9",
+        "QB4",
+        "QB8",
+        "QB5",
+        "QB1",
+        "QB3",
+        "QB13",
+        "QB10",
+        "QB6",
+        "QB2"
+      ],
+      "final_mapping": [
+        "QB9",
+        "QB4",
+        "QB8",
+        "QB5",
+        "QB1",
+        "QB3",
+        "QB13",
+        "QB10",
+        "QB6",
+        "QB2"
+      ],
+      "operations": {
+        "r": 19,
+        "measure": 10,
+        "cz": 9
+      },
+      "qpy_sha256": "f5cc86d71d214071b04a96f30fceec502d739126a9d9e36dc1f733f4f9f23b7e",
+      "cz_physical_edges": [
+        [
+          "QB4",
+          "QB9"
+        ],
+        [
+          "QB4",
+          "QB5"
+        ],
+        [
+          "QB4",
+          "QB1"
+        ],
+        [
+          "QB2",
+          "QB1"
+        ],
+        [
+          "QB8",
+          "QB9"
+        ],
+        [
+          "QB8",
+          "QB3"
+        ],
+        [
+          "QB10",
+          "QB5"
+        ],
+        [
+          "QB6",
+          "QB5"
+        ],
+        [
+          "QB8",
+          "QB13"
+        ]
+      ]
+    }
+  },
+  "validation_passed": true
+}

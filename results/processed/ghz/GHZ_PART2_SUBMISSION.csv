@@ -1,0 +1,3 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),Std-dev,Margin,Raw / processed,Link to notebook
+GHZ-10,"Two-setting GHZ fidelity witness (Tree, IQM Garnet)",0.59765625,0.5,0.015093780103345871,6.469966392206305,Raw,notebooks/ghz_submission_reproduction.ipynb
+GHZ-13,"k=13 modular GHZ fidelity witness (Tree, IQM Garnet)",0.6013309896545621,0.5,0.010013674769613125,10.119261109024114,Raw,notebooks/ghz_submission_reproduction.ipynb
