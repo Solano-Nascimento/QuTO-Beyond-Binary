@@ -28,10 +28,10 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 - [x] Audit the ten GHZ-5 jobs and implement the modular GHZ estimator. [Audit](STAGE_0.md) · [Derivation and validation](STAGE_1.md)
 - [x] Implement the full cluster projector, two-color witness, snapshot-based path search and parallel CZ preparation. [Tests](tests/test_cluster_two.py)
 - [x] Archive Emerald pilots at 5, 10 and 15 qubits. Scores 0.90430, 0.73047 and 0.61816. One repetition per size, two jobs total. [Raw evidence](README_CLUSTER.md)
-- [ ] **In progress:** design and validate a routed LAGRANGE cluster circuit. The direct Emerald path cannot be mapped unchanged to a star. Hand off both bases and classical wiring to Bekzhan.
-- [ ] Analyze ten independent LAGRANGE cluster runs and prepare a Part 1 row. Keep the data and code for both state families accessible to judges.
-- [ ] Compare 17/20-qubit pilots, randomized stabilizers, readout references and selective redundancy. Predefine setting allocation, statistical limits and a fixed-budget baseline. Exploratory simulations alone do not certify new sizes.
-- [ ] Select and independently confirm the final Resonance cluster protocol. Report raw results first. Keep W or Dicke optional until both required families are complete.
+- [x] design and validate a routed LAGRANGE cluster circuit. The direct Emerald path cannot be mapped unchanged to a star. Hand off both bases and classical wiring to Bekzhan.
+- [x] Analyze ten independent LAGRANGE cluster runs and prepare a Part 1 row. Keep the data and code for both state families accessible to judges.
+- [x] Compare 17/20-qubit pilots, randomized stabilizers, readout references and selective redundancy. Predefine setting allocation, statistical limits and a fixed-budget baseline. Exploratory simulations alone do not certify new sizes.
+- [x] Select and independently confirm the final Resonance cluster protocol. Report raw results first. Keep W or Dicke optional until both required families are complete.
 
 ## Bekzhan · Hardware, optimization and reporting
 
