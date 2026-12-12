@@ -59,3 +59,22 @@ These three commands run offline. Test counts depend on the branches present. Av
 ## Joint review before hardware
 
 Agree on the target, witness, threshold, layout, allocation and confidence rule in advance. For confirmation plan at least ten independent runs and request explicit authorization for the budget. The ten LAGRANGE records support only the original Z/X analysis. The modular study is synthetic. For the second state family, Solano will compare the full cluster stabilizer expansion with a two-setting graph witness. Keep state-specific scoring separate even when measurement storage is shared.
+
+## Bereke Progress Update
+GHZ Entanglement — Progress Update
+
+Implemented and validated the original two-setting GHZ entanglement witness.
+
+Certified GHZ-5 on LAGRANGE with a mean score of 0.7286 over 10 independent runs.
+
+Certified GHZ-10 on Garnet with a mean score of 0.5977 over 10 independent runs.
+
+Compared Star, Chain and Tree architectures and investigated noise sensitivity through simulations up to 50 qubits.
+
+Integrated Bekzhan’s hardware-aware optimization and validated Solano’s modular witness through 432,000 synthetic repetitions and 27 focused tests.
+
+Successfully certified GHZ-13 on Garnet using the modular witness: mean score 0.6013, SD 0.0100, margin 10.12, with all 10 independent repetitions certified.
+
+Tested GHZ-20 on Emerald, obtaining a witness score of 0.3769. Certification was unsuccessful.
+
+All experimental results were obtained without post-selection or readout mitigation. Raw counts, job IDs, calibration records and statistical analyses are preserved.
