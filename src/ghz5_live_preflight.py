@@ -11,7 +11,9 @@ from .ghz_witness import estimate_witness, hoeffding_fidelity_lower_bound
 
 LOCK = "78ca3e2f-e0df-4052-97f9-9072f9c10c58"
 OUTPUT = ROOT / "results/processed/ghz/ghz5_lagrange_tomography_manifest.json"
-SHOTS = 1024
+ORIGINAL = OUTPUT
+OUTPUT = ORIGINAL.with_name("ghz5_lagrange_tomography_512_manifest.json")
+SHOTS = 512
 PENALTY = sqrt(log(20)*5/(32*SHOTS))
 
 
@@ -61,12 +63,12 @@ def prepare(backend):
                     "analyser axis")
         rows.append(dict(setting=s, depth=plan[s].depth(), sha256=digest(native)))
     check_default(backend)
-    manifest = dict(status="HOLD until Cluster-5 completes, budget and queue checked",
+    manifest = dict(status="HOLD pending budget and queue verification",
                     backend=topology["backend"], calibration_set_id=LOCK,
                     policy="https://pages.linksfoundation.com/links-iqm-spark/docs/01-Usage/#machine-load-policies",
                     concurrent_shots_cap=2500000, sdk_max_circuits=backend.max_circuits,
                     jobs=1, shots_per_circuit=SHOTS, total_shots=243*SHOTS,
-                    execution_seconds_estimate=[102,105], cz_per_circuit=4,
+                    execution_seconds_estimate=[51,53], cz_per_circuit=4,
                     logical_to_physical=mapping, classical_bits=list(range(5)),
                     setting_order="q0..q4", histogram_order="c4..c0",
                     prefix_sha256=digest(ops[:-5]), measurements_sha256=digest(ops[-5:]),
@@ -75,6 +77,7 @@ def prepare(backend):
                     guard="Check default before, during and after. Require returned calibration ID. Quarantine on mismatch or missing provenance.",
                     primary="Linear GHZ+ fidelity, direct one-sided Hoeffding 95% lower > 0.5",
                     penalty=PENALTY, secondary="PSD projection descriptive only. Same-job ZZZZZ/XXXXX witness with historical union bound. No mitigation or post-selection.")
+    require(rows == json.loads(ORIGINAL.read_text())["batch"], "original batch drift")
     if OUTPUT.exists():
         require(json.loads(OUTPUT.read_text()) == manifest, "frozen manifest changed")
     return job, manifest

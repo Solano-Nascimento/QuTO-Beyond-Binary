@@ -59,3 +59,8 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 2026-12-13 · LAGRANGE live tomography preflight
 - Authenticated read-only. Validated one local 243-circuit IQM definition against the archived star preparation and wiring. Frozen manifest and calibration guards in ghz5_lagrange_tomography_manifest.json and src/ghz5_live_preflight.py. Rebuild with prepare(backend) and check_default(backend) at each poll. Compare only a complete matched return via compare(counts, returned_calibration).
 - Provider policy limits concurrent shots to 2.5 million. No 20-circuit cap found. Plan 248,832 shots, about 102–105 execution seconds. Hold for Cluster-5, queue and budget. No jobs submitted.
+
+## 2026-12-13 · LAGRANGE 512-shot readiness
+- Verified ten collected Cluster-5 jobs and complete returned counts in Bekzhan’s 5bb38a5. Last collection 00:21:31 Rome time. Provider status operational and live calibration unchanged.
+- Prepared a separate 512-shot manifest and switched the preflight and analysis to 512. All 243 fingerprints match the original. One planned job, 124,416 shots, estimated 51–53 execution seconds, direct one-sided 95% penalty 0.030236152814101167.
+- Hold for dashboard verification of project balance and concurrent shots. Project views returned HTTP 401 and the SDK did not provide an active project job list. No submission.

@@ -1,0 +1,1257 @@
+{
+  "status": "HOLD pending budget and queue verification",
+  "backend": "Links Foundation Spark at Polito",
+  "calibration_set_id": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "policy": "https://pages.linksfoundation.com/links-iqm-spark/docs/01-Usage/#machine-load-policies",
+  "concurrent_shots_cap": 2500000,
+  "sdk_max_circuits": null,
+  "jobs": 1,
+  "shots_per_circuit": 512,
+  "total_shots": 124416,
+  "execution_seconds_estimate": [
+    51,
+    53
+  ],
+  "cz_per_circuit": 4,
+  "logical_to_physical": [
+    "QB3",
+    "QB1",
+    "QB2",
+    "QB4",
+    "QB5"
+  ],
+  "classical_bits": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "setting_order": "q0..q4",
+  "histogram_order": "c4..c0",
+  "prefix_sha256": "f93c374f85e953109d1725a1464d35661bf1e811ebfd50a24859259ce69af5f1",
+  "measurements_sha256": "6da4fa5e161785cb6d54fed64c1e65a65ec5ed41d9f1aad7eff46e7f585aa9af",
+  "digest_format": "SHA256 compact sorted JSON of IQM dataclass fields",
+  "shuffle_seed": 513,
+  "batch": [
+    {
+      "setting": "XXXZX",
+      "depth": 8,
+      "sha256": "a7971f204748c9afc52179d903ee1ce793adee14a6930cc66e3c6dbd4d2525f5"
+    },
+    {
+      "setting": "YYXXX",
+      "depth": 8,
+      "sha256": "7d7d07baacb92439523c6d4a84e8f3316bf22060080f2464e22bee49aeb15ba7"
+    },
+    {
+      "setting": "XYXZY",
+      "depth": 8,
+      "sha256": "f59e2073264cc16626ad99bb9997a850de32f128474bcac02a740527389d1f74"
+    },
+    {
+      "setting": "ZZZZZ",
+      "depth": 7,
+      "sha256": "30667ec585a4e2c891de3a7e50a9b0740c40f65d6faa8a38389dfa5d41222aed"
+    },
+    {
+      "setting": "ZYZYY",
+      "depth": 8,
+      "sha256": "484d334dfe98e94d9baa854c7163ec5aebe667398226d2d8125059b2ae55c9db"
+    },
+    {
+      "setting": "XYZXX",
+      "depth": 8,
+      "sha256": "d126267696356442560a6e39d079c00e55e1ca42d70a773e6a6d4e5c7c9f57f3"
+    },
+    {
+      "setting": "XXZXZ",
+      "depth": 7,
+      "sha256": "4b8498190d42e3a545a989bf0df799b6d23c93233961bfecea7f432e3c4ea1eb"
+    },
+    {
+      "setting": "XYYYZ",
+      "depth": 7,
+      "sha256": "5348af619b8182a7f6074e784dfaa53c8b4564fc93a4aaf896080cc9c1262d9e"
+    },
+    {
+      "setting": "YXXYY",
+      "depth": 8,
+      "sha256": "d5944b7e4780de248db918ff120583837707fb830dc05fae504aadafa98ef576"
+    },
+    {
+      "setting": "YXZXX",
+      "depth": 8,
+      "sha256": "5dac35fb4bb4519b8d913862bde99005753b64e5db7a12801dfd371564f541e1"
+    },
+    {
+      "setting": "YYYXX",
+      "depth": 8,
+      "sha256": "8d591e735b8f818f92759e4fec86fc9722238c80b7271a98ad9f15a90ca44cf1"
+    },
+    {
+      "setting": "XZZZX",
+      "depth": 8,
+      "sha256": "91081e7f7bff46a7083f3568871619069c241b1a53a8da50081eead1f6f4796c"
+    },
+    {
+      "setting": "XZXYY",
+      "depth": 8,
+      "sha256": "e11f99e954bddecca00247df99b1bf76d07bb65371669dcac47a7f998758d938"
+    },
+    {
+      "setting": "ZXZZY",
+      "depth": 8,
+      "sha256": "94d64819454d9247fbe5a2338df0155a4793b2112c1cd72d7ff3cd24609a3ba0"
+    },
+    {
+      "setting": "ZXXXY",
+      "depth": 8,
+      "sha256": "4415d599d8d1c0df331272cd9f6425b7fbb6366fd648e67b685ec2a4ed5488bf"
+    },
+    {
+      "setting": "XYZYY",
+      "depth": 8,
+      "sha256": "d5aeb15b0b70829d65dc0216d450f62dd445bf48f39b857ef8d22bd18cbc73fb"
+    },
+    {
+      "setting": "YXZYX",
+      "depth": 8,
+      "sha256": "ddda8e3f052e8d68420bc9203858bd85464fa38e14666f505094f845ed3a8a82"
+    },
+    {
+      "setting": "XYZZZ",
+      "depth": 7,
+      "sha256": "abb99893dcade9ffe4e54196ff20268337877db6835ea305f7a14a28bd546037"
+    },
+    {
+      "setting": "ZXYYY",
+      "depth": 8,
+      "sha256": "f76a47acc59807042da742c988c01b0c01c5d8ab1c901d0f7a800cf247e16c3c"
+    },
+    {
+      "setting": "XZXZX",
+      "depth": 8,
+      "sha256": "97ed45032b90860518acccbc0fa715c1fa5295d0c507d79fce54ae2519c7cb66"
+    },
+    {
+      "setting": "XZYXY",
+      "depth": 8,
+      "sha256": "4ce517fa591ae7e4b25be2f07e1f146e65142e84b92a754ab9c2dc040e1dd610"
+    },
+    {
+      "setting": "XXZXX",
+      "depth": 8,
+      "sha256": "cb8f5dc6177db6e47a8e1dd9429d83cf699664ae002ed9fd0f4d9234c45f4f43"
+    },
+    {
+      "setting": "ZXYYZ",
+      "depth": 7,
+      "sha256": "f8bd6a77867f3849cdf8703ba9aa0b337fc33f042c064c704f3e885f56e829cf"
+    },
+    {
+      "setting": "YYZZZ",
+      "depth": 7,
+      "sha256": "589d28df1ddaef92710deaed482fbb3e52e659d0287d6d2881b00a1b5a86ba78"
+    },
+    {
+      "setting": "YXYXZ",
+      "depth": 7,
+      "sha256": "5fc5a9b935ddeefa397cd07513ada2c90aa7fdace6630aa850d3b195ab90334d"
+    },
+    {
+      "setting": "ZXXYY",
+      "depth": 8,
+      "sha256": "cad8c8cc40621b205fc970099c913cb770aa7e9802eb04b93528e0124d2ebca8"
+    },
+    {
+      "setting": "XYYYY",
+      "depth": 8,
+      "sha256": "e5aaad1ffe96d3a3987c7df7019010c66e8ed20f1fb4c71b730658c0a4c44b84"
+    },
+    {
+      "setting": "ZXYZY",
+      "depth": 8,
+      "sha256": "c084ccdf0d477e660123990846cb03445e7b68d40ff63232d7ab37bcfef7a2a7"
+    },
+    {
+      "setting": "YXZZY",
+      "depth": 8,
+      "sha256": "f0bcc576ffb2cb5672650c798aee7262f099686fb486f15acbf6da33626a4798"
+    },
+    {
+      "setting": "YXXZX",
+      "depth": 8,
+      "sha256": "33a5893f0234ba74b966ec06bb7ec30e0e69e9f81dde79212cc43b8bff68d353"
+    },
+    {
+      "setting": "YYZXZ",
+      "depth": 7,
+      "sha256": "61ff9d2c3083efca93842ae520491248dbdd4407096e3ffc6b525752054c4b06"
+    },
+    {
+      "setting": "XYXXZ",
+      "depth": 7,
+      "sha256": "66b48692b66a18e1ba6264f354e0e0b4d2feee904ae5ea9cb53f6184a21411b8"
+    },
+    {
+      "setting": "YZZZZ",
+      "depth": 7,
+      "sha256": "dd39612a83ab826fa551e045e878dfa40d23765f9b2b7fa17e15b63d7c715f16"
+    },
+    {
+      "setting": "XYYZY",
+      "depth": 8,
+      "sha256": "b64da59f7dbf15868d5055daa30dfa8fdf19f1947d92fc57f39ff3026a79d1eb"
+    },
+    {
+      "setting": "ZYZYZ",
+      "depth": 7,
+      "sha256": "0dbd5753615b9cd2619aadfeebad9ce2c007349ab9b55e4bbdef03ec4796b43b"
+    },
+    {
+      "setting": "YZZXX",
+      "depth": 8,
+      "sha256": "f9224383a43f511a28ceab31e820c791ec89201b3f7663454294c648471c4d4d"
+    },
+    {
+      "setting": "XYYZZ",
+      "depth": 7,
+      "sha256": "b3b597957abe27c4c65b41d8d6727eff4dcaf0783a8848f805169bef13cc0f94"
+    },
+    {
+      "setting": "XZYXZ",
+      "depth": 7,
+      "sha256": "dc7748bf3f8483b38cfb554084c4852b8c5af21486e0802961f49d0a8b64194d"
+    },
+    {
+      "setting": "XXXZY",
+      "depth": 8,
+      "sha256": "927330fbfec58bfc151fdcaa3e3644bab0882dfbc17155390c50fe45604133f4"
+    },
+    {
+      "setting": "YZYXZ",
+      "depth": 7,
+      "sha256": "e150665e7192e47f905a1b3d4adc74fc5610c5990ade67aefae768d9cf00796d"
+    },
+    {
+      "setting": "XYYXZ",
+      "depth": 7,
+      "sha256": "ebbe17c055bff03c1c6add4f7850bb90e2d100c31ff8bb44660925a8f5627dc5"
+    },
+    {
+      "setting": "ZZYZX",
+      "depth": 8,
+      "sha256": "2354abe9ab63e3687db746cd6d40196be29701ef6478e74cb8be72c63eb0eb22"
+    },
+    {
+      "setting": "XYZXZ",
+      "depth": 7,
+      "sha256": "49003544af030cb3f059993ec3f5d6afd2540dc80531a51a3e3a6311be64771d"
+    },
+    {
+      "setting": "ZXYYX",
+      "depth": 8,
+      "sha256": "26ae4d96d581858554132ba2ffc53d3aa260eeb5673c680b4ae29925d78bfedb"
+    },
+    {
+      "setting": "ZXYXX",
+      "depth": 8,
+      "sha256": "614f165a199e1cb7e3c306af49ea8ab8136da0e8519d72bf1166b02b10230398"
+    },
+    {
+      "setting": "XZYYX",
+      "depth": 8,
+      "sha256": "560145bee4864d17665763106a4fc068c85fffc9c5d3d2e6b215df10f8670463"
+    },
+    {
+      "setting": "YYZXX",
+      "depth": 8,
+      "sha256": "e5d3c76d6630f568d1495e8d8d1babc931f2989860e129fae069c139244e161b"
+    },
+    {
+      "setting": "YYXYZ",
+      "depth": 7,
+      "sha256": "d209857925899b15ee6fea560c833fe21000964960f7db546e2719b737c66d1b"
+    },
+    {
+      "setting": "XXZZY",
+      "depth": 8,
+      "sha256": "eb7ec75326b29a6526d47a680e40a3e3347ce2149c02b4ee50cec98f06ec5ad1"
+    },
+    {
+      "setting": "YYZZY",
+      "depth": 8,
+      "sha256": "132fc58e8aa52eb02de6d017eab3e5f605e47b2a31c30ed79aa4747f5fabb59b"
+    },
+    {
+      "setting": "ZXZZX",
+      "depth": 8,
+      "sha256": "c1a052313a5a1a34d1cd9f54746db7190129804c62a6946bf619a06a59290504"
+    },
+    {
+      "setting": "ZXZXZ",
+      "depth": 7,
+      "sha256": "99c9cafe5b78c1befd0923f5045287dd1b28eadaa5aef553a29be48b31c60d99"
+    },
+    {
+      "setting": "ZYYYX",
+      "depth": 8,
+      "sha256": "52a419bd8083c0c33c4640eb6ee791c68eae42e4d2f07658596d03c24d7a182f"
+    },
+    {
+      "setting": "ZZXXX",
+      "depth": 8,
+      "sha256": "a53f96dbd34b563b12a5d1f0c142484f483d8fc331843d9c01a84f9b4f641786"
+    },
+    {
+      "setting": "ZZXZX",
+      "depth": 8,
+      "sha256": "448cf365116b48c6a794e3d3906a73b76d2669b6d52d6311041c0bdd7086a27d"
+    },
+    {
+      "setting": "YZZXY",
+      "depth": 8,
+      "sha256": "a8ceb923e84fced7c1d0cfab4bb050b273076b2b8f19b1276384c29cf1d55ce6"
+    },
+    {
+      "setting": "ZZZYZ",
+      "depth": 7,
+      "sha256": "10a0fc340b3c8d8db8629d8016b3fbdc81c937f5a2895bc5149705eba918adf6"
+    },
+    {
+      "setting": "ZYXXY",
+      "depth": 8,
+      "sha256": "fda4ff7762d5fa6f490b89e617a7285ec696f1a674ec09e950d5b5ff0eea63bd"
+    },
+    {
+      "setting": "YZXZZ",
+      "depth": 7,
+      "sha256": "7ead2164b6453511e2b4faec879f73f5c92248a7e55bd7bba07b1fb81272e0b8"
+    },
+    {
+      "setting": "YYZZX",
+      "depth": 8,
+      "sha256": "cfa57e2e4080a4b396f77e9903668ac7b597eccbc51c3295106db44ac492f3ef"
+    },
+    {
+      "setting": "XYXYY",
+      "depth": 8,
+      "sha256": "aed934eac09ab1db47430c64cf506dfcf027a55be68880ebbaec05294d2c607f"
+    },
+    {
+      "setting": "YZXZX",
+      "depth": 8,
+      "sha256": "74f231d8413267c79043fdb9acd5504a1ad399c23cf6b03cf8e4f628dd65ccff"
+    },
+    {
+      "setting": "YYXZZ",
+      "depth": 7,
+      "sha256": "2fc579991a6419fafba4f5a6a10e1c4bfee5fef7f2430ae396e80560f41352f9"
+    },
+    {
+      "setting": "YYXZY",
+      "depth": 8,
+      "sha256": "a459e200d2a1393248a05b46387131ac853b0cf5f8ca01fc8c4785d7fe5b78f1"
+    },
+    {
+      "setting": "YZZYY",
+      "depth": 8,
+      "sha256": "5874b2e115b23ad5f4cb21d9dccc16348718fcaa655015edbe789e2bd4c9fb8e"
+    },
+    {
+      "setting": "XXYYY",
+      "depth": 8,
+      "sha256": "3d4f0a1181301ebf8445186ca23884c15e038ec4678f2d49fa21044ff5e9293f"
+    },
+    {
+      "setting": "YZYXX",
+      "depth": 8,
+      "sha256": "ba5a2697f195719e87ae5ecf0ab38c5ad6e3cc6ad2cf3ceff69538273a84cc9b"
+    },
+    {
+      "setting": "YXYYY",
+      "depth": 8,
+      "sha256": "da663562d57bbbe8a50018de208d24fb4db065f6b0e85e3b4801b4be985584df"
+    },
+    {
+      "setting": "XXYXY",
+      "depth": 8,
+      "sha256": "63fceae1821c282130d81e2fbab1e28bbddd569bb52e6d4f29a599d96a4997d3"
+    },
+    {
+      "setting": "ZZYYZ",
+      "depth": 7,
+      "sha256": "106c0563f1f83f36a5d779b6cb19680e74c5690abb2804b430624ff27785b537"
+    },
+    {
+      "setting": "XXYZX",
+      "depth": 8,
+      "sha256": "2430965b7c657d458a5aebae5647a155ee6378614e96a3a727ee6704fe425511"
+    },
+    {
+      "setting": "ZZZZX",
+      "depth": 8,
+      "sha256": "c9a04d08a45a9fc353f9be9c702c18bc2a3a711024af9200c7aa3d95a9b9719f"
+    },
+    {
+      "setting": "ZZYXZ",
+      "depth": 7,
+      "sha256": "cc5838a40eb49861f896ffebdd95efa2a59ed77293a35e04fe2d32b4833fe12a"
+    },
+    {
+      "setting": "XYZYZ",
+      "depth": 7,
+      "sha256": "c3aa9a5fc162da92c3dff6ac3f066c90a024aefe9cee0b96c3d696c9f8f6d74a"
+    },
+    {
+      "setting": "YXZYY",
+      "depth": 8,
+      "sha256": "ef87b9f06db5384fe85dcce88a350b967f83a023efe2ead1bb43158c76b40957"
+    },
+    {
+      "setting": "ZYYZZ",
+      "depth": 7,
+      "sha256": "4dc2342c49ca84dd9bfb8b83fa0f5631d4a2fb279a6b6cd47ed0fce6d3f66159"
+    },
+    {
+      "setting": "ZYXZX",
+      "depth": 8,
+      "sha256": "e7eaf584907a6cb7d0cfa15441aad637abb1141ea59ec9be4a54ac6ec638d179"
+    },
+    {
+      "setting": "XZZYY",
+      "depth": 8,
+      "sha256": "475d1b0affe37e1b2f2a46e580040e69123e1e5d43308d8a6d44abae1f48df4e"
+    },
+    {
+      "setting": "ZYYYZ",
+      "depth": 7,
+      "sha256": "1908ab6718fd3ebfee8e3bc62702838ef4fea6a5111ae39b0e2fe4965a78e492"
+    },
+    {
+      "setting": "YZXXZ",
+      "depth": 7,
+      "sha256": "c70716fd6f2ac858d5da0d3668a114311cfcf1286256292c3a88f72da20c27e4"
+    },
+    {
+      "setting": "ZYXYY",
+      "depth": 8,
+      "sha256": "d3e29543fe392fbe66ef1b038bdb378dfc19c500cb49b6c2549549452d48fab0"
+    },
+    {
+      "setting": "YZYZZ",
+      "depth": 7,
+      "sha256": "40ca62d9cffbc39eb0fffff33f9a275b8a20ced17833fd3513d04bfe24bab9bb"
+    },
+    {
+      "setting": "ZYXYZ",
+      "depth": 7,
+      "sha256": "d09ed0c5443d094b4c0f2be732f63946c8da12798046ca38ff09ec22f4b0b14e"
+    },
+    {
+      "setting": "ZZYXX",
+      "depth": 8,
+      "sha256": "c9a63cb263e8d335dfa95b159570e297d6e9f0aedad04bbae7ed10487348d52e"
+    },
+    {
+      "setting": "YYXXY",
+      "depth": 8,
+      "sha256": "4da17020c65dfe5df4290a5f10c4b0858cde35ea4d18a97876440f752a0a4569"
+    },
+    {
+      "setting": "XXZZZ",
+      "depth": 7,
+      "sha256": "63daf9fc2e8d5ecf2d43bbfd66afba0cada9a4214bfeb2d18088203bd713fd04"
+    },
+    {
+      "setting": "ZXXZY",
+      "depth": 8,
+      "sha256": "76e344dd4d5b63d194cf2d8d4e7c04365dbff58b72c03f9f05fd58253b7defcf"
+    },
+    {
+      "setting": "XZYYZ",
+      "depth": 7,
+      "sha256": "ed08aaa4d41f4a76c5a04d74c6a06f3f5e99938c15b3ce6788a33578144bb3b6"
+    },
+    {
+      "setting": "YZZXZ",
+      "depth": 7,
+      "sha256": "591779223eb34f308de128a2ecbc20e9f3e9512a8bc1dfeb2eb00d901e1550a1"
+    },
+    {
+      "setting": "ZYXYX",
+      "depth": 8,
+      "sha256": "350c46448a2f83a38d87dcde1a1e0e100f5bfd3af073982c527e5eb5c61f98aa"
+    },
+    {
+      "setting": "ZZZXY",
+      "depth": 8,
+      "sha256": "f01a8f7dbfbe8e270fa945e62b210fb5b912dde688821c1c27194d6ef0adaef3"
+    },
+    {
+      "setting": "XZYYY",
+      "depth": 8,
+      "sha256": "744235ea66ccc276d97aadd1da636cc5f0ec0b77c9ac274351a0b8319d1fc580"
+    },
+    {
+      "setting": "YYYYZ",
+      "depth": 7,
+      "sha256": "0a5223b915d2096e1ed28db8d94d28f933042b1515d6741aedd45e6adafab21c"
+    },
+    {
+      "setting": "XZZXX",
+      "depth": 8,
+      "sha256": "36bfb4d051244fe91f2a56221faaf7c927ea367d8968ccc5772daa599eba56cf"
+    },
+    {
+      "setting": "ZZXZZ",
+      "depth": 7,
+      "sha256": "9d312d62e3919f7de76d40aa9cdb05a21de795b86091205c183cb314f8b317b3"
+    },
+    {
+      "setting": "ZYZXZ",
+      "depth": 7,
+      "sha256": "9a9a1b884ea3e964ba3fd566a6cff2a965a019b57c060996e45d664e2ec8a030"
+    },
+    {
+      "setting": "ZZXXY",
+      "depth": 8,
+      "sha256": "d80da9c727f299fd56e015ec72d52da50c4bd5f866fdb2fc6ff7821e594503ba"
+    },
+    {
+      "setting": "ZYZZY",
+      "depth": 8,
+      "sha256": "f6fd05547385940bd81a3ddcf215ca23799e4c4a0bb68ee02128923055fe7455"
+    },
+    {
+      "setting": "XZYZY",
+      "depth": 8,
+      "sha256": "04558487d67aec4c379ba1074634a5ce0d8a67afbd9a0f3ba57cc07184db3c0d"
+    },
+    {
+      "setting": "YXYXY",
+      "depth": 8,
+      "sha256": "b0b6121b5a3ac407fb3efe43557eda36d278eca801c56bb5ee3e4959407ebab5"
+    },
+    {
+      "setting": "ZXZXX",
+      "depth": 8,
+      "sha256": "6bd8d1306f18550f47472b799b23d30fcbba65877b0c02841e292d323eae7e3d"
+    },
+    {
+      "setting": "YYZXY",
+      "depth": 8,
+      "sha256": "675c8a595274fa03d327ed029a358ccba58ba2c141e6fd2f74891b38bf3b7f73"
+    },
+    {
+      "setting": "YZXYY",
+      "depth": 8,
+      "sha256": "d2ed40f2b9cc64e8c318fd2452f3fd7d8bc3c2c7b37b9ae62d44ddcf850bcaac"
+    },
+    {
+      "setting": "ZXZYY",
+      "depth": 8,
+      "sha256": "7a66f316a9c2690ded4d2c3be95e710e5d0a45551a6a786748efe224ad19a62c"
+    },
+    {
+      "setting": "YZYYZ",
+      "depth": 7,
+      "sha256": "e89386e2a9706eb6a88dd97d37d049f501cbe8eefa6e630efdefbada546c0af5"
+    },
+    {
+      "setting": "XZYZZ",
+      "depth": 7,
+      "sha256": "6fcd0acbf779ffb0e0d63a2e1a9d060d5aaf99ae5bff14d61e06f3b85f6fc449"
+    },
+    {
+      "setting": "XYXXY",
+      "depth": 8,
+      "sha256": "671beab2af9b32a5dfea11f281075ec082d2af1450c47941bdaa4297740830fc"
+    },
+    {
+      "setting": "ZYYYY",
+      "depth": 8,
+      "sha256": "e8470b6fb12ce39600d0837a5d0b645733425ab245a7b8fe3c19d513c942f9ab"
+    },
+    {
+      "setting": "YZYYY",
+      "depth": 8,
+      "sha256": "5b432c77055f77ac581ab45b26c7d2957436806925d94db0185a24c21ced3cf9"
+    },
+    {
+      "setting": "XXZYY",
+      "depth": 8,
+      "sha256": "55de6727b16eeabd61080c98adb8706ef2b881bdd00d632313f54977a980bab6"
+    },
+    {
+      "setting": "ZYXXX",
+      "depth": 8,
+      "sha256": "72a429e208bcd04533b60d56ac9727212e16e03fc9db4816d270ab24979b954e"
+    },
+    {
+      "setting": "ZXYXZ",
+      "depth": 7,
+      "sha256": "be0bc2c0cfbac85a816097db0b4be200453233d907a9f4210baa654d389929ca"
+    },
+    {
+      "setting": "YZZZX",
+      "depth": 8,
+      "sha256": "dfd995a2f716b995441d9f109393735da2a732ee2c4bd8ea166b9a0d54fa668c"
+    },
+    {
+      "setting": "YYYXZ",
+      "depth": 7,
+      "sha256": "fec2389dcd62578b4edf5fd363cdfe3fedc0cf45e8932ec8468ef6c228531fb7"
+    },
+    {
+      "setting": "ZYXZY",
+      "depth": 8,
+      "sha256": "57fa3c72a89a004468c66daea8ffe1be20eae08b5b5466f9218d36c81232c761"
+    },
+    {
+      "setting": "XXXYX",
+      "depth": 8,
+      "sha256": "e3ad2c30d516810b1b256d2423d1f24fac396175a32f413af1415893e7dec062"
+    },
+    {
+      "setting": "ZYYZX",
+      "depth": 8,
+      "sha256": "1152d6ebf06905683cfb95ddd945b106d75aa2c35951804950097b1585521808"
+    },
+    {
+      "setting": "XXZXY",
+      "depth": 8,
+      "sha256": "2e874e41b7ca85812071e9118d3eedf4a0a6f04a6fdc39c9530ef83205b66693"
+    },
+    {
+      "setting": "YXZZZ",
+      "depth": 7,
+      "sha256": "f2df00856299ecc2b621e15db83697a116c96864b0284fb53026bc6b4aed99ec"
+    },
+    {
+      "setting": "ZXXYX",
+      "depth": 8,
+      "sha256": "2947cbe60bd043ecfc928e375f5019c46aadfc5fc13a5c446e509572ba4b1d1f"
+    },
+    {
+      "setting": "XZZZY",
+      "depth": 8,
+      "sha256": "297a98ce4b2370cff34b01e25c739317ba105ad3a156a54d78358f94857b5d37"
+    },
+    {
+      "setting": "YXXYX",
+      "depth": 8,
+      "sha256": "5a6b4455a0f94200c58a829814ef4b995747a1b773bcc720ad31fc829469dd5a"
+    },
+    {
+      "setting": "YXXXX",
+      "depth": 8,
+      "sha256": "2161bcf2c32b8c8910edbf4822471fc005d5286d22727dc9dbf0721cd30090dd"
+    },
+    {
+      "setting": "YXYZX",
+      "depth": 8,
+      "sha256": "b486894cbe6dfab7fa6fdea475c61392e80294161d6aeae4df655d5d1c450231"
+    },
+    {
+      "setting": "ZXXYZ",
+      "depth": 7,
+      "sha256": "e7a9074b9e09c7d1b1fcb90495871d92491e9b6a5b3a885f6996688ff2ad21bf"
+    },
+    {
+      "setting": "YYYXY",
+      "depth": 8,
+      "sha256": "b59125ccd4c4f28d7bef18c6e7d378c989aa36f4a61b454f5f690f15a3103f7a"
+    },
+    {
+      "setting": "ZYYZY",
+      "depth": 8,
+      "sha256": "8c1a385558d218cc952a127dfb02b1b63ae833c65927d9ef27880c94108ad2d0"
+    },
+    {
+      "setting": "XXYZZ",
+      "depth": 7,
+      "sha256": "5ae3c11893d087e25e8ee7c0d334fbab13217f2a0ec5f6829a878c5edf23de23"
+    },
+    {
+      "setting": "ZZXYY",
+      "depth": 8,
+      "sha256": "f41af14326bc1a2c912cceedc232d98172f3da6a3059e4ec741a43a92f9b1f21"
+    },
+    {
+      "setting": "XXXZZ",
+      "depth": 7,
+      "sha256": "e1f3819358f55393e5a7b66b82e070624c735eb3f60b57bb9034a622f069223d"
+    },
+    {
+      "setting": "XZYZX",
+      "depth": 8,
+      "sha256": "fe0c6c9726a8351c052da7312bfdab16fd45d183c1817152ab36a44cc5b45352"
+    },
+    {
+      "setting": "YXXYZ",
+      "depth": 7,
+      "sha256": "2b7fc9a2f9cc59d9ac8483e7b8827ac6e6477b6ae5b2ceb296beda5ac5876ca8"
+    },
+    {
+      "setting": "XYXYZ",
+      "depth": 7,
+      "sha256": "67398fb0c3813473755e83849d37a10f32141d8d3449556f1f9bb2f5724768d1"
+    },
+    {
+      "setting": "XXYXZ",
+      "depth": 7,
+      "sha256": "3c6c74a2df213487ff8978976a411a80e0245d2c975f46683aa714a12f09ae07"
+    },
+    {
+      "setting": "YYXZX",
+      "depth": 8,
+      "sha256": "b278b4e1cfa6b3e8a4cb4647ec3deacf4950d2a3f629a1b1b8fb130af79aaae1"
+    },
+    {
+      "setting": "XXXXZ",
+      "depth": 7,
+      "sha256": "ba114c8612f8900f53277840e87e02653d6bf7997173423189c988eed16194b1"
+    },
+    {
+      "setting": "ZZYZZ",
+      "depth": 7,
+      "sha256": "781502df596233936ce33e10dce418834d2e5ba7e3a957a05a7b7b13cc28ea30"
+    },
+    {
+      "setting": "YXYYZ",
+      "depth": 7,
+      "sha256": "807729071da89ee422f0b3eb57f543a5f81f03f343217fd4510469e25f2efbdd"
+    },
+    {
+      "setting": "XXZYZ",
+      "depth": 7,
+      "sha256": "b6ad54813c16dd15908e7936419bacf284d9cdb6079dcc47cda293e8427dd208"
+    },
+    {
+      "setting": "ZZYZY",
+      "depth": 8,
+      "sha256": "9dcf8436634211ccce98c1d2c6d87c0a028adb26a649aefef356554b22b5570a"
+    },
+    {
+      "setting": "YZYXY",
+      "depth": 8,
+      "sha256": "9c789bd3cf44adec0b3bfa715f0ab2bf37cdfbcd380c3fd1d44b2aeb45144dd2"
+    },
+    {
+      "setting": "ZZZYX",
+      "depth": 8,
+      "sha256": "f67e9d28b1a4dbf2fc5f62a25a85659eb85b49b09a5d0dba7f53e71882bd5920"
+    },
+    {
+      "setting": "XZXXX",
+      "depth": 8,
+      "sha256": "34682afcfafd90b6b0c3cdafb04b59d0d04874bf54e7514f111f8d468fdf52d5"
+    },
+    {
+      "setting": "ZYYXZ",
+      "depth": 7,
+      "sha256": "95de5fc472ef85c094e27e5f00826dce330ace6b487bfa3bf12b6b7d31e2e9b9"
+    },
+    {
+      "setting": "YXXXZ",
+      "depth": 7,
+      "sha256": "af47cc72a962040555c0477ead0f96a81324e52a50f57b30ce6ab210091492ea"
+    },
+    {
+      "setting": "YXXZY",
+      "depth": 8,
+      "sha256": "999cd269de228173eae7cb9438e6429411d3be6e167eec14320d8023f3a4667d"
+    },
+    {
+      "setting": "XYZZX",
+      "depth": 8,
+      "sha256": "f73b1c4c521c1e322f5ec16e878c03c76d089c967fe5216d443671d19db63dca"
+    },
+    {
+      "setting": "ZZXYZ",
+      "depth": 7,
+      "sha256": "1f3c6c531388f7917d28dd0b17a10496fcc15caf37556db2f0241eb3c48a685f"
+    },
+    {
+      "setting": "ZZYXY",
+      "depth": 8,
+      "sha256": "7cda704c461f1acfb8f087b751a43c702c85f24c8b3c37596b213a1d41708e3d"
+    },
+    {
+      "setting": "ZZXYX",
+      "depth": 8,
+      "sha256": "a0663ebfa1027f86efc7e6b56dac480e08bee3f3c8420d3010a638b9d407b4bb"
+    },
+    {
+      "setting": "XYXYX",
+      "depth": 8,
+      "sha256": "27e54d4bd71144f7653e92671f45f8bf703044c9783266a399796afe3ce33849"
+    },
+    {
+      "setting": "XZZZZ",
+      "depth": 7,
+      "sha256": "6df8e875d69eb2b4b96220c88980851e9b8e7a9e1eabc5b87a6ff3e67eca0fe6"
+    },
+    {
+      "setting": "XYYZX",
+      "depth": 8,
+      "sha256": "1aa40dddf2a4d6df8d162f99a7682a8ea388ab2c24d735b3a1a86101ee17ee8b"
+    },
+    {
+      "setting": "YXYXX",
+      "depth": 8,
+      "sha256": "5aeee48dcf5fe52dc032ea1c96420f8195b735c7c6dacae7d42b42a83bb59b99"
+    },
+    {
+      "setting": "YYYZY",
+      "depth": 8,
+      "sha256": "a3ffe9aa27d899573e2f798ff17d85d5bb3d99ac67a053b51c4f9c3b10265cfa"
+    },
+    {
+      "setting": "ZYXXZ",
+      "depth": 7,
+      "sha256": "562a27336f3bde3eb0f044a16d71ff4ed142c495a635c589667646e8d7c26af2"
+    },
+    {
+      "setting": "XZXYX",
+      "depth": 8,
+      "sha256": "5f7e28c5a947d8ba09f3ca5b97a0e2703aa5ca86be36d989a97d164ac58beb30"
+    },
+    {
+      "setting": "XZXYZ",
+      "depth": 7,
+      "sha256": "3bf8f0e12c186e36f40c0c3220887fe459c76bf651f4efb7d5ef2ef133840ffc"
+    },
+    {
+      "setting": "YYYZX",
+      "depth": 8,
+      "sha256": "3727d01abd6451dd41b0ce4a6ca0a2381dfefb3f4ba9bad0ba77b8a8ff6708ff"
+    },
+    {
+      "setting": "ZXXZX",
+      "depth": 8,
+      "sha256": "11dee915a6568b8527821dd1b7819576c20f3a81f076756b8581f7b1eb12abc0"
+    },
+    {
+      "setting": "XZZXZ",
+      "depth": 7,
+      "sha256": "55466a99c873da66c6458b0c535808263f30fe62f9e55d105ea42c40fd3f54ed"
+    },
+    {
+      "setting": "YYXYY",
+      "depth": 8,
+      "sha256": "6284145b088a4419afa31150495a825c2d8830d4ba7c92b255725be03f40ba19"
+    },
+    {
+      "setting": "YYZYZ",
+      "depth": 7,
+      "sha256": "585e50f36f6a6997cef30fe57971bd3102cd03df8a558e78a82521447d570868"
+    },
+    {
+      "setting": "ZXYZZ",
+      "depth": 7,
+      "sha256": "d5744ca018df2c9fc61455a159833677f9a8f300ec182975f70477779e39e800"
+    },
+    {
+      "setting": "YZXXX",
+      "depth": 8,
+      "sha256": "359d3fb631decebac562f785aa86e9e29b6e6194065f4ed878c43e520fefaeb8"
+    },
+    {
+      "setting": "ZXXXX",
+      "depth": 8,
+      "sha256": "3cc3f3d29b741a79a1ecbed87703b1d7e1524a0b9afb22ec29b91bb21bf9f1eb"
+    },
+    {
+      "setting": "XXZYX",
+      "depth": 8,
+      "sha256": "9c1b5bfe17167e6aac0c531437e115c824edb0231b7089b6cfa24354b5fc0721"
+    },
+    {
+      "setting": "XXYYZ",
+      "depth": 7,
+      "sha256": "4a75f4c11f1526022b8d78cb1fd144acdd72b4010d539ffd52369650c4f2303c"
+    },
+    {
+      "setting": "YYYYX",
+      "depth": 8,
+      "sha256": "29e0775c93ffd8c65ffc76923a40f7ddb55481658b2cd3a0b97e85cf4ff51881"
+    },
+    {
+      "setting": "YZXYX",
+      "depth": 8,
+      "sha256": "3082328c117d8cb878499080c69fc877f16379a8aad5c96d501b9b07510476dc"
+    },
+    {
+      "setting": "YXYZY",
+      "depth": 8,
+      "sha256": "13a2b50d8aa325880cff069116ba6126ed3bbb2f57d671e8f73a0e58e9f98c29"
+    },
+    {
+      "setting": "ZYYXY",
+      "depth": 8,
+      "sha256": "d67dd0e542f5226ab6c8ecb4f3e2a174de7540ca348e4a4dbbc93222a1908f7b"
+    },
+    {
+      "setting": "YZZZY",
+      "depth": 8,
+      "sha256": "e067939e755f6d071713f21b0acccd6d604f77f4ac5137b89a13bff6d48b728b"
+    },
+    {
+      "setting": "YXZYZ",
+      "depth": 7,
+      "sha256": "7a58c0752925849a8198f83293646decb097476e1002c4e2c34b36fd29c0030c"
+    },
+    {
+      "setting": "XZZYZ",
+      "depth": 7,
+      "sha256": "2a1915ffbb52a6d5abce1b2210d86b91f5de876df3aacc9e8b3946a28de4e1a1"
+    },
+    {
+      "setting": "ZYZZX",
+      "depth": 8,
+      "sha256": "64159cbb9f20542caca8189b7534e53ee41fda3797b9da6323269108b52c48a9"
+    },
+    {
+      "setting": "YYZYY",
+      "depth": 8,
+      "sha256": "13d8913925c1100e5170834820cfa9bd279932a7ea8387f47062107d6bc8bace"
+    },
+    {
+      "setting": "XXZZX",
+      "depth": 8,
+      "sha256": "a73142f5eca6f9ab097e0c64db9df061d34ac962c8b822619eda55d2f44cd97f"
+    },
+    {
+      "setting": "ZZXXZ",
+      "depth": 7,
+      "sha256": "8e27ee70a4166f5c749091a18f5a5c24e684359d4e0f51bf91627d0675a3423e"
+    },
+    {
+      "setting": "ZZZXX",
+      "depth": 8,
+      "sha256": "a5e373bd1d964020817d3bc5380c72b8c7b87da67c679d330ae163bac2cf61a0"
+    },
+    {
+      "setting": "YXZXZ",
+      "depth": 7,
+      "sha256": "d77432927aa8ff7b39edbed991139f954f012bfb6df1b24298d067f51e7fe819"
+    },
+    {
+      "setting": "XZXZY",
+      "depth": 8,
+      "sha256": "ed83f581c236d93923545d9b9640e36de126d7bd74d69f32fce4416db6ca4a29"
+    },
+    {
+      "setting": "XXXYZ",
+      "depth": 7,
+      "sha256": "d5f8e5f130ca846a65f24168d2956a8272a5a175e79bcd843dbe36268ff2ad6e"
+    },
+    {
+      "setting": "ZYYXX",
+      "depth": 8,
+      "sha256": "5a287298ad3919df25425825f5e4814efc3e0351e2f6a36e7e58d0e484bdb0f1"
+    },
+    {
+      "setting": "XZXXY",
+      "depth": 8,
+      "sha256": "859b22a7d2c4862cf6acc06da7ade533a4031df9e125400df27a6b914a02907b"
+    },
+    {
+      "setting": "YXYZZ",
+      "depth": 7,
+      "sha256": "629149f771d001e863034e9e3e1625bdeeb3cbb3ab2bde0ae474c53424f89415"
+    },
+    {
+      "setting": "ZZZZY",
+      "depth": 8,
+      "sha256": "3ca947bf8aa13dd11a38cf3a3f3f2bcd08e9c6ba9833c445dcf357b3c0b16162"
+    },
+    {
+      "setting": "ZXZZZ",
+      "depth": 7,
+      "sha256": "52bf7f467f8298511a1ee7536683e0f68e8576afd37d05cf13f363a81a0895f7"
+    },
+    {
+      "setting": "XZYXX",
+      "depth": 8,
+      "sha256": "cefe8378f55b5fe42ff48e7a6d4a0f0318885596dc7c1a828a7101c96e38e2d6"
+    },
+    {
+      "setting": "YZZYX",
+      "depth": 8,
+      "sha256": "c5b0ef7386554a40b1bd3b018ad49411e00b1124079502720acf08a3f6cd841c"
+    },
+    {
+      "setting": "YYYYY",
+      "depth": 8,
+      "sha256": "6514805bfdaecf4b48f99265027c965afefa47b679bb0e2b28e1ded6f448641e"
+    },
+    {
+      "setting": "ZXXXZ",
+      "depth": 7,
+      "sha256": "cc2d50c84c567faac0afb4575dec95190a8ee3190bc520319a6948e1be849d47"
+    },
+    {
+      "setting": "YXZXY",
+      "depth": 8,
+      "sha256": "8092f68070af2e65285846d11bf200a9ceef8ef36f837b976c32cb007895533e"
+    },
+    {
+      "setting": "XYYYX",
+      "depth": 8,
+      "sha256": "87f1d8781c7acd706ccfbdc51dadb2ceea3a8cdb82c33b051e327396d8c0f45b"
+    },
+    {
+      "setting": "YZXZY",
+      "depth": 8,
+      "sha256": "2e904eea68f003b9af3ff3214236e79b28f46ae80ae63cfbcf221ae65addbb79"
+    },
+    {
+      "setting": "XYXZZ",
+      "depth": 7,
+      "sha256": "1861ec9d355243a2d0c9ffe307f3a39dc5233ea4e37be63e28afeffd63c97a30"
+    },
+    {
+      "setting": "YXXZZ",
+      "depth": 7,
+      "sha256": "8d49d3aa13ee6761b0534e0ffca613ef93e887b7dcd312e2090435037c9c6a69"
+    },
+    {
+      "setting": "ZZYYX",
+      "depth": 8,
+      "sha256": "6e0a533e20e510246144a6ffb8b9edc7a9af6665e003e01fdec997fb4c5d6b2a"
+    },
+    {
+      "setting": "YYXXZ",
+      "depth": 7,
+      "sha256": "1198761eb655af6b08ac7d8872ad354bc61b4fa971a1ccbd01f620888a5bc29d"
+    },
+    {
+      "setting": "YZXXY",
+      "depth": 8,
+      "sha256": "86bfed79fc520c0239ca446201f85fbb3fc8e376a94465cca98a2288c7470d42"
+    },
+    {
+      "setting": "XXYXX",
+      "depth": 8,
+      "sha256": "80ffbaf46fcd6e18726b5dc10d33211cb402c1b3f78171ecc680db9223f3c4e9"
+    },
+    {
+      "setting": "YZYZX",
+      "depth": 8,
+      "sha256": "48959330a127e88f6ef4fa0e326379ee707cdfd5d83cb1b5622fb112b93e9b4c"
+    },
+    {
+      "setting": "YYYZZ",
+      "depth": 7,
+      "sha256": "e6e0147a87491f7c3906dcdea90993ef4d0b7ab6ffe68c9318391d98298c159a"
+    },
+    {
+      "setting": "XZXZZ",
+      "depth": 7,
+      "sha256": "870c2a2f991cd7b1a0faa7c7b0aa7f977b93c7e110f040c628486e54f44bfc40"
+    },
+    {
+      "setting": "XYZYX",
+      "depth": 8,
+      "sha256": "ecee0d42d5401c53dec5c97df2f3d9531c0a17c1350d88f0f3322a3ca5fd6a1d"
+    },
+    {
+      "setting": "ZYZXY",
+      "depth": 8,
+      "sha256": "c934ada4c81b3cbcdbee4356116205f9941347938db43a42cadaa9138425ec7f"
+    },
+    {
+      "setting": "XZXXZ",
+      "depth": 7,
+      "sha256": "b004433224e89dcadd3b00366310716b9f156e3bcd37da3c3e18ab1ce015f2b0"
+    },
+    {
+      "setting": "ZXZYZ",
+      "depth": 7,
+      "sha256": "cc4984731a81c3c43e1d04679f9c9f6cb129710852c7ea08c21d17f20dd4f623"
+    },
+    {
+      "setting": "XXYZY",
+      "depth": 8,
+      "sha256": "d509c50eecf430dd036fdf6283e33c232783aad32d9e61e51bf8fd0a0ab2d6ba"
+    },
+    {
+      "setting": "YZYYX",
+      "depth": 8,
+      "sha256": "e668cab372027b5633a8d3ef3c3f24256a3ee556b83e649c3daed4f71e4b8411"
+    },
+    {
+      "setting": "XXYYX",
+      "depth": 8,
+      "sha256": "5874990d18b34694ae19701d9c637b284cb8b85779de295077704c6c2ebe6874"
+    },
+    {
+      "setting": "ZZYYY",
+      "depth": 8,
+      "sha256": "0dec8744603d528307f7d3f6df635d1c7cc4c60df1815d720d5e8a829ca7dc47"
+    },
+    {
+      "setting": "XYYXY",
+      "depth": 8,
+      "sha256": "997219b5157582d34685793b3f4b1551edae5dc2d092d6ad8f0a29e1a94b7751"
+    },
+    {
+      "setting": "ZXZYX",
+      "depth": 8,
+      "sha256": "d6cd0a3daf7a0ca7566fec3b3bf5acbc1cd11015af8a7b9f42d34ef17c3141eb"
+    },
+    {
+      "setting": "ZXYXY",
+      "depth": 8,
+      "sha256": "74b0ca5cd0da22f78d37f174700b2243559f2dae6a347259d7685be6ea2515e9"
+    },
+    {
+      "setting": "ZYZZZ",
+      "depth": 7,
+      "sha256": "399a0d5cdb30f5a8a534ef2fa5eff84172feaced79f2eb6c70e2345b371d4e72"
+    },
+    {
+      "setting": "ZYZXX",
+      "depth": 8,
+      "sha256": "f6bc0eb80f8249483eb6429db24057edcb440f71907ce8d068ca1cc604074f43"
+    },
+    {
+      "setting": "YXYYX",
+      "depth": 8,
+      "sha256": "c999957d63ada43836732884389de40e75be2966ffb6bab8e68331440bd9ef9b"
+    },
+    {
+      "setting": "XYXXX",
+      "depth": 8,
+      "sha256": "7035b9d10fe5d73951ebaaa3cf458b5f174bfaa4b8e4db1fb5f0bb35f52d94fe"
+    },
+    {
+      "setting": "YYZYX",
+      "depth": 8,
+      "sha256": "11424dec68f9dd3a649173393139499509a346084e88237fa27f4b112a5b1419"
+    },
+    {
+      "setting": "XYYXX",
+      "depth": 8,
+      "sha256": "cb913a3bf0ca53f02a2f1c51b9f5d82366aa7ed48ee01461b4ecd2c2ec45d41b"
+    },
+    {
+      "setting": "YZXYZ",
+      "depth": 7,
+      "sha256": "39311fb0d4db436e719144dc8840380cad45e2726718491c9239cf19f602327c"
+    },
+    {
+      "setting": "XXXXY",
+      "depth": 8,
+      "sha256": "f50d1fd22f8cf39e9083960064eef59e744159b15a30abfd2527b3a0b8d7650f"
+    },
+    {
+      "setting": "ZZZXZ",
+      "depth": 7,
+      "sha256": "36b0061c9bbb65a8d4b744a3de3d257ff1a2fa6cb35de9f0f7062d83f5707f4f"
+    },
+    {
+      "setting": "ZXYZX",
+      "depth": 8,
+      "sha256": "e8da5b302ab462af5cbbe8ac24000cde6b48f69d144319ae7b33173e1ea452ae"
+    },
+    {
+      "setting": "ZYZYX",
+      "depth": 8,
+      "sha256": "ea7a623b070b58aef98ae209ab060c0ccca46cb8b1788afdd1cd00f26be437fe"
+    },
+    {
+      "setting": "ZYXZZ",
+      "depth": 7,
+      "sha256": "060d14f9f503daddfb9c80aba25ba40943d6a58196cd8f94511b5e08af320a59"
+    },
+    {
+      "setting": "XZZYX",
+      "depth": 8,
+      "sha256": "fca5ec8a1e76d9096672449604cad1f13bb735d5a5a1714dd694738b96782659"
+    },
+    {
+      "setting": "ZXZXY",
+      "depth": 8,
+      "sha256": "b39989ebbe76bddc1aa5ca4062d78211f8270207df0f0c7df801316f4eb25b3a"
+    },
+    {
+      "setting": "ZZZYY",
+      "depth": 8,
+      "sha256": "227110ed2e9ab44ff5ab1cd57220feb26374ef3a29944906588c1bdea912dac4"
+    },
+    {
+      "setting": "XXXXX",
+      "depth": 8,
+      "sha256": "20d1f2c33e0910118db72c4333f4b475e862fee84266e99acca779be8758f21f"
+    },
+    {
+      "setting": "YXZZX",
+      "depth": 8,
+      "sha256": "b6b1a95d5bde70ecd4e4552fb21d39000a8c21e8fa607fd95cc52188902d3c0a"
+    },
+    {
+      "setting": "YXXXY",
+      "depth": 8,
+      "sha256": "2fa52984f3147f59befdc8f2df412b346d7553f693e992c68848d95dda6305ba"
+    },
+    {
+      "setting": "XZZXY",
+      "depth": 8,
+      "sha256": "a65bb5ba85ce94aef68cd35c46fd20e4a74e393bccfa1fb53fb34fc2d80045a4"
+    },
+    {
+      "setting": "ZZXZY",
+      "depth": 8,
+      "sha256": "998c3271b553281373abc80fc96924a7e5500a9d4b53e01a855d9f481ce40833"
+    },
+    {
+      "setting": "YZYZY",
+      "depth": 8,
+      "sha256": "67c37ea9c954aadcbd679c7e175181510f3565f4d074b56e2c49ae0ee4513342"
+    },
+    {
+      "setting": "YYXYX",
+      "depth": 8,
+      "sha256": "4658c4c75094e23ec8c309e29416ef6a859cce8204aebec98a42e6acab645c48"
+    },
+    {
+      "setting": "ZXXZZ",
+      "depth": 7,
+      "sha256": "3fee3a80d0a38a17f1acb2e64bdc24582fe7dac97aa692eab8e9c970d58ce9fb"
+    },
+    {
+      "setting": "XYZXY",
+      "depth": 8,
+      "sha256": "9b9555c005e7d9b9889964ad51ae1f17e8451d1af8530aefe591dcda23b946c4"
+    },
+    {
+      "setting": "YZZYZ",
+      "depth": 7,
+      "sha256": "9252bc58d1b42ea1be8ca17a57d5b6e0a506fe839cf05f8e0d4db8ac171cb6de"
+    },
+    {
+      "setting": "XYXZX",
+      "depth": 8,
+      "sha256": "81d009b4cf1139c3d48c655083216f74ab5fc6b9ad61278c3799072b9b516489"
+    },
+    {
+      "setting": "XYZZY",
+      "depth": 8,
+      "sha256": "5f9c600373f224d000f4133a917e3e2f41edd7d8f73d5c705157fc27ee70659a"
+    },
+    {
+      "setting": "XXXYY",
+      "depth": 8,
+      "sha256": "13f8681dde34637e4b4017c7072047b48757da506f4b5ec0c948acab8cd94b54"
+    }
+  ],
+  "guard": "Check default before, during and after. Require returned calibration ID. Quarantine on mismatch or missing provenance.",
+  "primary": "Linear GHZ+ fidelity, direct one-sided Hoeffding 95% lower > 0.5",
+  "penalty": 0.030236152814101167,
+  "secondary": "PSD projection descriptive only. Same-job ZZZZZ/XXXXX witness with historical union bound. No mitigation or post-selection."
+}
