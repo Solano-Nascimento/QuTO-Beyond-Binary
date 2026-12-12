@@ -35,6 +35,27 @@ These three commands run offline. Test counts depend on the branches present. Av
 
 **Deliverable:** an offline layout comparison, a validated mock run record, and a costed plan listing backend, settings, shots, jobs, estimated credits and stop conditions. Share the record format with Solano so cluster measurements can use the same storage.
 
+
+
+### Status (Bekzhan, 12 Dec, evening)
+
+- [X] `stats.py` updated: exact submission headers for Part 1 / Part 2, sample SD (ddof=1),
+  margin = (mean - 0.5) / SD, margin marked "undefined" when SD = 0, warning below 10 runs,
+  processed rows kept separate.
+- [X] `runner_v2.py`: dry run by default, unequal shots per setting, jobs grouped by shot count,
+  new folder per experiment (never reused), failures kept, full records
+  (job IDs, timestamps, requested/returned shots, virtual→physical and clbit→physical maps,
+  prep and circuit hashes).
+- [X] Mock run record on Garnet: GHZ-5 Z/X on qubits [7, 8, 9, 14, 18] — identical prep hash,
+  4 CZ, 0 routing CZ, depth 7/8 (matches the Adonis reference). Folder:
+  `results/raw/dryrun_ghz5_test_20261212-232209/`. No jobs submitted.
+- [ ] Garnet results in `hardware_results.ipynb` relabeled as **preparation diagnostics**
+  (P_Z only, not an entanglement proof).
+- [ ] Offline preflight of Bereke's `circuits(create_ghz(n), k)` on Garnet — waiting for final n, k.
+- [ ] Costed plan (backend, settings, shots, jobs, credits, stop conditions) — waiting for
+  credit costs and CZ duration from the IQM mentor.
+- [ ] Readout reference patterns — coordinated with Solano, who owns readout mitigation.
+
 ## Joint review before hardware
 
 Agree on the target, witness, threshold, layout, allocation and confidence rule in advance. For confirmation plan at least ten independent runs and request explicit authorization for the budget. The ten LAGRANGE records support only the original Z/X analysis. The modular study is synthetic. For the second state family, Solano will compare the full cluster stabilizer expansion with a two-setting graph witness. Keep state-specific scoring separate even when measurement storage is shared.
