@@ -1,203 +1,237 @@
-# QuTO Hackathon — Briefing consolidado
+# QuTO Hackathon - Consolidated Briefing
 
-Este documento compila as informações relevantes da apresentação transcrita para orientar o trabalho da equipe. A transcrição automática pode conter erros; em caso de conflito, o README oficial do desafio e as instruções dos organizadores são a fonte de verdade.
+This document compiles the relevant information from the transcribed presentation and the presenter's public challenge repository. Automatic transcription may contain errors; if anything conflicts, the official challenge README and the organizers' instructions are authoritative.
 
-## 1. Objetivo central
+## 1. Core objective
 
-O desafio consiste em preparar estados quânticos e demonstrar, de forma convincente, que o emaranhamento está realmente presente.
+The challenge is to prepare quantum states and convincingly demonstrate that entanglement is actually present.
 
-O conceito central é o de **entanglement witness**: uma quantidade observável, estimada a partir de medições, que permite certificar emaranhamento sob hipóteses explícitas.
+The central concept is the **entanglement witness**: an observable quantity estimated from measurements that can certify entanglement under explicit assumptions.
 
-A equipe deverá:
+The team must:
 
-1. preparar estados emaranhados;
-2. medir observáveis suficientes para construir um witness;
-3. provar ou certificar emaranhamento multipartite genuíno;
-4. explicar claramente a metodologia, as incertezas e as limitações;
-5. escalar os experimentos para o maior número de qubits possível, sem sacrificar a validade da evidência.
+1. prepare entangled states;
+2. measure enough observables to construct a witness;
+3. prove or certify genuine multipartite entanglement;
+4. clearly explain the methodology, uncertainty, and limitations;
+5. scale the experiments to as many qubits as possible without compromising the validity of the evidence.
 
-Os três eixos principais de avaliação são:
+The three main evaluation axes are:
 
-- correção teórica e experimental da demonstração;
-- variedade de estados qualitativamente distintos;
-- número de qubits efetivamente emaranhados.
+- theoretical and experimental correctness;
+- variety of qualitatively distinct states;
+- number of qubits effectively entangled.
 
-## 2. Parte 1 — IQM Spark
+## 2. Part 1 - IQM Spark
 
-A primeira parte é um aquecimento no processador de cinco qubits e representa aproximadamente 30% da avaliação total, conforme explicado na apresentação.
+The first part is a warm-up on the five-qubit processor and represents 30% of the total evaluation.
 
-### Requisitos principais
+### Main requirements
 
-- preparar pelo menos **dois estados emaranhados qualitativamente distintos**;
-- usar todos os cinco qubits;
-- demonstrar emaranhamento multipartite genuíno dos cinco qubits para cada estado;
-- escolher e justificar um método de entanglement witness;
-- considerar a topologia em estrela do Spark ao projetar e transpilar os circuitos;
-- reportar como os shots foram selecionados e analisados;
-- não selecionar apenas os resultados que favorecem a conclusão.
+- prepare at least **two qualitatively distinct entangled states**;
+- use all five qubits;
+- demonstrate genuine multipartite entanglement of all five qubits for each state;
+- choose and justify an entanglement-witness method;
+- optimize for Spark's star topology;
+- report how shots were selected and analyzed;
+- do not select only the results that support the desired conclusion.
 
-Exemplos de famílias de estados mencionados na apresentação incluem GHZ, W, estados em anel e estados lineares. A escolha final deve priorizar estados realmente distintos e uma certificação que a equipe consiga explicar.
+Examples of state families include GHZ, W, ring/linear cluster, and Dicke states. The final choice should prioritize genuinely distinct states and a certification method the team can explain clearly.
 
-### Entregáveis da Parte 1
+### Part 1 submission data
 
-- código executável no QCentroid;
-- notebook principal ou script final;
-- tabela em Excel ou CSV com um resumo dos experimentos;
-- descrição dos estados, circuitos, medições, witness, shots e resultados;
-- link para o notebook/script no formulário de submissão do hackathon;
-- apresentação capaz de explicar por que os resultados sustentam a conclusão.
+Submit the notebook/code link and an Excel or CSV file with one row per state. The presenter's repository specifies these columns:
 
-## 3. Parte 2 — Escala no IQM Resonance
+`State type | Method | Result (entanglement) | Threshold (to prove entanglement) | Error bar (of different runs for your result) | Margin | Raw / processed | optimizations`
 
-A segunda parte é a principal, representando aproximadamente 70% da avaliação. O objetivo é levar a mesma linha de raciocínio para os computadores do IQM Resonance e construir a evidência mais convincente possível.
+Use at least **10 independent runs** with the same circuit and separate jobs. Report the mean as the result and the standard deviation across those runs as the error bar.
 
-O Resonance oferece sistemas maiores que o Spark, incluindo sistemas na ordem de dezenas de qubits. A apresentação mencionou um sistema Emerald de até 54 qubits e outros sistemas menores; disponibilidade, topologia e calibração devem ser verificadas no momento do experimento.
+The margin is:
 
-### Estratégia de escala
+- `(result - threshold) / error bar` when entanglement requires `result > threshold`;
+- `(threshold - result) / error bar` when entanglement requires `result < threshold`.
 
-A equipe terá de decidir como distribuir esforço entre:
+A positive margin certifies entanglement under the selected witness.
 
-- aumentar o número de qubits emaranhados;
-- demonstrar mais famílias de estados;
-- melhorar a qualidade da certificação;
-- otimizar o circuito para a topologia e o hardware reais.
+### Part 1 scoring
 
-A apresentação mencionou uma parcela flexível da avaliação para equilibrar número de qubits e variedade de experimentos. O percentual exato deve ser confirmado no material oficial ou com os organizadores, pois houve uma correção verbal durante a fala.
+- **1:** entanglement claimed but not certified for all five qubits;
+- **2:** one state type certified;
+- **3:** two distinct state types certified, with error bars and raw data;
+- **4:** level 3 plus either a difficult third state such as W/Dicke, or a witness cross-checked against tomography;
+- **5:** level 4 plus either a device-independent proof such as a Mermin/Svetlichny violation, or an experimental identification of the main error source documented in the optimization entry.
 
-### Aspectos de hardware
+## 3. Part 2 - Scaling on IQM Resonance
 
-Antes de executar experimentos, analisar:
+The second part is the main component and represents 70% of the total evaluation. The goal is to apply the same reasoning to IQM Resonance systems and build the most convincing evidence possible.
 
-- topologia e conectividade atuais;
-- erros de portas de um e dois qubits;
-- erros de leitura;
-- calibração e disponibilidade do sistema;
-- mapeamento lógico-físico;
-- profundidade e quantidade de portas de dois qubits;
-- custo de roteamento e decomposição em portas nativas.
+Resonance provides systems larger than Spark, with systems on the order of dozens of qubits. The presentation mentioned an Emerald system with up to 54 qubits and other smaller systems; availability, topology, and calibration must be checked at experiment time.
 
-Ferramentas e técnicas citadas como relevantes:
+### Scaling strategy
 
-- seleção de qubits com melhor qualidade;
-- otimização de layout e roteamento;
-- dynamical decoupling;
-- mitigação de erro de leitura;
-- análise de scheduling/pulse quando aplicável;
-- métricas de qualidade e dados de calibração do Resonance.
+The team must decide how to distribute effort between:
 
-Essas técnicas devem ser reportadas separadamente das medições brutas. Qualquer mitigação ou pós-processamento precisa ser descrito, justificado e aplicado de modo reprodutível.
+- increasing the number of entangled qubits;
+- demonstrating more state families;
+- improving certification quality;
+- optimizing the circuit for the actual topology and hardware.
 
-## 4. Integridade estatística
+The scoring allows the team to choose the split between the number of genuinely multipartite-entangled qubits and the number of different orthogonal states. Each category must receive at least 10%, and together they account for 40% of Part 2.
 
-O resultado não deve ser construído escolhendo apenas shots ou execuções que deram certo.
+### Part 2 submission data
 
-Devemos manter:
+Submit the code link, explanations for theoretical correctness and implementation sophistication, and one table row per state with:
 
-- contagens brutas de todos os resultados retornados;
-- número total de shots solicitados e recebidos;
-- configuração do circuito e do backend;
-- identificador de cada execução;
-- parâmetros de transpilation e layout;
-- versão do código e data da execução;
-- falhas, execuções incompletas e tentativas descartadas, com justificativa.
+`State type | Method | Result (entanglement) | Threshold (to prove entanglement) | Std-dev (of different runs for your result, at least 10) | Margin | Raw / processed | Link to notebook`
 
-O relatório deve distinguir claramente:
+The judging criteria are:
 
-- simulação local;
-- resultados de fake backend;
-- análise de transpilation;
-- resultados reais de hardware.
+1. theoretical correctness - 25%;
+2. sophistication of implementation and hardware-specific adjustments - 35%;
+3. number of genuinely multipartite-entangled qubits - 10% to 30%;
+4. flexibility and number of different orthogonal states - 10% to 40%.
 
-Simulações e métricas de backends falsos não devem ser apresentadas como medições do QPU.
+Potential bonus points come from scaling to hundreds or thousands of qubits, experimentally identifying the most important reason more qubits cannot be entangled, or presenting another cool and surprising idea.
 
-## 5. Ambiente e recursos
+## 4. Statistical integrity
 
-Recursos indicados na apresentação:
+The result must not be constructed by selecting only favorable shots or successful executions.
 
-- QCentroid LaunchPad para desenvolvimento e testes;
-- IQM Resonance para acesso aos computadores quânticos;
-- IQM Academy para tutoriais;
-- IQM Docs para documentação das bibliotecas e APIs;
-- notebooks iniciais de conexão com o Resonance;
-- suporte a Qiskit ou Cirq, conforme a preferência da equipe.
+Keep:
 
-O acesso ao hardware e os créditos devem ser confirmados com os organizadores. A apresentação mencionou créditos iniciais e possibilidade de créditos adicionais; esses valores não devem ser tratados como requisito fixo sem confirmação.
+- raw counts for every returned result;
+- total requested and received shots;
+- circuit and backend configuration;
+- an identifier for every execution;
+- transpilation and layout parameters;
+- code version and execution date;
+- failures, incomplete executions, and discarded attempts, with justification.
 
-Para tokens de acesso ao Resonance, usar o mecanismo indicado na própria plataforma e nunca commitar tokens, senhas ou arquivos de credenciais no repositório.
+For Parts 1 and 2, every shot counts and raw results must always be reported. Readout-error mitigation may be included as an additional processed row, but it must be clearly labeled.
 
-## 6. Estado atual deste repositório
+The report must clearly distinguish local simulation, fake-backend results, transpilation analysis, and real hardware results. Simulations and fake-backend metrics must not be presented as QPU measurements.
 
-O repositório já contém uma implementação e estudos relacionados a GHZ:
+## 5. Hardware considerations
 
-- preparação de GHZ independente de backend;
-- witness baseado em medições Z e X;
-- simulações ideais e ruidosas;
-- estudos de escalabilidade local;
-- análise offline de roteamento;
-- notebook preparado para uma execução LAGRANGE, com execução de QPU desabilitada por padrão;
-- resultados simulados separados de resultados reais.
+Before running experiments, analyze:
 
-Esse trabalho atende uma parte importante da preparação para a Parte 1, mas ainda precisamos:
+- current topology and connectivity;
+- one- and two-qubit gate errors;
+- readout errors;
+- system calibration and availability;
+- logical-to-physical mapping;
+- depth and number of two-qubit gates;
+- routing cost and decomposition into native gates.
 
-- validar o conteúdo contra o README oficial do desafio;
-- implementar e analisar pelo menos um segundo estado qualitativamente distinto;
-- confirmar o método de certificação para cada estado;
-- executar os testes locais;
-- obter acesso e aprovação explícita antes de consumir shots reais;
-- preencher as tabelas de submissão somente com resultados corretamente classificados.
+Relevant techniques include selecting higher-quality qubits, layout and routing optimization, dynamical decoupling, readout-error mitigation, and scheduling/pulse analysis when applicable. These techniques must be reported separately from raw measurements and applied reproducibly.
 
-## 7. Plano de trabalho recomendado
+## 6. Environment and resources
 
-### Fase A — Requisitos e baseline
+Resources indicated in the presentation and reference materials:
 
-1. Ler o README oficial e os notebooks de exemplo.
-2. Registrar formato esperado de entrada e saída.
-3. Confirmar backend, topologia, número de shots e formato de submissão.
-4. Manter o repositório da equipe como fonte única do código compartilhado.
+- QCentroid LaunchPad for development and testing;
+- IQM Resonance for access to quantum computers;
+- IQM Academy for tutorials;
+- IQM Docs for library and API documentation;
+- starter notebooks for connecting to Resonance;
+- support for Qiskit or Cirq, according to the team's preference.
 
-### Fase B — Validação local
+The presenter's repository provides a Resonance sign-up link: <https://resonance.iqm.tech/sign-up/iqmentanglementchallenge>. It states that signing up provides 500 extra Resonance credits. Ask the IQM mentors about pulse-level access or additional credits.
 
-1. Executar os testes existentes.
-2. Reproduzir as simulações GHZ.
-3. Verificar os cálculos do witness e das incertezas.
-4. Comparar pelo menos duas famílias de estados.
-5. Gerar tabelas e gráficos reproduzíveis.
+For Spark access, use the LINKS tutorial on QCentroid or ask the QubiTo organizers. Never commit tokens, passwords, or credential files to the repository.
 
-### Fase C — Spark
+## 7. Verified submission and reference materials
 
-1. Confirmar a conectividade física dos cinco qubits.
-2. Transpilar os circuitos para a topologia real.
-3. Executar os circuitos de medição com shots suficientes.
-4. Preservar os resultados brutos.
-5. Calcular o witness e o intervalo de confiança.
-6. Documentar limitações e eventuais falhas.
+The presenter repository identifies the challenge as **IQM Challenge - Witness My Entanglement!**. Its stated task is to:
 
-### Fase D — Resonance
+1. prove entanglement for at least one state;
+2. do so for a wide range of qualitatively distinct states;
+3. entangle a large number of qubits.
 
-1. Selecionar o backend com base em calibração e conectividade.
-2. Escolher layout físico e estratégia de roteamento.
-3. Avaliar profundidade e portas de dois qubits antes de executar.
-4. Rodar experimentos escaláveis e reprodutíveis.
-5. Comparar número de qubits, variedade de estados e qualidade da certificação.
-6. Separar medições brutas, mitigadas e simuladas.
+Code and key results are submitted through the Google Form: <https://docs.google.com/forms/d/e/1FAIpQLScv-GBCsWWsjfMqS17qo2vZuNP8gHMln1oqiMin1acDNKOKMw/viewform?usp=sharing&ouid=116245164692680856692>. The README explicitly recommends checking the form early because several fields must be completed and it should not be left until the last minute.
 
-### Fase E — Submissão
+The repository also contains these useful reference notebooks:
 
-1. Consolidar código e notebooks.
-2. Gerar a tabela Excel/CSV exigida.
-3. Revisar se todos os números têm origem identificável.
-4. Preparar a apresentação com metodologia, evidência, incertezas e limitações.
-5. Enviar os links e materiais pelo formulário indicado pelos organizadores.
+- `README.ipynb` - challenge overview, CHSH background, and submission requirements;
+- `Routing_to_specific_qubits.ipynb` - routing/layout considerations;
+- `connecting_to_Resonance.ipynb` - Resonance connection workflow;
+- `Stay_in_touch.ipynb` - organizer/mentor communication context.
 
-## 8. Perguntas ainda pendentes
+Each winning team member receives a cryptographically verifiable certificate and 250 USD in additional IQM Resonance credits, according to the repository README.
 
-Antes de fechar a estratégia, confirmar:
+## 8. Current repository status
 
-- qual é o README oficial mais atualizado;
-- quais estados, backends e números de shots são obrigatórios;
-- qual é o formato exato da tabela Excel/CSV;
-- qual é o formulário oficial de submissão;
-- qual é a distribuição final da pontuação;
-- quais créditos e tokens estão disponíveis;
-- qual backend Resonance será usado;
-- se há exigência de uma função ou formato específico para o solver QCentroid.
+The repository already contains a GHZ implementation and related studies:
+
+- backend-independent GHZ preparation;
+- a witness based on Z and X measurements;
+- ideal and noisy simulations;
+- local scalability studies;
+- offline routing analysis;
+- a notebook prepared for a LAGRANGE execution, with QPU execution disabled by default;
+- simulated results kept separate from real results.
+
+This work covers an important part of the preparation for Part 1, but we still need to:
+
+- validate the content against the official challenge README;
+- implement and analyze at least one additional qualitatively distinct state;
+- confirm the certification method for each state;
+- run the local tests;
+- obtain explicit approval before consuming real QPU shots;
+- populate submission tables only with correctly classified results.
+
+## 9. Recommended work plan
+
+### Phase A - Requirements and baseline
+
+1. Read the official README, Google Form, and example notebooks.
+2. Record the expected input and output formats.
+3. Confirm the backend, topology, shot count, and submission format.
+4. Keep the team repository as the single source of truth for shared code.
+
+### Phase B - Local validation
+
+1. Run the existing tests.
+2. Reproduce the GHZ simulations.
+3. Verify witness and uncertainty calculations.
+4. Compare at least two state families.
+5. Generate reproducible tables and plots.
+
+### Phase C - Spark
+
+1. Confirm the physical connectivity of the five qubits.
+2. Transpile circuits for the actual topology.
+3. Run measurement circuits with enough shots.
+4. Preserve raw results.
+5. Calculate the witness and uncertainty across at least 10 independent jobs.
+6. Document limitations and failures.
+
+### Phase D - Resonance
+
+1. Select a backend based on calibration and connectivity.
+2. Choose a physical layout and routing strategy.
+3. Evaluate depth and two-qubit gates before execution.
+4. Run scalable and reproducible experiments.
+5. Compare qubit count, state variety, and certification quality.
+6. Separate raw, mitigated, and simulated measurements.
+
+### Phase E - Submission
+
+1. Consolidate code and notebooks.
+2. Generate the required Excel/CSV table using the exact column names.
+3. Check that every number has an identifiable source.
+4. Prepare the presentation with methodology, evidence, uncertainty, and limitations.
+5. Complete the submission form before the final deadline.
+
+## 10. Open questions
+
+Before finalizing the strategy, confirm:
+
+- which README is the latest official version;
+- which states, backends, and shot counts are mandatory;
+- whether the exact table column names have changed;
+- the final submission deadline;
+- available credits and tokens;
+- which Resonance backend will be used;
+- whether QCentroid requires a specific solver function or output format.
+
