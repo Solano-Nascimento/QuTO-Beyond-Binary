@@ -51,3 +51,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Checked fixed layout, direct wiring, 13 CZ gates, depth 11/12, common preparation and circuit hashes, and matching manifest calibration. Per-job result calibration and submitted QPY are absent from this archive; this limitation is documented.
 - Updated the GHZ-only Part 2 CSV, offline submission notebook, proof, README, reconciliation report and prepared PR #5 description. The notebook executed six code cells without errors; focused archive/CSV/syntax checks passed.
 - No QPU jobs, optimizer changes, raw-data edits, merge or rebase.
+
+## 2026-12-13 · LAGRANGE GHZ-5 tomography
+- Prepared a 243-setting offline cross-check from the verified native star prefix. Documented the root phase frame, fresh-count requirement, reconstruction, uncertainty and resource estimates in `results/processed/ghz/GHZ5_TOMOGRAPHY.md`.
+- Both focused tests and all three notebook code cells passed. Ideal, white-noise and separable results are synthetic. No QPU use or changes to certified records.
