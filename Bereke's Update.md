@@ -37,3 +37,9 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Renamed this file to `Bereke's Update.md` to match the requested name and retained the prior GHZ reconciliation notes.
 - Adopted this file as Bereke's per-request progress log on `feature/bereke-ghz`. Future completed requests will add a concise entry and be committed and pushed on that branch.
 - This step changed documentation only; no QPU jobs, simulations, or shared team files were changed.
+
+## 12 December 2026 — GHZ integration PR
+
+- Created [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) from `feature/bereke-ghz` into `feature/ghz` using the prepared integration description. The GHZ reconciliation commit `930deac` is included.
+- Refreshed the read-only base reference to `6388f2c`. Reviewed all 360 PR paths through GitHub's paginated file API: no unrelated paths. GitHub reports the PR as `MERGEABLE` / `CLEAN`.
+- Preserved existing local edits. No merge, rebase, QPU job, or experimental-record change was made.
