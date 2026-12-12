@@ -1,0 +1,40 @@
+# IQM challenge | GHZ and hardware handoff
+
+The immediate goal is to verify the GHZ analysis offline and prepare a reproducible hardware plan. Bereke owns the witness and proof. Bekzhan owns compilation, execution records and statistics. Solano owns the linear cluster state and its certification.
+
+## Start here
+
+The offline reports [Stage 0](STAGE_0.md) and [Stage 1](STAGE_1.md) were produced against 9d446b5. The upstream snapshot e81b196 also contains Garnet results and shared hardware tools. Re-run the checks after integrating both lines of work. The original GHZ baseline lives in `src/ghz_witness.py`. Preserve its historical confidence rule and keep the raw archive unchanged.
+
+Use a Python 3.12 environment with Qiskit, Aer, the IQM adapter, NumPy and pytest. The local validation used Qiskit 2.1.2 and Aer 0.17.2. Run from the repository root with the environment activated.
+
+```sh
+python -m pytest -q tests
+python -m src.ghz_audit
+python -m src.ghz_filter_study
+```
+
+These three commands run offline. Test counts depend on the branches present. Avoid running all cells of hardware notebooks. The shared runner at e81b196 submits jobs when called with a live backend. No new QPU execution is authorized by this handoff. Keep tokens and credential files out of Git.
+
+## Bereke | GHZ proof and validation
+
+1. Reproduce the archived LAGRANGE result from the manifest. Expect ten unique jobs including one pilot, 10,240 shots per basis, mean 0.72861328, sample SD 0.01203503 and historical pooled lower limit 0.70177144. Flag the missing pilot circuit hash and undocumented pilot selection. The nine follow-ups alone average 0.72840712.
+2. Review [the modular estimator](src/ghz_filter.py) against the original Z/X witness. On identical counts use `estimate([z_counts, x_counts], n=5, k=1).score` and compare against `estimate_witness(z_counts, x_counts, 5).fidelity_lower_bound`. Compare scores separately from confidence penalties.
+3. Review the proof in Stage 1. In the synthetic example the true fidelity is 0.6. Both larger filters reject the chosen contaminant. Add a case where k=4 retains an unwanted pair, e.g. 11000 and 00111 in Qiskit display order for n=5. Their weighted sums are 4 and 4. Verify that subtracting D prevents overestimation. Vary phase and mixture weight.
+4. Compare k=1, 4 and n on the same simulated states at 2,048 and 8,192 total shots per repetition. Hold layout, noise and the direct confidence rule fixed. Compare 50% and one-third Z allocations separately. Report mean, sample SD, coverage, fraction above threshold and failed cases. Keep this table under simulated results.
+
+**Deliverable:** a reproducible notebook or script, tests and a short recommendation identifying when the extra settings help. Give Bekzhan the ordered settings, shot vector, chosen n and k, and acceptance checks before requesting any run.
+
+## Bekzhan | Hardware, data and statistics
+
+1. Review `notebooks/hardware_results.ipynb` as source and inspect the two Garnet ten-run directories under `results/raw/naive_vs_optimized_garnet*`. The notebook summarizes endpoint population P_Z. Label these as preparation diagnostics. Even a classical 50/50 mixture of the endpoints gives P_Z=1. A GHZ witness also needs phase-sensitive measurements. Never combine unmatched historical Z counts and newly acquired equatorial counts without a justified common-state model.
+2. Build an offline preflight using a fake backend. Pass `list(circuits(create_ghz(n), k))` to the transpiler, preserving Z, E0, ..., E(k-1). Check equal native preparation prefixes through the barrier, final logical-to-classical mapping, CZ count, SWAPs and depth for every basis. The five-qubit Adonis reference used initial indices [2,0,1,3,4], four CZ gates and depths 7/8 for Z/equatorial. Re-evaluate the layout for Garnet.
+3. Review `src/hardware/runner.py` before integration. It accepts a single shots value and writes to `data/<name>`. Design a dry run for unequal shots, explicitly group jobs by shot count if necessary, and map each result to a repetition and setting. Preserve raw counts, requested/returned shots, IDs, timestamps, calibration, heralding, physical and classical maps, weights, angles, signs and preparation hashes. Keep failures. Never reuse an experiment directory.
+4. Check `src/hardware/stats.py` against the submission headers. Use one witness score per complete independent repetition. Report sample SD with ddof=1 and margin (mean - 0.5)/SD for this witness. Flag zero SD as undefined. Keep processed rows separate. Confirm the form and rules before submission.
+5. For the readout discrepancy, propose interleaved reference patterns 00000, 11111, 01010, 10101 with 00110 and 11001 held out. Compare single and joint probabilities over time. Do not apply a correction based solely on the archived SSRO snapshot.
+
+**Deliverable:** an offline layout comparison, a validated mock run record, and a costed plan listing backend, settings, shots, jobs, estimated credits and stop conditions. Share the record format with Solano so cluster measurements can use the same storage.
+
+## Joint review before hardware
+
+Agree on the target, witness, threshold, layout, allocation and confidence rule in advance. For confirmation plan at least ten independent runs and request explicit authorization for the budget. The ten LAGRANGE records support only the original Z/X analysis. The modular study is synthetic. For the second state family, Solano will compare the full cluster stabilizer expansion with a two-setting graph witness. Keep state-specific scoring separate even when measurement storage is shared.
