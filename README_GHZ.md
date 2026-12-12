@@ -1,8 +1,9 @@
 # GHZ witness work for the IQM challenge
 
 This directory adds only GHZ related code, notebooks, tests, and results. The
-existing LINKS examples and other team material remain untouched. No real
-LAGRANGE or Resonance quantum jobs have been submitted.
+existing LINKS examples and other team material remain untouched. Ten real
+LAGRANGE GHZ-5 jobs have been completed and their raw records are preserved
+under `results/raw/ghz/`. No Resonance quantum job has been submitted.
 
 ## Environment and files
 
@@ -25,9 +26,10 @@ installed or upgraded. `pytest` is absent, so the tests use Python's standard
 | `src/ghz_resonance.py` | GHZ transpilation preflight on a caller-supplied IQM backend; no jobs. |
 | `notebooks/ghz_simulation.ipynb` | Executed local Aer validation and illustrative simulated plots. |
 | `notebooks/ghz_noise_scaling.ipynb` | Executed local 5–50 qubit noise and topology study. |
-| `notebooks/ghz_lagrange.ipynb` | Prepared pilot; connection and QPU execution default to disabled. |
+| `notebooks/ghz_lagrange.ipynb` | LAGRANGE workflow; connection and QPU execution default to disabled. |
+| `notebooks/ghz_resonance.ipynb` | Read-only Garnet topology, calibration, and GHZ transpilation preflight. |
 | `tests/test_ghz.py` | Positive, negative, routing, and persistence tests. |
-| `results/raw/ghz/` | Future unmodified hardware job records. Empty now. |
+| `results/raw/ghz/` | LAGRANGE hardware records and calibration metadata. |
 | `results/simulated/ghz/` | Clearly labeled local simulation data and plots. |
 | `results/processed/ghz/live_backend_transpilation.json` | Read-only live LAGRANGE topology and circuit comparison; zero QPU jobs. |
 | `results/processed/ghz/part1_submission_template.csv` | GHZ-only row with result, error bar, and margin blank. |
@@ -204,12 +206,14 @@ tables. More shots reduce sampling uncertainty but cannot make a true witness
 below 0.5 cross the theoretical threshold. Hardware readout mitigation, if
 used later, should remain separate from raw results.
 
-## First real LAGRANGE pilot, after explicit QPU approval
+## LAGRANGE execution workflow
 
 The [LINKS LAGRANGE documentation](https://pages.linksfoundation.com/links-iqm-spark/docs/)
 describes the five-qubit star with QB3 in the center and CZ as the native
 two-qubit gate. The [IQM Client 37 Qiskit guide](https://docs.iqm.tech/iqm-client/user_guide_qiskit.html)
 documents `IQMProvider`, `transpile`, and batched `backend.run` calls.
+The approved pilot and nine follow-up jobs are saved locally; the notebook's
+QPU execution switch remains disabled by default.
 
 1. Open the `QuTO-Beyond-Binary` checkout in VS Code and select the `lagrange`
    kernel for `notebooks/ghz_lagrange.ipynb`. The configured
@@ -252,3 +256,18 @@ calibration or availability may change.
 The mathematical witness and runner are independent of LAGRANGE's topology, so
 the same two measurement settings can be used later with an IQM Resonance
 backend and a separately verified layout.
+
+## IQM Resonance Garnet read-only preflight
+
+Open `notebooks/ghz_resonance.ipynb` in the `lagrange` kernel. It requests a
+separate Resonance API token through `getpass()` and passes it directly to
+`IQMProvider` for the 20-qubit `garnet` backend. It does not read the LAGRANGE
+`tokens.json` file or store the Resonance token. The notebook keeps
+`EXECUTE_QPU=False` and contains no `backend.run` call.
+
+After connecting, it inspects the live coupling map, native gates, pinned
+calibration set, and available scalar quality metrics. The existing GHZ
+preflight module then compares Star, Chain, and Tree Z/X circuits at 5, 10,
+15, and 20 qubits. The metadata, 24-row routing table, and depth/two-qubit
+gate/SWAP plot are saved under `results/processed/ghz/resonance_preflight/`
+without credentials. These are compilation metrics, not QPU measurements.
