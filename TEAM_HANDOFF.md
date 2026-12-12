@@ -74,6 +74,10 @@ These three commands run offline. Test counts depend on the branches present. Av
 - [x] GHZ-15 Garnet modular pilot: score 0.5098, single-run lower 0.4896 - inconclusive, kept
   (results/raw/ghz15_garnet_modular_pilot_20261213-022850).
 
+- [x] Provider limits (IQM mentor): up to ~1,000,000 shots and 10,000 circuits per job.
+  All our batches (max 21 circuits, 2,732 shots) are far below. Z and E stay in separate
+  jobs because a job carries one shot count. Credit cost per job: still unknown.
+
 ## Joint review before hardware
 
 Agree on the target, witness, threshold, layout, allocation and confidence rule in advance. For confirmation plan at least ten independent runs and request explicit authorization for the budget. The ten LAGRANGE records support only the original Z/X analysis. The modular study is synthetic. For the second state family, Solano will compare the full cluster stabilizer expansion with a two-setting graph witness. Keep state-specific scoring separate even when measurement storage is shared.
