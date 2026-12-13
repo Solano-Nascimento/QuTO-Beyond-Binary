@@ -12,6 +12,7 @@ Start with [the project overview](../README.md) and [submission guide](../submis
 | Cluster overview and proof | [README_CLUSTER.md](research/README_CLUSTER.md) |
 | Emerald stabilizer analysis | [Diagnostics](research/CLUSTER_DIAGNOSTICS.md) |
 | Asymmetric readout | [Calibration and validation](research/CLUSTER_READOUT.md) |
+| Cluster-22 live summaries | [Witness-only result](../results/processed/cluster_diagnostics/cluster22_live_20261213.md) · [Batched reference/witness result](../results/processed/cluster_diagnostics/cluster22_batched_20261213.md) |
 | Combined submission | [Notebooks and CSVs](../submission/README.md) · [Form answers](../submission/FORM_ANSWERS.md) |
 | Cluster scaling | [CLUSTER_SCALING.md](research/CLUSTER_SCALING.md) |
 | Cluster scheduling and readout trade-offs | [CLUSTER_TRADEOFF.md](research/CLUSTER_TRADEOFF.md) |

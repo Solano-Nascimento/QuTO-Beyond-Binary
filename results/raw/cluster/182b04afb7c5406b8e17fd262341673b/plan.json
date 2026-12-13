@@ -1,0 +1,74 @@
+{
+  "backend": "emerald",
+  "calibration_set_id": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "target": 22,
+  "layout_logical_order": [
+    "QB24",
+    "QB25",
+    "QB17",
+    "QB9",
+    "QB3",
+    "QB4",
+    "QB10",
+    "QB18",
+    "QB26",
+    "QB34",
+    "QB42",
+    "QB48",
+    "QB49",
+    "QB43",
+    "QB44",
+    "QB50",
+    "QB51",
+    "QB45",
+    "QB37",
+    "QB29",
+    "QB30",
+    "QB22"
+  ],
+  "job_count": 1,
+  "circuits": [
+    "cluster_XZXZXZXZXZXZXZXZXZXZXZ",
+    "0000_fit",
+    "1111_fit",
+    "0101_validate",
+    "1010_validate",
+    "0011_validate",
+    "1100_validate",
+    "cluster_ZXZXZXZXZXZXZXZXZXZXZX"
+  ],
+  "shots_per_circuit": 4096,
+  "total_shots": 32768,
+  "reference_circuits": [
+    "0000_fit",
+    "1111_fit",
+    "0101_validate",
+    "1010_validate",
+    "0011_validate",
+    "1100_validate"
+  ],
+  "witness_circuits": [
+    "cluster_XZXZXZXZXZXZXZXZXZXZXZ",
+    "cluster_ZXZXZXZXZXZXZXZXZXZXZX"
+  ],
+  "time_interleave": "references and witness settings in one submitted job",
+  "readout_mitigation": false,
+  "submission": "disabled",
+  "stop_conditions": [
+    "stop if calibration differs",
+    "stop if physical mapping or wiring changes",
+    "stop if no returned raw counts exist",
+    "do not submit another size until this batch is analyzed"
+  ],
+  "interleaved_circuit_order": [
+    "cluster_XZXZXZXZXZXZXZXZXZXZXZ",
+    "0000_fit",
+    "1111_fit",
+    "cluster_ZXZXZXZXZXZXZXZXZXZXZX",
+    "0101_validate",
+    "1010_validate",
+    "0011_validate",
+    "1100_validate"
+  ],
+  "created_utc": "2026-12-13T02:13:22.848295+00:00"
+}

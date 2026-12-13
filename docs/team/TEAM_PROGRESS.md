@@ -48,7 +48,20 @@ The team reports 60 repetitions and 327,680 shots across these series. Bereke in
 - [x] Compare [randomized stabilizers](../research/CLUSTER_SCALING.md) and [scheduling and redundant readout](../research/CLUSTER_TRADEOFF.md) offline. The simulated benefit of redundancy depends on gate duration.
 - [x] Audit Bekzhan's LAGRANGE Cluster-5 counts, check both logical distributions on a mock star and export [job scores](../../results/processed/lagrange/cluster5_runs.csv) and the two-state draft. See [offline audit](../../src/cluster5_audit.py) and [regression tests](../../tests/test_cluster5_audit.py).
 - [x] Reproduce the two Part 1 rows in a unified notebook. Keep the pilot selection caveats visible.
-- [ ] Resume Emerald scaling offline. Compare asymmetric readout correction on held-out patterns and grouped stabilizers at equal total shots including calibration. Propagate calibration uncertainty and compare against raw scores. Validate routing and timing before considering ancillas.
+- [x] Resume Emerald scaling offline. Added the 22-qubit, 32,768-shot readout-reference plan and local simulator execution. All-zero/all-one fit two fitting patterns; alternating and 0011/1100 patterns are held out. No hardware submission is enabled.
+- [x] Cluster-22 live result collected. Job `01a26d00-2b2c-7044-87ae-fca26b38ec47` returned 4,096 shots per basis at calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`. Even/Odd pass probabilities were `0.730713/0.739746`; score `0.470459`; individual lower limit `0.443415`. Result is inconclusive and archived.
+- [x] Queue-optimized Cluster-22 diagnostic submitted and completed. Job `01a26d2d-1be5-730c-8dd8-489f987e2fe6` used one eight-circuit Emerald batch, 4,096 shots per circuit and calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`. Reference matches were `0.871582`, `0.713135`, `0.728516`, `0.830078`, `0.819824` and `0.694580`. Even/odd witness passes were `0.711914/0.709473`; score `0.421387`; lower limit `0.394343`. The batch did not certify entanglement.
+- [x] Documented the difference between queue time and execution time. Batch submissions reduce separate submissions and can preserve a common calibration context, but do not guarantee faster queue entry.
+
+## Merge readiness
+
+This branch contains the Cluster-22 code, tests, raw evidence and processed summaries ready for PR/merge review. Before pushing:
+
+1. Do not add the IQM token or local credentials.
+2. Push the branch and open/merge the PR into `main`.
+3. Publish the raw evidence paths through GitHub after merge.
+4. Do not present Cluster-22 as confirmed entanglement; both live results are inconclusive.
+5. Review the current snapshot and provider capacity before the next QPU submission.
 
 ### LAGRANGE Cluster-5 audit · 13 December 2026
 
@@ -81,7 +94,7 @@ Cluster-20 used 81,920 fresh shots without mitigation or postselection. Sample S
 - [x] Estimate GHZ-20 mitigation feasibility offline. The projected score near 0.564 assumes a simplified readout model. It is not a measured confirmation.
 - [ ] **In progress:** verify provider limits and cost per batch. Verify the common prefix within each state and layout, then check wiring and returned shot counts. Stop on mismatch. The current runner warns on different preparation hashes.
 - [x] Route [Cluster-5 on the star](../../src/hardware/cluster5_lagrange.py) and archive one pilot plus nine follow-ups. No duplicate series is planned.
-- [ ] Coordinate readout references and held-out patterns with Solano. Check existing job IDs before any retry. Keep failed attempts and original counts.
+- [x] Coordinate the offline readout-reference design with Solano. The 22-qubit plan uses fitting and held-out patterns plus the shared witness budget. Check existing job IDs before any retry. Keep failed attempts and original counts.
 - [ ] Label population-only plots explicitly. Assemble final tables with sample SD, margins, provenance and separate processed rows. Check form and slides with the team.
 
 ## Current responsibilities and next steps

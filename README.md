@@ -42,6 +42,8 @@ See the [submission checklist](submission/README.md), [experiment index](docs/EX
 
 Both notebooks reproduce the raw CSVs offline. GHZ-5 tomography remains a proposal. Review the [draft answers](submission/FORM_ANSWERS.md), confirm public access to the published files and verify the live form before submission.
 
+Two 13 December Emerald Cluster-22 jobs were completed: one witness-only and one eight-circuit batch combining readout references with the witness. Both were inconclusive and are excluded from confirmed results. The batched design substantially reduced submission overhead; however, shorter queue observation does not establish a faster queue advantage because queue availability is dynamic.
+
 ## Team
 
 Bereke · Bekzhan · Solano — [contributions and ownership](docs/TEAM_CONTRIBUTIONS.md).
