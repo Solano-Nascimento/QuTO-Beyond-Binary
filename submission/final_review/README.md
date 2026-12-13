@@ -3,7 +3,7 @@
 ## Team handoff
 
 * [Published Part 1](PART_1_published.csv) and [published Part 2](PART_2_published.csv) mirror [integration commit 80a75ed](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/80a75edadbd26d86d375ecc4f653fe0c50df4907/submission). Use these if no additional evidence is published.
-* [Part 2 draft](PART_2_candidate.csv) preserves the ten published rows and appends eleven confirmed targets. Fill the eleven empty evidence links after publishing the supporting analysis. Do not overwrite the integrated files blindly. [Per-run scores](confirmation_runs.csv) give sample SD, margin (mean minus 0.5 divided by SD) and simultaneous one-sided 95% lower bounds within each family. Thirty distinct jobs provided 826,880 shots for these additions. Targets within each family shared jobs.
+* [Expanded Part 2 CSV](PART_2_candidate.csv) preserves the ten official rows and appends eleven supplemental results. All rows link to the [merged notebook](../../notebooks/part2_resonance.ipynb). [Per-run scores](confirmation_runs.csv) give sample SD, margin (mean minus 0.5 divided by SD) and one-sided 95% lower bounds. The eight labels and the two grids use simultaneous bounds within each family. Cluster-22 uses a pointwise bound. Thirty distinct jobs provided 826,880 shots for these additions. Targets within each family shared jobs.
 * [Job ledger](jobs.csv) covers the recent campaigns. Earlier 21/22 fixed-basis data are linked in [the audit](../../docs/research/EMERALD_21_22_AUDIT.md). From the repository root run `python -m src.final_cluster_audit` for offline recounts and `python -m src.final_packet` to refresh the archive.
 
 ## What the data support

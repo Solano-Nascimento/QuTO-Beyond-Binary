@@ -9,14 +9,14 @@ GHZ-10 basis +,"Target-specific Z/X GHZ witness (IQM Garnet, four-target family)
 GHZ-10 basis -,"Target-specific Z/X GHZ witness (IQM Garnet, four-target family)",0.53857421875,0.5,0.017507150793652157,2.2033407494260264,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
 GHZ-10 basis X0 +,"Target-specific Z/X GHZ witness (IQM Garnet, four-target family)",0.56513671875,0.5,0.011827207170511982,5.507362626774751,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
 GHZ-10 basis X0 -,"Target-specific Z/X GHZ witness (IQM Garnet, four-target family)",0.5646484375,0.5,0.021503108940776998,3.0064693286004447,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
-Cluster-12 basis 000,Half-credit graph-basis witness (IQM Garnet),0.6462646484375,0.5,0.01000741657099584,14.61562506165816,Raw,
-Cluster-12 basis 001,Half-credit graph-basis witness (IQM Garnet),0.6622314453125,0.5,0.009096763994034765,17.833973203974935,Raw,
-Cluster-12 basis 010,Half-credit graph-basis witness (IQM Garnet),0.64415283203125,0.5,0.009134624790507702,15.780925362259783,Raw,
-Cluster-12 basis 011,Half-credit graph-basis witness (IQM Garnet),0.65615234375,0.5,0.005379656507043503,29.026452440885784,Raw,
-Cluster-12 basis 100,Half-credit graph-basis witness (IQM Garnet),0.647216796875,0.5,0.010054820318957722,14.641414983560882,Raw,
-Cluster-12 basis 101,Half-credit graph-basis witness (IQM Garnet),0.66080322265625,0.5,0.00967895192206268,16.613701974250667,Raw,
-Cluster-12 basis 110,Half-credit graph-basis witness (IQM Garnet),0.65042724609375,0.5,0.005275625395098759,28.513632949280705,Raw,
-Cluster-12 basis 111,Half-credit graph-basis witness (IQM Garnet),0.6545166015625,0.5,0.011911683114236482,12.971852934689512,Raw,
-Grid 3x3,Two-colour 2D cluster witness (IQM Emerald),0.6617431640625,0.5,0.0059471618387165115,27.196697929008547,Raw,
-Grid 2x5,Two-colour 2D cluster witness (IQM Emerald),0.697216796875,0.5,0.009477772592729724,20.80834868588032,Raw,
-Cluster-22,Random signed stabilizers (IQM Emerald),0.6205729166666667,0.5,0.024615153703756706,4.898320689676016,Raw,
+Cluster-12 basis 000,Half-credit graph-basis witness (IQM Garnet),0.6462646484375,0.5,0.01000741657099584,14.61562506165816,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 001,Half-credit graph-basis witness (IQM Garnet),0.6622314453125,0.5,0.009096763994034765,17.833973203974935,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 010,Half-credit graph-basis witness (IQM Garnet),0.64415283203125,0.5,0.009134624790507702,15.780925362259783,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 011,Half-credit graph-basis witness (IQM Garnet),0.65615234375,0.5,0.005379656507043503,29.026452440885784,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 100,Half-credit graph-basis witness (IQM Garnet),0.647216796875,0.5,0.010054820318957722,14.641414983560882,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 101,Half-credit graph-basis witness (IQM Garnet),0.66080322265625,0.5,0.00967895192206268,16.613701974250667,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 110,Half-credit graph-basis witness (IQM Garnet),0.65042724609375,0.5,0.005275625395098759,28.513632949280705,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-12 basis 111,Half-credit graph-basis witness (IQM Garnet),0.6545166015625,0.5,0.011911683114236482,12.971852934689512,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Grid 3x3,Two-colour 2D cluster witness (IQM Emerald),0.6617431640625,0.5,0.0059471618387165115,27.196697929008547,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Grid 2x5,Two-colour 2D cluster witness (IQM Emerald),0.697216796875,0.5,0.009477772592729724,20.80834868588032,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-22,Random signed stabilizers (IQM Emerald),0.6205729166666667,0.5,0.024615153703756706,4.898320689676016,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb

@@ -17,7 +17,10 @@ def main():
     with (OUT/"PART_2_published.csv").open(encoding="utf-8",newline="") as f:
         table=list(csv.reader(f))
     assert len(table)==11
-    url=""  # Team fills in the evidence link after publication.
+    # All 21 rows are reproduced in the same merged Resonance notebook.
+    url=table[1][-1]
+    assert url.endswith("/notebooks/part2_resonance.ipynb")
+    assert all(len(row)==8 and row[-1]==url for row in table[1:])
     stats.append(random_pilot(seen,confirmation=True))
     for i,r in enumerate(stats):
         method=("Half-credit graph-basis witness (IQM Garnet)" if i<8 else
