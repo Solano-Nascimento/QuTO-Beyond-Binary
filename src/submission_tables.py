@@ -53,6 +53,12 @@ def records(part):
         dedicated, result, _ = mermin_audit(False)
         yield ("GHZ-5 Mermin", [r["score"] for r in dedicated],
                result["pooled_lower95"], [r["job_id"] for r in dedicated])
+        from src.qb5_analysis import paired_stats, load_stage
+        from src.ghz5_mermin import penalty
+        paired, _, _ = paired_stats(load_stage("paired"))
+        optimized = paired[paired.arm == "F"]
+        scores = optimized.M.tolist()
+        yield "GHZ-5 Mermin timing", scores, mean(scores)-penalty(10), optimized.job_id.tolist()
     elif part == 2:
         yield "GHZ-10", *zx(10)
         for n, report in [(13, ghz13_modular_series.summarize()[0]), (14, ghz14_archive_audit.audit())]:
@@ -83,11 +89,15 @@ def build(part):
         seen.update(jobs)
         avg, sd = mean(scores), stdev(scores)
         from src.ghz5_mermin import BOUND
-        threshold = BOUND if name == "GHZ-5 Mermin" else .5
+        threshold = BOUND if name.startswith("GHZ-5 Mermin") else .5
         if not (lower > threshold and sd > 0):
             raise ValueError(f"Review series {name}")
         numbers = [avg, threshold, sd, (avg-threshold)/sd]
-        if name == "GHZ-5 Mermin":
+        if name == "GHZ-5 Mermin timing":
+            method = "Five-party Mermin score (timing-optimized, conditional on local measurements)"
+            details = ("QB4 analyser +60 ns. QB5 signed contrast down 55.42%, paired Holm flags 2 to 0. "
+                       "Residual context dependence, locality unverified (QB5_OPTIMIZATION.md)")
+        elif name == "GHZ-5 Mermin":
             method = "Five-party Mermin score (conditional local-measurement GME test)"
             details = "16 shuffled XY settings, QB3 star. QB5 context flags limit DI inference (MERMIN.md)"
         elif name == "GHZ-5 tomography":

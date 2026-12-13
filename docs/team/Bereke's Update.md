@@ -1,5 +1,11 @@
 ## Bereke's Update
 
+### P0.3 · Part 1 final evidence
+
+Rebuilt five organizer rows from 50 archived jobs. Reproduced the separate idle/CZ and product-reference controls and the paired timing comparison. Both offline notebooks executed. The optimized Mermin lower limit is 11.738167 and the signed QB5 contrast fell 55.42%. [Part 1 assessment](../../submission/PART_1_LAGRANGE.md) supports Level 4 and submits conditional Mermin evidence for Level 5 review. Locality and dominant error attribution remain unresolved. No hardware activity.
+
+### Earlier GHZ deliverables
+
 Committed and pushed the verified GHZ deliverables to `feature/bereke-ghz` as **`930deac`**. I verified the remote branch points to that commit. No branches were merged or rebased, and no QPU jobs were submitted.
 
 The 56-file commit adds the GHZ-10 ten-run raw archive and separate Star baseline, the LAGRANGE [pilot hash audit](../../results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md), updated [GHZ documentation](../research/GHZ_CERTIFICATION.md), the [reconciliation report](../../results/processed/ghz/RECONCILIATION_REPORT.md), and a prepared [PR description](../../results/processed/ghz/INTEGRATION_PR_DESCRIPTION.md).
