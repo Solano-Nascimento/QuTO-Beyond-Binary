@@ -70,3 +70,8 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Submitted exactly one authorized GHZ-5 tomography batch after live fingerprint and calibration checks. Job 01a26cef-eba6-713c-8082-cf9ce6353cbe is recorded for collection only. No retry.
 - Collected 243/243 settings and 124,416 shots from the one job. Execution 49.965088 s. Linear fidelity 0.79938422, lower 0.76914807, projected 0.77797467, matched witness 0.681640625. Documented the historical shortcut and conservative bound separately.
 - PR #10 landed during collection. Both independent CSV headers and all six numerical rows agree with its canonical tables, and all 66 generator failure rates match. Preserve the canonical team tables for the form.
+
+## 13 December 2026 · GHZ-5 tomography confirmation
+- Ten fresh jobs under the frozen 243 × 512 protocol, 1,244,160 shots and 501.096930 execution seconds. Verified all payloads and excluded the earlier pilot.
+- Linear mean 0.794297508, SD 0.005146978, standardized margin 57.178705, pooled lower 0.784735997, 10/10 individual certifications.
+- Added the canonical Part 1 tomography entry, reproducible notebook, matched witness comparison, plots and raw archives. No further submission authorized.

@@ -10,7 +10,7 @@ These drafts follow the [organizer's published prompts](https://github.com/Nik-S
 
 ## Part 1 · What did we demonstrate?
 
-On LAGRANGE we obtained raw five-qubit scores of 0.72861 for GHZ and 0.58359 for a linear cluster. Both exceed the 0.5 biseparable threshold, with individual pooled lower limits of 0.70177 and 0.57150. Each series includes a pilot and nine follow-ups. The pilot decision rules were not fully archived. GHZ uses the star center directly. For the cluster we moved the logical center during preparation, implemented the path with six native CZ gates and restored logical bit order at measurement. We claim no experimental tomography result in this version.
+On LAGRANGE we obtained raw five-qubit scores of 0.72861 for GHZ and 0.58359 for a linear cluster. Both exceed the 0.5 biseparable threshold, with individual pooled lower limits of 0.70177 and 0.57150. Each series includes a pilot and nine follow-ups. The pilot decision rules were not fully archived. GHZ uses the star center directly. For the cluster we moved the logical center during preparation, implemented the path with six native CZ gates and restored logical bit order at measurement. A separate ten-job GHZ-5 tomography series excluded the exploratory pilot. Its mean linear fidelity was 0.794298, sample SD 0.005147 and pooled lower bound 0.784736. The matched two-setting witness averaged 0.740039.
 
 ## Part 2 · Criterion 1 · Why does the experiment certify entanglement?
 
