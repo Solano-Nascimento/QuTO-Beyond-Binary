@@ -45,6 +45,10 @@ def records(part):
         yield "GHZ-5", *zx(5)
         rows, bound = cluster5_audit.audit()
         yield "Cluster-5", [r[-2] for r in rows], bound.lower95, [r[2] for r in rows]
+        from src.tomography_series import audit
+        fresh, summary, _ = audit()
+        yield ("GHZ-5 tomography", [r["linear_F"] for r in fresh],
+               summary["pooled_lower95"], [r["job_id"] for r in fresh])
     elif part == 2:
         yield "GHZ-10", *zx(10)
         for n, report in [(13, ghz13_modular_series.summarize()[0]), (14, ghz14_archive_audit.audit())]:
@@ -73,7 +77,10 @@ def build(part):
         if not (lower > .5 and sd > 0):
             raise ValueError(f"Review series {name}")
         numbers = [avg, .5, sd, (avg-.5)/sd]
-        if name.startswith("GHZ"):
+        if name == "GHZ-5 tomography":
+            method = "Full Pauli tomography (linear GHZ+ fidelity)"
+            details = "Fixed QB3 star, four CZ, 243 matched settings, 512 shots each"
+        elif name.startswith("GHZ"):
             original = reference[name]
             if not all(isclose(float(a), b, rel_tol=1e-10) for a, b in zip(original[2:6], numbers)):
                 raise ValueError(f"GHZ export mismatch for {name}")

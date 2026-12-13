@@ -9,26 +9,70 @@ Prepare at least two qualitatively distinct states entangled on all five qubits,
 | State | Method | Mean | Threshold | Sample SD | Margin | Raw / processed | Optimization |
 |---|---|---:|---:|---:|---:|---|---|
 | GHZ-5 | Two-setting stabilizer witness | 0.72861328125 | 0.5 | 0.01203503 | 18.99566 | Raw | Central QB3 star, four native CZ gates |
+| GHZ-5 | Full Pauli tomography | 0.794297508 | 0.5 | 0.005146978 | 57.17870 | Raw | Frozen star prefix, 243 settings |
 | Cluster-5 | Two-color stabilizer witness | 0.58359375 | 0.5 | 0.01707790 | 4.89485 | Raw | Routed star, six native CZ gates, logical readout remapping |
 
-Both have ten distinct collected jobs (pilot plus nine follow-ups per state). GHZ uses 20,480 shots; Cluster uses 40,960. Pooled one-sided 95% lower bounds are 0.701771 and 0.571499. GHZ and linear cluster are distinct state families; the cluster has a different bipartite Schmidt rank across an appropriate cut.
+The two witness rows each have ten distinct collected jobs (pilot plus nine follow-ups per state). GHZ uses 20,480 shots; Cluster uses 40,960. Pooled one-sided 95% lower bounds are 0.701771 and 0.571499. GHZ and linear cluster are distinct state families; the cluster has a different bipartite Schmidt rank across an appropriate cut.
 
-**Evidence:** [Part 1 draft CSV](../results/processed/lagrange/part1_draft.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb).
+**Evidence:** [Part 1 CSV](PART_1.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb).
 
 ## Scoring roadmap
 
 | Level | Requirement | Evidence status |
 |---|---|---|
 | 3 | Two distinct types certified; error bars and raw results | Recorded; review pilot inclusion and provenance |
-| 4 | Level 3 plus a difficult third state OR a tomography cross-check, reported as a table entry | Single tomography cross-check below, eligibility for organizer review |
+| 4 | Level 3 plus a difficult third state OR a tomography cross-check, reported as a table entry | Ten fresh tomography runs reported separately in the CSV. Grading remains with the organizers. |
 | 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | Not completed |
 
-The [tomography protocol](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/GHZ5_TOMOGRAPHY.md) and [512-shot execution manifest](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz5_lagrange_tomography_512_manifest.json) retain 243 settings and 124,416 shots, in one completed job. Its one-sided confidence penalty is 0.03023615. The operator confirmed the default project, budget and personal job history and accepted the unavailable project-wide duplicate check. The general ten-run reporting rule warrants clarification for a tomography table entry; do not assume one job guarantees Level 4.
+## GHZ-5 tomography confirmation
+
+Ten distinct jobs each acquired the same [frozen batch](../results/processed/ghz/ghz5_lagrange_tomography_512_manifest.json)
+of 243 settings × 512 shots. The four-CZ preparation, physical layout
+(QB3, QB1, QB2, QB4, QB5), order, wiring and submitted and returned circuit
+hashes matched across all jobs. Calibration `78ca3e2f-e0df-4052-97f9-9072f9c10c58` remained fixed.
+No shots or runs were discarded, and no readout mitigation was applied.
+The provider timelines give 501.096930 execution seconds for
+1,244,160 new shots. This cross-check adds a method for GHZ-5, not a third state family.
+
+| Quantity | Ten fresh repetitions |
+|---|---:|
+| Linear fidelity, mean | 0.794297508 |
+| Sample SD across jobs, ddof=1 | 0.005146978 |
+| Margin (mean − 0.5) / SD | 57.178705 |
+| Pooled one-sided 95% lower | 0.784735997 |
+| Individually certified | 10/10 |
+| Mean of projected fidelities | 0.772837180 |
+| Matched witness mean | 0.740039062 |
+| Mean paired difference, linear minus witness | 0.054258445 |
+| Paired difference sample SD | 0.023910612 |
+
+Each comparison uses the same job’s ZZZZZ and XXXXX data, with the original
+two-setting union-bound confidence rule. The paired mean has an approximate
+two-sided 95% Student interval [0.037154, 0.071363]
+using nine degrees of freedom. This assumes independent, approximately normal
+job differences. The witness is a lower bound, so the gap does not demonstrate
+improved preparation. Projection can introduce bias and is descriptive only.
+
+Linear reconstruction commutes with equal-shot pooling. Under the range
+argument below the individual penalty is 0.0302361528. For the pooled mean
+it is 0.0095615111, dividing by √10. This shot-noise bound applies
+to the average under independent sampling and trusted common preparation
+across settings. It cannot exclude calibration drift, systematic errors or
+time correlations. Individual 95% limits have no simultaneous guarantee.
+The pooled projected matrix differs in general from averaging projected matrices.
+
+[Offline notebook](../notebooks/ghz5_tomography_confirmation.ipynb) ·
+[Raw records](../results/raw/ghz/ghz5_tomography_confirmation) ·
+[Per-job CSV](../results/processed/ghz/ghz5_tomography_confirmation/runs.csv) ·
+[Summary](../results/processed/ghz/ghz5_tomography_confirmation/summary.json)
+
+![Paired fidelities](../results/processed/ghz/ghz5_tomography_confirmation/fidelity.png)
+![Pooled matrices](../results/processed/ghz/ghz5_tomography_confirmation/density.png)
 
 Pilot selection and missing hardware provenance are described in [Limitations](LIMITATIONS.md). Final grading belongs to the organizers.
 
 
-## Single acquisition · separate from both confirmation rows
+## Exploratory pilot · excluded from the ten fresh runs
 
 | Measurement | Estimate | One-sided 95% lower | Runs | Sample SD | Margin |
 |---|---:|---:|---:|---|---|
@@ -47,7 +91,7 @@ No archived shots were spliced into this reconstruction.
 [Report and matrices](../results/processed/ghz/tomography_512/report.md) ·
 [Independent offline verification](part1.ipynb) · [Further protocols](FOLLOW_UP.md)
 
-### Estimator clarification
+### Estimator clarification and range proof
 
 The archived protocol's 17-setting shortcut uses only ZZZZZ for endpoint
 population (0.802734375). With real coherence 0.3822021484375 it yields

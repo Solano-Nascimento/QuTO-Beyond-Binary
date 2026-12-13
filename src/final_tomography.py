@@ -22,7 +22,8 @@ def save(path, data):
 
 
 def submit_once(backend, *, seconds, active_shots, project_verified=False,
-                no_duplicate=False, authorized=False):
+                no_duplicate=False, authorized=False, archive=None):
+    archive = ARCHIVE if archive is None else archive
     require(authorized and project_verified and no_duplicate, 'dashboard or authorization')
     require(seconds >= 60 and 0 <= active_shots <= 2500000-124416, 'resources')
     require(OUTPUT.exists(), 'manifest absent')
@@ -30,16 +31,17 @@ def submit_once(backend, *, seconds, active_shots, project_verified=False,
     require(definition.shots == 512 and len(definition.circuits) == 243, 'allocation')
     check_default(backend)
     # Exclusive durable intent. Any ambiguous error leaves the directory in place.
-    ARCHIVE.mkdir(exist_ok=False)
-    save(ARCHIVE/'intent.json', dict(manifest_sha256=digest(manifest),
+    archive.mkdir(exist_ok=False)
+    save(archive/'intent.json', dict(manifest_sha256=digest(manifest),
                                     circuits=[asdict(c) for c in definition.circuits]))
     tracker = backend.client.submit_circuit_job(definition)
-    save(ARCHIVE/'job.json', dict(job_id=str(tracker.job_id)))
+    save(archive/'job.json', dict(job_id=str(tracker.job_id)))
     return str(tracker.job_id)
 
 
-def collect(backend):
-    uid = json.loads((ARCHIVE/'job.json').read_text())['job_id']
+def collect(backend, *, archive=None):
+    archive = ARCHIVE if archive is None else archive
+    uid = json.loads((archive/'job.json').read_text())['job_id']
     job = backend.retrieve_job(uid)
     while True:
         check_default(backend)
@@ -53,17 +55,21 @@ def collect(backend):
     records = [dict(name=r['header']['name'], calibration=str(r.get('calibration_set_id')),
                     shots=r['shots'], counts=dict(result.get_counts(i)))
                for i,r in enumerate(data['results'])]
-    save(ARCHIVE/'raw.json', dict(job_id=result.job_id, records=records))
+    save(archive/'raw.json', dict(job_id=result.job_id, records=records))
     payload = job._job_tracker.payload()
-    save(ARCHIVE/'returned.json', dict(calibration=str(payload.calibration_set_id),
+    save(archive/'returned.json', dict(calibration=str(payload.calibration_set_id),
          shots=payload.shots, circuits=[asdict(c) for c in payload.circuits]))
+    save(archive/'timeline.json', [dict(status=e.status, timestamp=e.timestamp.isoformat())
+                                   for e in job._job_tracker.job_data.timeline])
     check_default(backend)
-    return analyze_archive()
+    if archive == ARCHIVE:
+        return analyze_archive()
+    return validated_counts(archive)
 
 
-def analyze_archive():
+def validated_counts(archive):
     def read(name):
-        return json.loads((ARCHIVE/name).read_text())
+        return json.loads((archive/name).read_text())
     manifest = json.loads(OUTPUT.read_text())
     raw, payload = read('raw.json'), read('returned.json')
     uid = read('job.json')['job_id']
@@ -77,6 +83,11 @@ def analyze_archive():
                 and digest(circ) == entry['sha256'] and rec['shots'] == SHOTS
                 and sum(rec['counts'].values()) == SHOTS, 'unmatched result')
         counts[s] = rec['counts']
+    return counts
+
+
+def analyze_archive():
+    counts = validated_counts(ARCHIVE)
     stats = compare(counts, LOCK)
     from src.ghz5_tomography import reconstruct
     import matplotlib.pyplot as plt
