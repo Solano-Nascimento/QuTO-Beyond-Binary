@@ -24,7 +24,9 @@ The proposed 30% scalability and 10% flexibility split awaits team approval. Eac
 | Cluster-20 | Emerald | Two-color witness | 10 | 0.54641113 | 0.5 | 0.01397109 | 3.32194 | 0.537859 |
 | Cluster-21 | Emerald | Half-credit witness | 10 | 0.52150879 | 0.5 | 0.01368383 | 1.57184 | 0.512957 |
 
-**Cluster-21** is the largest confirmed target. All ten [fresh jobs](../results/raw/cluster_confirmation/emerald21_v2_c4624b70) used calibration `c4624b70-b1e9-4087-b01e-8aee0dd59b8e`, 20 CZ and depth 5 per color. The [primary GME score](../docs/research/CLUSTER_PACKING.md) passed the pooled test. Only two individual lower limits exceeded 0.5. The secondary two-color score failed (mean 0.49252930, pooled lower limit 0.48397722). Neither historical series contributed counts. The one-sided Hoeffding limit assumes independent shots and trusted settings with common preparation. It does not account for history-dependent selection or calibration drift.
+The [supplemental randomized Cluster-22 series](final_review/README.md) passed with mean 0.620573 and pointwise lower limit 0.541572 across 960 fresh draws. It is separate from the fixed-setting test below and outside the official CSV.
+
+**Cluster-21** is the largest target in the official CSV. All ten [fresh jobs](../results/raw/cluster_confirmation/emerald21_v2_c4624b70) used calibration `c4624b70-b1e9-4087-b01e-8aee0dd59b8e`, 20 CZ and depth 5 per color. The [primary GME score](../docs/research/CLUSTER_PACKING.md) passed the pooled test. Only two individual lower limits exceeded 0.5. The secondary two-color score failed (mean 0.49252930, pooled lower limit 0.48397722). Neither historical series contributed counts. The one-sided Hoeffding limit assumes independent shots and trusted settings with common preparation. It does not account for history-dependent selection or calibration drift.
 
 ## What scales and where it stops
 
