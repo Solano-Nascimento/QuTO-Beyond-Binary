@@ -22,7 +22,7 @@ The [assignment analysis](QB5_LOCALIZATION.md) is exploratory. Conditioning and 
 
 ## Pilot inclusion
 
-**Multiple comparisons.** We explored several sizes, layouts and witnesses. We excluded the selection pilots from the fresh Cluster-14, Cluster-15 and Cluster-16 series on Garnet and the fresh Cluster-21 and Cluster-22 series on Emerald. Their pointwise limits do not assign 95% confidence to the largest result selected across all experiments. The eight [Cluster-12 targets](../docs/research/CLUSTER_FLEXIBILITY.md) use a separate simultaneous 95% Bonferroni bound and exclude their pilot.
+**Multiple comparisons.** We explored several sizes, layouts and witnesses. We excluded the selection pilots from the fresh Cluster-15 and Cluster-16 series on Garnet and the fresh Cluster-21 and Cluster-22 series on Emerald. Their pointwise limits do not assign 95% confidence to the largest result selected across all experiments. The eight [Cluster-12 targets](../docs/research/CLUSTER_FLEXIBILITY.md) use a separate simultaneous 95% Bonferroni bound and exclude their pilot.
 
 LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, include a pilot in the reported ten-run set. Protocol matching is not a substitute for documenting the decision to continue. GHZ-5's pilot-selection policy was not recorded prospectively; nine follow-ups alone average 0.72840712. Cluster-5's nine follow-ups alone average approximately 0.58523. The nine-run sensitivity results do not meet the ten-run reporting requirement. Review selection effects and disclose the actual policy before submission.
 
@@ -36,7 +36,7 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 ## Completed series and limits of inference
 
 - [Emerald Cluster-21](../results/raw/cluster_confirmation/emerald21_v2_c4624b70/summary.json) passed the pooled half-credit test (0.512957). Two individual runs passed. The secondary conventional score did not certify. Earlier series were kept separate.
-- [Emerald Cluster-22](../results/raw/cluster_confirmation/emerald22_qb8_c4624b70/summary.json) completed all ten fresh jobs after QB8 selection. The pooled lower limit was 0.496782 with zero individual passes. This result is distinct from the exploratory pilots below. Neither these data nor the negative Garnet Cluster-16 series establish a hardware ceiling.
+- [Emerald Cluster-22](../results/raw/cluster_confirmation/emerald22_qb8_c4624b70/summary.json) completed all ten fresh jobs after QB8 selection. The pooled lower limit was 0.496782 with zero individual passes. The [separate randomized test](final_review/README.md) passed a pointwise test using 960 draws. Its limit does not cover the search across protocols. Neither these data nor the negative Garnet Cluster-16 series establish a hardware ceiling.
 - [Garnet Cluster-15](PART_2_RESONANCE.md#what-scales-and-where-it-stops) has complete confirmation counts. The requested calibration appears in the manifest, but independent returned calibration records and the original screening manifest are unavailable. Cluster-14 remains excluded for missing raw records.
 - [Four GHZ-10 targets](PART_2_RESONANCE.md#flexibility) share ten fresh jobs. The four pooled lower limits have simultaneous 95% coverage under the stated assumptions. Fixed order can confound target and time effects. Statevectors establish ideal orthogonality only. GME certification does not imply zero overlap between noisy outputs.
 
