@@ -1,5 +1,7 @@
 # IQM challenge | GHZ and hardware handoff
 
+**13 Dec 2026 | Evaluator notebooks.** Share [Part 1](../../notebooks/part1_lagrange.ipynb) and [Part 2](../../notebooks/part2_resonance.ipynb) after publishing the commit. Each includes saved outputs and runs from embedded measurement summaries. A checkout adds an optional recount from archived histograms. Part 2 reports 22 sites with randomized readout and 21 with fixed settings. The 21-row table is in the notebook and in the [review CSV](../../submission/final_review/PART_2_candidate.csv). The original PART_2.csv covers ten rows only.
+
 **13 Dec 2026 | [Final data and decision rule](../../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
 
 

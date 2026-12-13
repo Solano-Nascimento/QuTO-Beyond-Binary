@@ -6,7 +6,7 @@
 
 [Tomography confirmation](PART_1_LAGRANGE.md) uses ten fresh acquisitions. The exploratory pilot is excluded.
 
-Use the uppercase CSVs for the form. The [compact Part 2 check](part2.ipynb) and [full notebook](../notebooks/part2_resonance.ipynb) reproduce ten rows from 90 distinct jobs. Lowercase CSVs are historical.
+The two evaluator links are [Part 1 · LAGRANGE](../notebooks/part1_lagrange.ipynb) and [Part 2 · Resonance](../notebooks/part2_resonance.ipynb). The latter includes all 21 rows across 120 distinct jobs, including the independent 22-site randomized confirmation. If the form also requires tables, [PART_1.csv](PART_1.csv) covers five rows and the [expanded Part 2 draft](final_review/PART_2_candidate.csv) covers 21. Check the notebook links before uploading. The [compact Part 2 check](part2.ipynb) and PART_2.csv cover only the earlier ten rows. Lowercase CSVs are historical.
 
 | Deliverable | Status / next action |
 |---|---|

@@ -1,5 +1,7 @@
 # QuTO Beyond Binary | Team progress
 
+**13 Dec 2026 | Submission review.** Executed the [LAGRANGE](../../notebooks/part1_lagrange.ipynb) and [Resonance](../../notebooks/part2_resonance.ipynb) notebooks independently of the checkout and again with local archive validation. Reproduced five rows from 50 jobs and 21 rows from 120 jobs respectively. Matched all 960 signed stabilizer counts for Cluster-22. No additional hardware calls. Two hashed JSON manifests require LF line endings on every OS.
+
 **13 Dec 2026 | [Final data and decision rule](../../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
 
 
