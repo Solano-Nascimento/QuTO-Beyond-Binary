@@ -88,6 +88,11 @@ def build(part):
         else:
             method = "Two-colour stabilizer witness"
             details = "Star routing with 6 CZ per setting and logical bit remapping"
+        if part == 1:
+            if name == "GHZ-5":
+                details += ". Matched controls: SPAM model loss 0.2252, dominant cause unresolved (LAGRANGE_ERRORS.md)"
+            elif name == "GHZ-5 tomography":
+                details += ". Separate Z/X controls only, no tomography-wide attribution (LAGRANGE_ERRORS.md)"
         if part == 2:
             details = BASE + "part2_resonance.ipynb"
             if name == "Cluster-20":

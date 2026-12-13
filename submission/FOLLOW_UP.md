@@ -1,6 +1,8 @@
 # Follow-up protocols and offline diagnostics
 
-## LAGRANGE error attribution proposal · no execution
+## LAGRANGE error attribution · archived protocol
+
+[Executed once as ten randomized blocks](LAGRANGE_ERRORS.md). No repeat planned.
 
 Use ten randomized blocks at 512 shots per circuit. Each block contains
 32 computational-basis inputs measured in Z and six matched GHZ settings.

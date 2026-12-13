@@ -6,6 +6,8 @@
 
 Update this page in each PR. Check a box only when the named deliverable exists. Add a link, backend, run count and date for new evidence. Distinguish pilots, simulations, processed estimates and raw confirmation series. Replace the next action when it changes.
 
+**LAGRANGE controls** · [Ten randomized blocks](../../submission/LAGRANGE_ERRORS.md) completed on 13 December. No further jobs authorized. Dominant cause unresolved.
+
 ## Submission readiness
 
 | Deliverable | Evidence today | Next decision |

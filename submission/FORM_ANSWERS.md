@@ -28,6 +28,8 @@ We also tested the limitations of our optimization. A 22-site path selected for 
 
 Proposed weighting for team approval is 30% for scale and 10% for flexibility. Our largest confirmed target is Cluster-20. We also confirmed GHZ at 10, 13 and 14 qubits. The two families demonstrate different entanglement structures. Different register sizes do not establish mutual orthogonality at fixed dimension. We make no additional orthogonal-state claim.
 
+The LAGRANGE diagnostic used ten randomized blocks. The measured SPAM model predicts a witness loss of 0.2252 against an observed deficit of 0.2789. The 120 ns idle and matched CZ-pair contrasts both include zero at the adjusted level. A dominant cause remains unresolved.
+
 ## Bonus · Scaling and limiting errors
 
 The linear cluster requires n−1 CZ gates, two entangling layers on a suitable path and two measurement settings. Each shot takes linear time to check. This makes circuit construction and analysis scalable, while the probability of passing all checks can fall with size. The full GHZ filter uses n+1 settings. We have no hardware evidence at hundreds of qubits.

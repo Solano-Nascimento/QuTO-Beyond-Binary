@@ -16,13 +16,21 @@ The two witness rows each have ten distinct collected jobs (pilot plus nine foll
 
 **Evidence:** [Part 1 CSV](PART_1.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb).
 
+## Separate optimization evidence
+
+The [GHZ-5 error study](LAGRANGE_ERRORS.md) measured asymmetric SPAM,
+especially on QB4. Both 120 ns paired contrasts include zero at the
+adjusted confidence level. The SPAM model accounts for 80.7% of the
+baseline witness deficit under a transfer assumption. No correction
+was applied. These blocks are outside every confirmation statistic.
+
 ## Scoring roadmap
 
 | Level | Requirement | Evidence status |
 |---|---|---|
 | 3 | Two distinct types certified; error bars and raw results | Recorded; review pilot inclusion and provenance |
 | 4 | Level 3 plus a difficult third state OR a tomography cross-check, reported as a table entry | Ten fresh tomography runs reported separately in the CSV. Grading remains with the organizers. |
-| 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | Not completed |
+| 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | [Ten controlled blocks](LAGRANGE_ERRORS.md) completed. Dominant cause unresolved. |
 
 ## GHZ-5 tomography confirmation
 

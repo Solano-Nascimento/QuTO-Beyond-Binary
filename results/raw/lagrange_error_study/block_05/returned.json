@@ -1,0 +1,4653 @@
+{
+  "shots": 512,
+  "calibration": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "circuits": [
+    {
+      "name": "input_00011",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11101",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10101",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "pair_Z",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00010",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10110",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "idle_X",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": 1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "base_Z",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01010",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01001",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "base_X",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": 1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01111",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10010",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01101",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11110",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "idle_Z",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "delay",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "duration": 1.2e-07
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11100",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01011",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11001",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01100",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "pair_X",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB2",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB4"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 4.71238898038469
+          },
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB3",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948968,
+            "phase": 7.853981633974483
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "cz",
+          "locus": [
+            "QB1",
+            "QB3"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": 1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 1.5707963267948966,
+            "phase": -1.5707963267948966
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10000",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00101",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11000",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10111",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11011",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00100",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00001",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11111",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10011",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00000",
+      "instructions": [
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00110",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01000",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10100",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_01110",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_00111",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_11010",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "input_10001",
+      "instructions": [
+        {
+          "name": "prx",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "prx",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "angle": 3.141592653589793,
+            "phase": 0.0
+          },
+          "implementation": null
+        },
+        {
+          "name": "barrier",
+          "locus": [
+            "QB1",
+            "QB2",
+            "QB3",
+            "QB4",
+            "QB5"
+          ],
+          "args": {},
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB3"
+          ],
+          "args": {
+            "key": "c_5_0_0"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB1"
+          ],
+          "args": {
+            "key": "c_5_0_1"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB2"
+          ],
+          "args": {
+            "key": "c_5_0_2"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB4"
+          ],
+          "args": {
+            "key": "c_5_0_3"
+          },
+          "implementation": null
+        },
+        {
+          "name": "measure",
+          "locus": [
+            "QB5"
+          ],
+          "args": {
+            "key": "c_5_0_4"
+          },
+          "implementation": null
+        }
+      ],
+      "metadata": {}
+    }
+  ]
+}

@@ -11,6 +11,7 @@ The [Part 1](part1.ipynb) and [Part 2](part2.ipynb) independent checks reproduce
 | Deliverable | Status / next action |
 |---|---|
 | Part 1 — GHZ-5 and Cluster-5 | [Combined CSV](PART_1.csv) |
+| Level 5 investigation | [Measured controls](LAGRANGE_ERRORS.md) · [Notebook](../notebooks/lagrange_error_study.ipynb) · Dominant cause unresolved |
 | Part 1 notebook | [Reproduce both five-qubit series](../notebooks/part1_lagrange.ipynb) |
 | Level 4 tomography cross-check | [Ten-job analysis](../notebooks/ghz5_tomography_confirmation.ipynb) · [Per-job values](../results/processed/ghz/ghz5_tomography_confirmation/runs.csv) |
 | Part 2 raw scaling results | Recorded; [Part 2](PART_2_RESONANCE.md) |
