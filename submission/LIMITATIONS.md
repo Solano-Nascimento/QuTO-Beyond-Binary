@@ -1,0 +1,31 @@
+# Limitations and reporting integrity
+
+> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+
+## Statistical and physical assumptions
+
+All reported raw series retain every shot, with no mitigation or post-selection. Fidelity witnesses assume trusted measurements, common preparation across settings and the stated shot-level sampling conditions. Readout errors, rotation errors, drift and correlations can bias inference; compilation fingerprints alone do not eliminate these effects. Pooled lower bounds concern the average prepared state under the declared assumptions. The bounds are one-sided 95% statements, not simultaneous coverage over every run and explored configuration.
+
+## Pilot inclusion
+
+LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, include a pilot in the reported ten-run set. Protocol matching is not a substitute for documenting the decision to continue. GHZ-5's pilot-selection policy was not recorded prospectively; nine follow-ups alone average 0.72840712. Cluster-5's nine follow-ups alone average approximately 0.58523. The nine-run sensitivity results do not meet the ten-run reporting requirement. Review selection effects and disclose the actual policy before submission.
+
+## Provenance
+
+- GHZ-5: original pilot hash absent in its raw sidecar; later read-only payload retrieval supports matching submitted circuits. [Hash audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md).
+- GHZ-14: archive manifests/dry run match preparation, wiring and circuit fingerprints. Per-job returned calibration and submitted QPY are absent. [Validation record](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz14_garnet_modular_validation.json).
+- Cluster-5: ten unique job records and matching manifest settings are archived, but the manifests cannot establish calibration stability or independently reconstruct submitted native circuits. [Cluster-5 audit notes](../TEAM_PROGRESS.md).
+- Cluster-20: one of ten individual lower bounds is below 0.5; its counts were retained. [Confirmation summary](../results/raw/cluster_confirmation/emerald20_v1/summary.json).
+
+## Incomplete experiments
+
+| Pilot | Score | Lower 95% | Interpretation |
+|---|---:|---:|---|
+| GHZ-15 Garnet | 0.50985 | 0.48957 | Inconclusive |
+| GHZ-20 Emerald | 0.37692 | 0.35663 | Inconclusive |
+| Cluster-22 Emerald | 0.47217 | 0.44512 | Inconclusive |
+| Cluster-24 Emerald | 0.43701 | 0.40997 | Inconclusive |
+
+Simulated mitigation feasibility is not a measured improvement. Tomography is planned only in this snapshot. No device-independent result, experimentally established dominant error source or confirmed orthogonal-state hardware series is claimed here. Neither a failed pilot nor a theoretical witness proves a maximum attainable hardware size.
+
+Review [GHZ reconciliation](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/RECONCILIATION_REPORT.md) before final export.

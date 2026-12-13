@@ -1,0 +1,28 @@
+# Criterion 2 — Hardware-aware implementation
+
+> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+
+| Device / state | Recorded approach |
+|---|---|
+| LAGRANGE GHZ-5 | Star topology centered on QB3; 4 native CZ per basis circuit |
+| LAGRANGE Cluster-5 | Move logical information through center; 6 native CZ, depth 14, remap readout to logical order |
+| Garnet GHZ | Hardware-aware connected tree, fixed physical mapping, measured edge-quality ranking |
+| Emerald Cluster-20 | Connected path, commuting CZ edges scheduled in two parallel layers, 19 CZ, compiled depth 5, no SWAPs |
+
+## Quantified Garnet comparison
+
+| Qubits | Naive CZ | Optimized CZ | Reduction | Naive depth | Optimized depth |
+|---:|---:|---:|---:|---:|---:|
+| 10 | 15 | 9 | 40.0% | 24 | 9 |
+| 15 | 29 | 14 | 51.7% | 41 | 11 |
+| 20 | 49 | 19 | 61.2% | 65 | 15 |
+
+The archived naive/optimized hardware comparison measured Z endpoint population, not a full witness. It demonstrates resource reduction and preparation diagnostics, not GME at those sizes. See [hardware results notebook](../notebooks/hardware_results.ipynb), [comparison plot](../results/naive_vs_optimized_garnet.png) and [compilation preflight](../results/processed/preflight_garnet.csv).
+
+## Measurement sophistication
+
+Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/modular_witness_validation/handoff_report.md).
+
+## Planned controlled validation
+
+The [team roadmap](../TEAM_PROGRESS.md) proposes generator-failure analysis on existing Emerald data, offline LAGRANGE leaf/schedule comparisons and interleaved baseline/candidate experiments at equal size and shot budget. Change one factor at a time; save calibration and submitted circuits, and account for reference shots. A correlation with calibration metrics is not experimental identification of a dominant causal error. Readout-aware GHZ-15 and mitigation remain conditional on resources and validation.
