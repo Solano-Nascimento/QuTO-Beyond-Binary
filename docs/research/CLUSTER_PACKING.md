@@ -173,7 +173,7 @@ No dispatch from this preflight. Require verified account balance, project job h
 
 [Runner](../../src/cluster21_runner.py) is inert on import. The earlier series CLI does not dispatch v2. Use only one operator and one working copy. Verify the dashboard for completed and pending v2 jobs and obtain explicit authorization before dispatch. The runner requires the approval phrase, dashboard clearance and the reviewed completed count (zero initially). Do not use the historical calibration notebook.
 
-The proposed 80-credit limit equals 106.67 billed seconds at the reported rate. Before each dispatch, estimated past spend plus the remaining job count times the larger of 8 credits or the highest observed job estimate must be at most 80. The first job thus has an 8-credit planning allowance. Timing comes from execution start and end events. Missing or inconsistent timing blocks continuation. Execution time may differ from billable time. A local projection cannot enforce a hard provider debit cap or stop an in-flight job. Require a provider limit if an absolute ceiling is necessary.
+The operator designated 80 credits as an alert and authorized the ten jobs within the available balance. Before each dispatch, estimated past spend plus the remaining job count times the larger of 8 credits or the highest observed job estimate must fit the authorized balance. The first job thus has an 8-credit planning allowance. Timing comes from execution start and end events. Missing or inconsistent timing blocks continuation. Execution time may differ from billable time. A local projection cannot enforce a hard provider debit cap or stop an in-flight job. Require a provider limit if an absolute ceiling is necessary.
 
 Use these non-dispatch operations from the repository root.
 
@@ -185,3 +185,9 @@ state = runner.audit()  # offline
 ```
 
 Inspect the archive and dashboard again before explicitly resuming at the exact completed count. An intent without ID or a corrupt record requires manual reconciliation. Never remove an intent to repeat a dispatch. Retain every completed result regardless of score. Final statistics are available from the offline audit even if interrupted before the summary write.
+
+### Completed v2 series
+
+[Raw records and statistics](../../results/raw/cluster_confirmation/emerald21_v2_c4624b70) · [Part 2 report](../../submission/PART_2_RESONANCE.md)
+
+Ten unique jobs returned 81,920 shots. After job 01 a stale notebook import interrupted analysis. Reloading the module recovered the already saved result and dispatch continued at 02. No job was retried. The primary pooled bound passed (0.51295671, 2/10 individual passes). The secondary bound failed (0.48397722, 0/10). Execution timelines total 34.010195 seconds, about 25.51 credits at the reported rate. Actual invoice unavailable.

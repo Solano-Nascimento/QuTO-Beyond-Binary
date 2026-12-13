@@ -15,8 +15,8 @@ from src.cluster21_fresh import (MANIFEST, NATIVE, SERIES, SNAPSHOT, current,
 from src.cluster_scale_series import analyze, now, summarize
 
 PLAN_HASH = "207406d9d6937a9ff432f96b8f928142caad244e32cfab575a1010244c2a40c8"
-LIMIT, RATE = 80, 0.75
-APPROVAL = "APPROVE EMERALD C4624B70 10 JOBS 80 CREDITS"
+ALERT, RATE = 80, 0.75
+APPROVAL = "APPROVE EMERALD C4624B70 10 JOBS WITHIN BALANCE"
 
 
 def record(path, data):
@@ -113,14 +113,17 @@ def audit(*, recover_backend=None):
     return result
 
 
-def budget(costs):
+def budget(costs, available):
     # Reserve at least 8 credits per remaining job, or the largest observed cost.
-    reserve = max([LIMIT/10, *costs])
-    if sum(costs) + reserve*(10-len(costs)) > LIMIT:
-        raise RuntimeError("Projected series exceeds 80 credits. Reconcile dashboard")
+    reserve = max([ALERT/10, *costs])
+    projected = sum(costs) + reserve*(10-len(costs))
+    if not isfinite(available) or projected > available:
+        raise RuntimeError("Projected series exceeds available balance")
+    if projected > ALERT:
+        print("Above planning estimate, projected credits", projected, flush=True)
 
 
-def execute(backend, *, approval=None, dashboard_clear=False, completed=0):
+def execute(backend, *, approval=None, dashboard_clear=False, completed=0, available=80):
     """Explicit start or resume at reviewed index. Never retry interrupted dispatch."""
     if approval != APPROVAL or dashboard_clear is not True:
         raise PermissionError("Requires spending approval and dashboard duplicate check")
@@ -129,7 +132,7 @@ def execute(backend, *, approval=None, dashboard_clear=False, completed=0):
     if completed != len(state["rows"]) or (completed == 0 and SERIES.exists()):
         raise RuntimeError("Review archive before resuming")
     for i in range(completed+1, 11):
-        budget(state["estimated_credits"])
+        budget(state["estimated_credits"], available)
         current(backend)
         verify(definition, plan)
         if i == 1:

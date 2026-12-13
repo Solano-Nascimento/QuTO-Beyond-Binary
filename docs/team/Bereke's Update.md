@@ -99,3 +99,7 @@ Verified live Emerald calibration c4624b70, connectivity, both native hashes and
 ### Cluster-21 v2 execution readiness
 
 Added the frozen-payload runner with sequential dispatch, durable intent and ID records, collection-only recovery, calibration checks and a proposed 80-credit projection safeguard. SDK serialization and mocked failure paths passed within 23 focused tests. No live preflight repeat or submission. Dashboard duplicate clearance and explicit spending approval remain outstanding. See [recovery instructions](../research/CLUSTER_PACKING.md#v2-dispatch-and-recovery).
+
+### Cluster-21 confirmed on Emerald
+
+Completed exactly ten new jobs on c4624b70, with 81,920 shots and no retries. Independently counted both scores from all raw histograms. Half-credit passed the pooled test (0.512957 lower bound), two-color did not. Added only the primary score to the canonical Part 2 table. Re-executed the offline notebook with its figure and CSV check. All 19 focused runner, protocol and submission tests passed. The execution timeline totals 34.010195 seconds. See the [confirmation report](../../submission/PART_2_RESONANCE.md).

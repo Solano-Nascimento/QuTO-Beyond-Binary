@@ -84,7 +84,7 @@ def test_guards(device):
 
 def test_expensive(device):
     device.seconds = 11
-    with pytest.raises(RuntimeError, match="80 credits"):
+    with pytest.raises(RuntimeError, match="available balance"):
         start(device)
     assert device.client.submit_circuit_job.call_count == 1
     assert r.audit()["estimated_credits"] == [8.25]
@@ -94,3 +94,10 @@ def test_sdk_roundtrip():
     from iqm.iqm_client import CircuitJobDefinition
     plan, definition = r.frozen()
     r.verify(CircuitJobDefinition.model_validate_json(definition.model_dump_json()), plan)
+
+
+def test_authorized_above_estimate(device):
+    device.seconds = 12
+    state = r.execute(device, approval=r.APPROVAL, dashboard_clear=True, available=120)
+    assert sum(state["estimated_credits"]) == 90
+    assert device.client.submit_circuit_job.call_count == 10

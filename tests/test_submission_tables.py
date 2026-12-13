@@ -9,7 +9,7 @@ from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata,
 from src.submission_tables import ROOT, build, table
 
 
-@pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 4, 60)])
+@pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 5, 70)])
 def test_submission_archive(part, count, total_jobs):
     series = build(part)
     assert len(series) == count
