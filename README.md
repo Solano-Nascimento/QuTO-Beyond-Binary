@@ -3,7 +3,7 @@
 **Scalable multipartite entanglement certification on IQM quantum computers**  
 QuTO Hackathon 2026 · IQM Challenge — Witness My Entanglement!
 
-> **13 December 2026** · Part 2 evidence consolidates the Garnet and Emerald archives. The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
 
 ## Overview
 

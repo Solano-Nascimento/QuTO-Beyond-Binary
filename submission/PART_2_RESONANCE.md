@@ -1,6 +1,6 @@
 # Part 2 — IQM Resonance (70%)
 
-> **13 December 2026** · Review copy including the four-target Garnet series. The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
 
 ## Judging criteria
 
@@ -43,7 +43,7 @@ The ten [organizer rows](PART_2.csv) represent 90 unique jobs. Four simultaneous
 
 The [matched Emerald pilot](../results/raw/cluster_batches/cluster22_matched_c4624b70) selected QB8 over QB15 at the end of the confirmed path. The ten new QB8 jobs used 21 CZ gates in two layers with no swaps. The sample mean exceeded 0.5, but the frozen pooled test failed. Neither result proves absence of entanglement or a universal size limit. The [Cluster-14 report](../docs/research/GARNET_CLUSTER.md#hardware-findings) lacks its ten raw Garnet jobs in this checkout, so Cluster-14 is excluded. This does not affect the separate GHZ-14 archive.
 
-[Combined organizer CSV](PART_2.csv) · [Offline notebook](../notebooks/part2_resonance.ipynb) · [Form answers](FORM_ANSWERS.md). The ten CSV links target the integrated branch and require verification after publication.
+[Combined organizer CSV](PART_2.csv) · [Offline notebook](../notebooks/part2_resonance.ipynb) · [Form answers](FORM_ANSWERS.md). All ten CSV entries link to the public `feature/ghz` notebook.
 
 ## Flexibility
 

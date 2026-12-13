@@ -1,6 +1,6 @@
 # Submission guide
 
-> **13 December 2026** · Part 1 evidence includes the completed paired timing experiment. The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
 
 [Organizer challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Team challenge brief](../docs/HACKATHON_BRIEF.md) · [Official Google Form](https://docs.google.com/forms/d/e/1FAIpQLScv-GBCsWWsjfMqS17qo2vZuNP8gHMln1oqiMin1acDNKOKMw/viewform?usp=sharing&ouid=116245164692680856692)
 
@@ -18,11 +18,11 @@ Use the uppercase CSVs for the form. The [compact Part 2 check](part2.ipynb) and
 | Level 4 tomography cross-check | [Ten-job analysis](../notebooks/ghz5_tomography_confirmation.ipynb) · [Per-job values](../results/processed/ghz/ghz5_tomography_confirmation/runs.csv) |
 | Part 2 raw scaling results | Recorded; [Part 2](PART_2_RESONANCE.md) |
 | Combined Part 2 results | [CSV](PART_2.csv) · [Offline notebook](../notebooks/part2_resonance.ipynb) |
-| Criterion 1 | [Theory draft](THEORETICAL_CORRECTNESS.md) |
-| Criterion 2 | [Optimization draft](HARDWARE_OPTIMIZATION.md) |
+| Criterion 1 | [Theory](THEORETICAL_CORRECTNESS.md) |
+| Criterion 2 | [Optimization](HARDWARE_OPTIMIZATION.md) |
 | Criteria 3 and 4 | Team decision pending; suggested 30% qubit count / 10% flexibility within Part 2 |
 | Bonus explanations | [Scalability](SCALABILITY.md) |
-| Integration and final form | [Review answers](FORM_ANSWERS.md), verify links after publishing, confirm weights and submit |
+| Integration and final form | [Review answers](FORM_ANSWERS.md), confirm weights and submit |
 
 ## Reporting rules
 

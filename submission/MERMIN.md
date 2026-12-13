@@ -123,7 +123,7 @@ an unqualified device-independent result.
 
 ## Prospective confirmation · 13 December 2026
 
-[Protocol commit 79f917b](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/commit/79f917b)
+The [frozen protocol](../results/processed/ghz/ghz5_mermin/protocol.json) at commit `79f917b`
 preceded dispatch. Each independent job used all 16 settings in a shuffled
 order (seed 516512 + run number). Ten fresh jobs returned all 81,920 shots.
 No pilot or retrospective observations were included. The ten provider

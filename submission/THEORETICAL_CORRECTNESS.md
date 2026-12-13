@@ -1,8 +1,8 @@
 # Criterion 1 — Theoretical correctness
 
-> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
 
-The target is genuine multipartite entanglement (GME), i.e. exclusion of biseparable states. These are trusted-device fidelity witnesses, not device-independent Bell tests.
+The target is genuine multipartite entanglement (GME), i.e. exclusion of biseparable states. The fidelity and half-credit tests assume trusted measurements. The [Mermin comparison](MERMIN.md) separately assumes local measurements.
 
 ## Fidelity threshold
 
@@ -18,10 +18,14 @@ P_Z is the total probability of the two computational endpoints; P_X is the all-
 
 The cluster color projectors commute and their intersection is the target stabilizer projector. Each probability counts a shot as passing only when every generator of that color passes; the denominator includes every shot. See [cluster proof](../docs/research/README_CLUSTER.md) and [implementation](../src/cluster_two.py).
 
+The [half-credit witness](../docs/research/CLUSTER_PACKING.md) used for Cluster-15 and Cluster-21 gives a color score of 1 for no failures, ½ for two or more failures including disjoint generator supports, and 0 otherwise. The sum of the color means minus one has biseparable ceiling ½. It is a GME score rather than a fidelity estimate. The same rule failed to certify the fresh Cluster-22 series.
+
+For the [four GHZ-10 targets](PART_2_RESONANCE.md#flexibility), conjugating by local Paulis changes the accepted Z endpoints and X parity while preserving the fidelity threshold. All four passed the simultaneous pooled test. This does not measure pairwise overlap of the prepared mixed states.
+
 ## Statistics and loopholes
 
-Compute the mean of complete independent repetitions, sample SD (ddof=1), and challenge margin (mean − 0.5)/SD. The margin is descriptive, not a Gaussian significance or confidence level. The historical Z/X witness uses a union-bound Hoeffding penalty; modular and cluster analyses use their respective direct one-sided Hoeffding bounds. Do not silently substitute confidence conventions.
+Compute the mean of complete independent repetitions, sample SD (ddof=1), and challenge margin (mean − threshold)/SD, using 8√2 for Mermin and 0.5 for the other rows. The margin is descriptive, not a Gaussian significance or confidence level. The historical Z/X witness uses a union-bound Hoeffding penalty; modular and cluster analyses use their respective direct one-sided Hoeffding bounds. Do not silently substitute confidence conventions.
 
 Common preparation, logical bit order, trusted local rotations, complete histograms, independent shots and calibration consistency are central assumptions. Compilation hashes and regression tests constrain several failure modes; they do not prove physical noise is identical. A classical incoherent mixture can have P_Z=1 without GME, so endpoint population alone is not certification.
 
-**Evidence:** [GHZ archive notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) · [Cluster-5 audit](../src/cluster5_audit.py) · [regression tests](../tests/test_cluster5_audit.py) · [Limitations](LIMITATIONS.md).
+**Evidence:** [GHZ archive notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb) · [Cluster-5 audit](../src/cluster5_audit.py) · [regression tests](../tests/test_cluster5_audit.py) · [Limitations](LIMITATIONS.md).

@@ -1,8 +1,8 @@
 # Beyond Binary | Form answers for team review
 
-These drafts follow the [organizer's published prompts](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement). Check the live form for field limits, additional questions and access requirements before submitting. Use the links below only after publishing and verifying judge access.
+These drafts follow the [organizer's published prompts](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement). Check the live form for field limits, additional questions and access requirements before submitting. The links below point to the public `feature/ghz` branch.
 
-| Field | Proposed link |
+| Field | Submission link |
 |---|---|
 | Code | [Project](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz) |
 | Part 1 | [Notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part1_lagrange.ipynb) · [CSV](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/submission/PART_1.csv) |

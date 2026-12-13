@@ -133,3 +133,7 @@ PR #19 merged through da084ff. Prepared a separate integration PR carrying 13013
 ### Garnet GHZ-10 orthogonal family
 
 Confirmed all four targets on ten matched eight-circuit jobs after an excluded pilot. All four simultaneous lower bounds exceeded 0.5. The ideal Gram matrix is identity. Noisy-state overlaps were not measured. Preserved all 90,112 shots including the screen. The timelines sum to 29.543370 seconds (estimated 14.77 credits). Independent parity and population recounts, 11 focused tests and offline notebook reproduction passed. [Scientific report](../../submission/PART_2_RESONANCE.md#four-ghz-targets-on-the-same-ten-garnet-qubits).
+
+### Final public submission consistency check
+
+PR #23 merged at 4c37b2d. Updated submission-facing documentation for Cluster-21, the inconclusive ten-run QB8 series and the four certified GHZ-10 targets. Confirmed 136 linked paths, anonymous access to the public branch and form-facing files, and byte identity of both official CSVs. No hardware activity.
