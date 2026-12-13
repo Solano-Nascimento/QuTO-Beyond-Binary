@@ -1,0 +1,5 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+GHZ-10,"Two-setting GHZ fidelity witness (Tree, IQM Garnet)",0.59765625,0.5,0.015093780103345871,6.469966392206305,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+GHZ-13,"k=13 modular GHZ fidelity witness (Tree, IQM Garnet)",0.6013309896545621,0.5,0.010013674769613125,10.119261109024114,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+GHZ-14,"k=14 modular GHZ fidelity witness (Tree, IQM Garnet)",0.5687620468843017,0.5,0.011780408900433657,5.836983033905589,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb
+Cluster-20,"Two-colour stabilizer witness (parallel CZ, IQM Emerald)",0.5464111328125,0.5,0.013971088142623562,3.3219411644041537,Raw,https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/part2_resonance.ipynb

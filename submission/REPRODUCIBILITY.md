@@ -1,6 +1,8 @@
 # Reproducing the results offline
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+The GHZ-13 mock can replay archived QPY for floating-point roundoff. It compares instructions, operands and angles, verifies the QPY hash and rechecks native fingerprints. Live checks retain the original strict comparison.
+
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 Use a complete local clone, from the repository root, and the team Python 3.12 environment. Existing team documents report Qiskit 2.1.2, Aer 0.17.2, IQM adapter, NumPy, pandas and pytest; adapter versions differ across environments. Consult [environment notes](../docs/team/TEAM_HANDOFF.md) and [cluster setup](../docs/research/README_CLUSTER.md). A locked dependency file is not supplied in this proposal.
 
@@ -23,6 +25,6 @@ Evidence: [Part 1 draft](../results/processed/lagrange/part1_draft.csv), [audit 
 
 Use the [GHZ archive reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) in a complete GHZ branch or after team-approved integration. Its GHZ-14 audit reads team archives locally or falls back to a pinned Git commit; a shallow clone or a ZIP lacking those archives can fail. The notebook has recorded successful execution outputs; this documentation proposal does not rerun it.
 
-For Emerald Cluster-20, use [cluster confirmation module](../src/cluster_confirm.py) and [tests](../tests/test_cluster_confirm.py) with the [raw archive](../results/raw/cluster_confirmation/emerald20_v1). Inspect the module's offline path; do not pass live/submit flags. Unified cluster and Part 1 notebooks remain to be published.
+Run `python -m src.submission_tables` to regenerate both CSVs from the original archives. Then run [Part 1](../notebooks/part1_lagrange.ipynb) and [Part 2](../notebooks/part2_resonance.ipynb) in fresh kernels. Each notebook compares every exported field and lists the job IDs. Use the complete repository with Python 3.12, Qiskit, Aer, iqm-client, NumPy, pandas, Matplotlib and Jupyter. The analysis uses no calibration download or provider credentials.
 
 Further references: [tomography protocol](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/GHZ5_TOMOGRAPHY.md), [offline tomography notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz5_tomography.ipynb) (synthetic validation only), [GHZ workflow](../docs/research/README_GHZ.md), [cluster workflow](../docs/research/README_CLUSTER.md), and [Experiment index](../docs/EXPERIMENT_INDEX.md).

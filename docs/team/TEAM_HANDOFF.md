@@ -52,7 +52,7 @@ These three commands run offline. Test counts depend on the branches present. Av
 - [X] Offline preflight of Bereke's `circuits(create_ghz(n), k)` on Garnet — done: `python -m src.hardware.preflight` → `results/processed/preflight_garnet.csv`. With a fixed hardware-aware layout the preparation is identical in all Z/E bases (default star/tree layouts are not); GHZ-20: 19 CZ, 0 routing CZ.
 - [ ] Costed plan (backend, settings, shots, jobs, credits, stop conditions) — waiting for
   credit costs and CZ duration from the IQM mentor.
-- [ ] Readout reference patterns — coordinated with Solano, who owns readout mitigation.
+- [ ] Readout reference patterns — Bekzhan and Solano should review the [Emerald reference design and stop conditions](../research/CLUSTER_READOUT.md). The archived assignment model fails local checks. The proposed 32,768-shot diagnostic includes references and both witness settings. No submission is authorized by this plan.
 - [X] Role agreed: Bekzhan submits all hardware jobs through `runner_v2`
   (dry run first, full records, no duplicates); Bereke runs the witness analysis.
 - [X] GHZ-20 Emerald pilot (run by Bereke): P_Z = 0.519, score 0.377,

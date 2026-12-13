@@ -1,0 +1,7 @@
+family,n,raw,inverse,inverse_flags,direct_flags
+measure.constant,20,0.5464111328125001,0.990164208579551,12,5
+measure.constant,22,0.47216796875,0.9563248992666646,3,0
+measure.constant,24,0.43701171875,0.9650780811340871,3,2
+measure_fidelity.shelved_constant,20,0.5464111328125001,0.8921844859998525,2,1
+measure_fidelity.shelved_constant,22,0.47216796875,0.9294404520213111,3,0
+measure_fidelity.shelved_constant,24,0.43701171875,0.9303337438593957,3,0

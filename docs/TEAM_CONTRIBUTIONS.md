@@ -1,6 +1,6 @@
 # Team contributions and coordination
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 Based on the [team tracker](team/TEAM_PROGRESS.md) and [technical handoff](team/TEAM_HANDOFF.md); not an exclusive attribution of shared work. Review with all three members.
 
