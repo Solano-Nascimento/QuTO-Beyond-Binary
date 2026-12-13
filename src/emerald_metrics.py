@@ -120,27 +120,52 @@ def pulse_metadata(client, paths):
     return filtered
 
 
-def inspect_jobs(client, paths):
+def inspect_jobs(client, paths, *, include_pulses=True):
     """Read only the eleven job payloads referenced by the diagnostic study."""
     folders = [ROOT / "raw" / SERIES / f"run_{i:02}" for i in range(1, 11)] + [ROOT / "raw" / PILOT]
     jobs = []
     for folder in folders:
         uid = UUID(json.loads((folder / "job.json").read_text())["job_id"])
         layouts = [paths[22], paths[24]] if folder == folders[-1] else [paths[20]]
+        stage = "job_lookup"
         try:
             tracker = client.get_job(uid)
             if str(tracker.job_id) != str(uid):
                 raise ValueError("Job ID mismatch")
-            info = job_metadata(tracker.payload(), layouts)
+            stage = "payload_lookup"
+            payload = tracker.payload()
+            stage = "measurement_decoding"
+            info = job_metadata(payload, layouts)
         except Exception as exc:
-            info = {"error": type(exc).__name__}
+            info = {"error": type(exc).__name__, "stage": stage}
         jobs.append(dict(job_id=str(uid), **info))
     report = {"backend": "emerald", "calibration": str(CAL), "jobs": jobs}
+    if not include_pulses:
+        return report
     try:
         report["pulse_fields"] = pulse_metadata(client, paths)
     except Exception as exc:
         report["pulse_error"] = type(exc).__name__
     return report
+
+
+def review_job(job):
+    """Flag metadata that needs manual review before using the SSRO model."""
+    if "error" in job:
+        return [job.get("stage", "unknown") + "/" + job["error"]]
+    issues = []
+    if job["requested_calibration"] not in ("default", str(CAL)):
+        issues.append("calibration")
+    if job["shots"] != 4096:
+        issues.append("shots")
+    if job["heralding"] != "none":
+        issues.append("heralding")
+    for circuit in job["circuits"]:
+        if not circuit["wiring_matches"]:
+            issues.append("wiring")
+        if circuit["operations"] != ["measure"] or not set(circuit["implementations"]) <= {"default", "constant"}:
+            issues.append("measurement")
+    return sorted(set(issues))
 
 
 def main():
@@ -150,7 +175,11 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--inspect-history", action="store_true", help="Read historical metadata only")
     mode.add_argument("--inspect-jobs", action="store_true", help="Read prior job settings and historical pulse metadata")
+    mode.add_argument("--original-project", action="store_true",
+                      help="Read the eleven jobs with the original project token and save a separate report")
     args = parser.parse_args()
+    if args.original_project:
+        args.inspect_jobs = True
     snapshot = json.loads(args.snapshot.read_text(encoding="utf-8"))
     paths, pairs = load_data(str(CAL))
     qubits = sorted(set().union(*paths.values()))
@@ -177,13 +206,19 @@ def main():
     except Exception as exc:
         parser.error(f"Could not initialize IQMClient ({type(exc).__name__})")
     try:
-        report = inspect_jobs(client, paths) if args.inspect_jobs else inspect_history(client, snapshot, qubits)
+        if args.inspect_jobs:
+            report = inspect_jobs(client, paths, include_pulses=not args.original_project)
+        else:
+            report = inspect_history(client, snapshot, qubits)
     finally:
         client.close()
     if args.inspect_jobs:
         failed = sum("error" in job for job in report["jobs"])
         print(f"Job definitions read: {len(report['jobs'])-failed}/11")
-        print("Pulse fields:", len(report.get("pulse_fields", {})))
+        report["review"] = {j["job_id"]: review_job(j) for j in report["jobs"]}
+        print("Jobs requiring review:", sum(bool(v) for v in report["review"].values()))
+        if not args.original_project:
+            print("Pulse fields:", len(report.get("pulse_fields", {})))
         if failed:
             print("Job errors:", sorted({j["error"] for j in report["jobs"] if "error" in j}))
         if "pulse_error" in report:
@@ -192,12 +227,20 @@ def main():
         print(json.dumps(report, indent=2))
     if "measurement_defaults" not in report and "quality_error" in report:
         parser.error("Neither metadata request succeeded. Verify organization access.")
-    if args.inspect_jobs and failed == 11 and not report.get("pulse_fields"):
+    if args.inspect_jobs and not args.original_project and failed == 11 and not report.get("pulse_fields"):
         parser.error("No metadata retrieved. Check access to the original project.")
     filename = "emerald_jobs_local.json" if args.inspect_jobs else "emerald_history_local.json"
     out = ROOT.parent / "calibration_data" / filename
-    out.write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
+    if args.original_project:
+        from datetime import datetime, timezone
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+        out = out.with_name(f"emerald_original_{stamp}_local.json")
+    with out.open("x" if args.original_project else "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2)
+        f.write("\n")
     print(out)
+    if args.original_project and failed == 11:
+        parser.error("No job definitions available. Keep the report and check the original project dashboard.")
 
 
 if __name__ == "__main__":

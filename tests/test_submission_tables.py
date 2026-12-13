@@ -5,7 +5,7 @@ import pytest
 from iqm.iqm_client import CircuitJobDefinition
 from iqm.pulse import Circuit, CircuitOperation
 
-from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata
+from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata, review_job
 from src.submission_tables import ROOT, build, table
 
 
@@ -31,6 +31,8 @@ def test_job_wiring_with_sdk_types():
     report = job_metadata(payload, [path])
     assert report["heralding"] == "none"
     assert all(c["wiring_matches"] for c in report["circuits"])
+    assert review_job(report) == []
+    assert review_job(dict(report, shots=1, heralding="zeros")) == ["heralding", "shots"]
     assert not job_metadata(payload, [path[::-1]])["circuits"][0]["wiring_matches"]
 
 
@@ -41,6 +43,20 @@ def test_denied_metadata_is_redacted():
     assert len(report["jobs"]) == 11
     assert all(j["error"] == "PermissionError" for j in report["jobs"])
     assert "secret" not in str(report)
+
+
+def test_original_project_keeps_lookup_and_payload_failures_distinct():
+    class Original:
+        def get_job(self, uid):
+            def unavailable():
+                raise LookupError("private")
+            return SimpleNamespace(job_id=uid, payload=unavailable)
+
+    report = inspect_jobs(Original(), {n: [] for n in (20, 22, 24)}, include_pulses=False)
+    assert len(report["jobs"]) == 11
+    assert all(review_job(j) == ["payload_lookup/LookupError"] for j in report["jobs"])
+    assert "private" not in str(report)
+    assert "pulse_error" not in report and "pulse_fields" not in report
 
 
 def test_pulse_scope_and_units():

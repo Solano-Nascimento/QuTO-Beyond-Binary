@@ -68,7 +68,13 @@ The 56 directional uncertainties for measure.constant range from 0.068 to 0.242 
 
 QB12 and QB50 remain flagged at k = 1. These multipliers are sensitivity scenarios, not simultaneous confidence intervals. The direct screen alone loses power as the allowed range grows. It cannot validate the inverse correction. Review original job settings before commissioning references.
 
-## Next read-only check
+## Job and pulse metadata review · 13 December 2026
+
+The first query returned NotFoundError for all 11 job IDs. The IDs match the ten archived Cluster-20 runs and the one combined 22/24 pilot. The response alone cannot establish whether the records are inaccessible or absent. The historical calibration query succeeded with 355 selected fields. For PRX, 28 durations explicitly marked in seconds correspond to 24 ns. Of 30 CZ entries, only QB44–QB50 and QB50–QB51 specify seconds (40 ns each). Only QB50 has an ordinary measurement duration in seconds (360 ns). The remaining CZ durations lack units and 27 ordinary measurement durations carry voltage units. Exclude ambiguous values from timing estimates.
+
+Run `python -m src.emerald_metrics --original-project` and enter a token from the project that submitted the jobs. The command only reads existing definitions. It skips pulse retrieval and saves a separate timestamped, Git-ignored report in calibration_data. Review lookup, payload and decoding failures separately. If the original account also cannot retrieve them, use the original project dashboard to check the archived IDs and request a provider export. A fresh diagnostic can test present behavior but cannot recover past settings.
+
+### First query for reference
 
 Run `python -m src.emerald_metrics --inspect-jobs` with access to the original project. This reads ten Cluster-20 job definitions and the single 22/24 batch, plus the historical calibration set if permitted. The ignored report `calibration_data/emerald_jobs_local.json` retains job settings, wiring checks and selected pulse metrics. Missing or unitless timing fields must not be interpreted as seconds. Job and calibration permissions may differ. No circuit is submitted.
 
