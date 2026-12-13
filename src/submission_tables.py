@@ -64,6 +64,10 @@ def records(part):
         summary = cluster_confirm.summarize(scores)
         jobs = [read(dest / f"run_{i:02}/job.json")["job_id"] for i in range(1, 11)]
         yield "Cluster-20", scores, summary["pooled_lower95"], jobs
+        from src.cluster21_runner import audit as audit21
+        fresh = audit21()
+        primary = fresh["statistics"]["half_credit"]
+        yield "Cluster-21", primary["scores"], primary["pooled_lower95"], fresh["job_ids"]
     else:
         raise ValueError("Unknown challenge part")
 
@@ -104,7 +108,9 @@ def build(part):
                 details += ". Separate Z/X controls only, no tomography-wide attribution (LAGRANGE_ERRORS.md)"
         if part == 2:
             details = BASE + "part2_resonance.ipynb"
-            if name == "Cluster-20":
+            if name == "Cluster-21":
+                method = "Half-credit stabilizer witness (parallel CZ, IQM Emerald)"
+            elif name == "Cluster-20":
                 method += " (parallel CZ, IQM Emerald)"
         results.append(dict(state=name, scores=scores, lower95=lower, job_ids=jobs,
                             row=[name, method, *numbers, "Raw", details]))

@@ -83,3 +83,23 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 13 December 2026 · Mermin
 - Reproduced the retrospective analysis separately and froze the dedicated protocol at 79f917b. Ten new jobs returned 81,920 shots in 33.508089 s. Mean 12.10625, pooled lower 11.96942.
 - Added the canonical row, notebook, plots, proof and marginal checks. Six QB5 flags after Holm correction limit local-model inference. No Garnet execution.
+
+### Emerald Cluster-21 replacement preflight
+
+Based on merged PR #17 (56b6930). Independently reproduced replacement run 01, isolated the original series and added explicit replacement selection and duplicate guards. The mocked continuation covered nine dispatches and blocked a repeat. All 24 focused tests passed. No hardware submissions or confirmation row. See [audit and pending checks](../research/CLUSTER_PACKING.md#emerald-21-replacement-confirmation-partial).
+
+### Emerald account and status checks
+
+Added a read-only [VS Code notebook](../../emerald_cluster21.ipynb) for hidden authentication, status-only queries for original 06 and replacement 01, and the replacement preflight. Validated notebook structure and mocked both status queries. The dashboard limits provided by the operator cover 2 circuits × 4,096 shots per job and 73,728 remaining shots. The rate is 0.75 credits per billed second. Balance, billable duration and pending work require account verification. No authority to submit is implied by connecting.
+
+### Cluster-21 fresh calibration
+
+Verified live Emerald calibration c4624b70, connectivity, both native hashes and wiring twice. Archived an independent zero-run [v2 protocol](../research/CLUSTER_PACKING.md#fresh-emerald-cluster-21-confirmation-on-c4624b70). All 17 focused tests passed. No jobs submitted. Balance, duplicate checks and authorization remain open.
+
+### Cluster-21 v2 execution readiness
+
+Added the frozen-payload runner with sequential dispatch, durable intent and ID records, collection-only recovery, calibration checks and a proposed 80-credit projection safeguard. SDK serialization and mocked failure paths passed within 23 focused tests. No live preflight repeat or submission. Dashboard duplicate clearance and explicit spending approval remain outstanding. See [recovery instructions](../research/CLUSTER_PACKING.md#v2-dispatch-and-recovery).
+
+### Cluster-21 confirmed on Emerald
+
+Completed exactly ten new jobs on c4624b70, with 81,920 shots and no retries. Independently counted both scores from all raw histograms. Half-credit passed the pooled test (0.512957 lower bound), two-color did not. Added only the primary score to the canonical Part 2 table. Re-executed the offline notebook with its figure and CSV check. All 19 focused runner, protocol and submission tests passed. The execution timeline totals 34.010195 seconds. See the [confirmation report](../../submission/PART_2_RESONANCE.md).

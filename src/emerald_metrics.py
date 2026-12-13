@@ -149,12 +149,12 @@ def inspect_jobs(client, paths, *, include_pulses=True):
     return report
 
 
-def review_job(job):
+def review_job(job, *, expected_calibration=CAL):
     """Flag metadata that needs manual review before using the SSRO model."""
     if "error" in job:
         return [job.get("stage", "unknown") + "/" + job["error"]]
     issues = []
-    if job["requested_calibration"] not in ("default", str(CAL)):
+    if job["requested_calibration"] not in ("default", str(expected_calibration)):
         issues.append("calibration")
     if job["shots"] != 4096:
         issues.append("shots")
