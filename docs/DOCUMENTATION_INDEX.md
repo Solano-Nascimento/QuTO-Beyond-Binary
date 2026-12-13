@@ -6,17 +6,17 @@ Start with [the project overview](../README.md) and [submission guide](../submis
 
 | Topic | Original source |
 |---|---|
-| Challenge requirements | [HACKATHON_BRIEF.md](../HACKATHON_BRIEF.md) |
-| GHZ overview | [README_GHZ.md](../README_GHZ.md) |
-| GHZ proof / statistics | [GHZ_CERTIFICATION.md](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/GHZ_CERTIFICATION.md) |
-| Cluster overview and proof | [README_CLUSTER.md](../README_CLUSTER.md) |
-| Cluster scaling | [CLUSTER_SCALING.md](../CLUSTER_SCALING.md) |
-| Cluster scheduling and readout trade-offs | [CLUSTER_TRADEOFF.md](../CLUSTER_TRADEOFF.md) |
-| Historical GHZ audit | [STAGE_0.md](../STAGE_0.md) |
-| Modular witness derivation | [STAGE_1.md](../STAGE_1.md) |
-| Team coordination | [TEAM_HANDOFF.md](../TEAM_HANDOFF.md) |
-| Current task tracker | [TEAM_PROGRESS.md](../TEAM_PROGRESS.md) |
-| Bereke research log | [Bereke's Update.md](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/Bereke%27s%20Update.md) |
+| Challenge requirements | [HACKATHON_BRIEF.md](HACKATHON_BRIEF.md) |
+| GHZ overview | [README_GHZ.md](research/README_GHZ.md) |
+| GHZ proof / statistics | [GHZ_CERTIFICATION.md](research/GHZ_CERTIFICATION.md) |
+| Cluster overview and proof | [README_CLUSTER.md](research/README_CLUSTER.md) |
+| Cluster scaling | [CLUSTER_SCALING.md](research/CLUSTER_SCALING.md) |
+| Cluster scheduling and readout trade-offs | [CLUSTER_TRADEOFF.md](research/CLUSTER_TRADEOFF.md) |
+| Historical GHZ audit | [STAGE_0.md](audits/STAGE_0.md) |
+| Modular witness derivation | [STAGE_1.md](research/STAGE_1.md) |
+| Team coordination | [TEAM_HANDOFF.md](team/TEAM_HANDOFF.md) |
+| Current task tracker | [TEAM_PROGRESS.md](team/TEAM_PROGRESS.md) |
+| Bereke research log | [Bereke's Update.md](team/Bereke%27s%20Update.md) |
 | Tomography | [results/processed/ghz/GHZ5_TOMOGRAPHY.md](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/GHZ5_TOMOGRAPHY.md) |
 | Integration audit | [results/processed/ghz/RECONCILIATION_REPORT.md](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/RECONCILIATION_REPORT.md) |
 | Integration history | [results/processed/ghz/INTEGRATION_PR_DESCRIPTION.md](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/INTEGRATION_PR_DESCRIPTION.md) |

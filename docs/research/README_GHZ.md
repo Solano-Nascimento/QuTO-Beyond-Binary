@@ -6,7 +6,7 @@ GHZ-14 series each have ten complete independent runs. Single Garnet GHZ-15 and
 Emerald GHZ-20 modular pilots did not meet the direct 95% certification rule.
 See [GHZ_CERTIFICATION.md](GHZ_CERTIFICATION.md) for the proof, confidence
 rules, exact results, and limitations; use the
-[offline submission notebook](notebooks/ghz_submission_reproduction.ipynb) to
+[offline submission notebook](../../notebooks/ghz_submission_reproduction.ipynb) to
 recompute official GHZ rows from raw counts. The older execution and simulation
 sections below describe their original workflows and do not imply that QPU
 jobs should be repeated.

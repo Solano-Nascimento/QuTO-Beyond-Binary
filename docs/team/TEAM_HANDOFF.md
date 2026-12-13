@@ -4,7 +4,7 @@ The immediate goal is to verify the GHZ analysis offline and prepare a reproduci
 
 ## Start here
 
-The offline reports [Stage 0](STAGE_0.md) and [Stage 1](STAGE_1.md) were produced against 9d446b5. The upstream snapshot e81b196 also contains Garnet results and shared hardware tools. Re-run the checks after integrating both lines of work. The original GHZ baseline lives in `src/ghz_witness.py`. Preserve its historical confidence rule and keep the raw archive unchanged.
+The offline reports [Stage 0](../audits/STAGE_0.md) and [Stage 1](../research/STAGE_1.md) were produced against 9d446b5. The upstream snapshot e81b196 also contains Garnet results and shared hardware tools. Re-run the checks after integrating both lines of work. The original GHZ baseline lives in `src/ghz_witness.py`. Preserve its historical confidence rule and keep the raw archive unchanged.
 
 Use a Python 3.12 environment with Qiskit, Aer, the IQM adapter, NumPy and pytest. The local validation used Qiskit 2.1.2 and Aer 0.17.2. Run from the repository root with the environment activated.
 
@@ -19,7 +19,7 @@ These three commands run offline. Test counts depend on the branches present. Av
 ## Bereke | GHZ proof and validation
 
 1. Reproduce the archived LAGRANGE result from the manifest. Expect ten unique jobs including one pilot, 10,240 shots per basis, mean 0.72861328, sample SD 0.01203503 and historical pooled lower limit 0.70177144. Flag the missing pilot circuit hash and undocumented pilot selection. The nine follow-ups alone average 0.72840712.
-2. Review [the modular estimator](src/ghz_filter.py) against the original Z/X witness. On identical counts use `estimate([z_counts, x_counts], n=5, k=1).score` and compare against `estimate_witness(z_counts, x_counts, 5).fidelity_lower_bound`. Compare scores separately from confidence penalties.
+2. Review [the modular estimator](../../src/ghz_filter.py) against the original Z/X witness. On identical counts use `estimate([z_counts, x_counts], n=5, k=1).score` and compare against `estimate_witness(z_counts, x_counts, 5).fidelity_lower_bound`. Compare scores separately from confidence penalties.
 3. Review the proof in Stage 1. In the synthetic example the true fidelity is 0.6. Both larger filters reject the chosen contaminant. Add a case where k=4 retains an unwanted pair, e.g. 11000 and 00111 in Qiskit display order for n=5. Their weighted sums are 4 and 4. Verify that subtracting D prevents overestimation. Vary phase and mixture weight.
 4. Compare k=1, 4 and n on the same simulated states at 2,048 and 8,192 total shots per repetition. Hold layout, noise and the direct confidence rule fixed. Compare 50% and one-third Z allocations separately. Report mean, sample SD, coverage, fraction above threshold and failed cases. Keep this table under simulated results.
 
