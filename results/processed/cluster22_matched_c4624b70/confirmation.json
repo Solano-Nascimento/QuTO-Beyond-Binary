@@ -1,0 +1,290 @@
+{
+  "snapshot": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+  "tip": "QB8",
+  "experiment": {
+    "layout": [
+      "QB53",
+      "QB49",
+      "QB43",
+      "QB44",
+      "QB50",
+      "QB51",
+      "QB45",
+      "QB37",
+      "QB29",
+      "QB30",
+      "QB22",
+      "QB21",
+      "QB20",
+      "QB12",
+      "QB11",
+      "QB10",
+      "QB18",
+      "QB17",
+      "QB25",
+      "QB24",
+      "QB16",
+      "QB8"
+    ],
+    "settings": [
+      {
+        "depth": 5,
+        "total_gate_count": 54,
+        "two_qubit_gate_count": 21,
+        "swap_operations": 0,
+        "physical_mapping": [
+          {
+            "logical": 0,
+            "initial": "QB53",
+            "final": "QB53"
+          },
+          {
+            "logical": 1,
+            "initial": "QB49",
+            "final": "QB49"
+          },
+          {
+            "logical": 2,
+            "initial": "QB43",
+            "final": "QB43"
+          },
+          {
+            "logical": 3,
+            "initial": "QB44",
+            "final": "QB44"
+          },
+          {
+            "logical": 4,
+            "initial": "QB50",
+            "final": "QB50"
+          },
+          {
+            "logical": 5,
+            "initial": "QB51",
+            "final": "QB51"
+          },
+          {
+            "logical": 6,
+            "initial": "QB45",
+            "final": "QB45"
+          },
+          {
+            "logical": 7,
+            "initial": "QB37",
+            "final": "QB37"
+          },
+          {
+            "logical": 8,
+            "initial": "QB29",
+            "final": "QB29"
+          },
+          {
+            "logical": 9,
+            "initial": "QB30",
+            "final": "QB30"
+          },
+          {
+            "logical": 10,
+            "initial": "QB22",
+            "final": "QB22"
+          },
+          {
+            "logical": 11,
+            "initial": "QB21",
+            "final": "QB21"
+          },
+          {
+            "logical": 12,
+            "initial": "QB20",
+            "final": "QB20"
+          },
+          {
+            "logical": 13,
+            "initial": "QB12",
+            "final": "QB12"
+          },
+          {
+            "logical": 14,
+            "initial": "QB11",
+            "final": "QB11"
+          },
+          {
+            "logical": 15,
+            "initial": "QB10",
+            "final": "QB10"
+          },
+          {
+            "logical": 16,
+            "initial": "QB18",
+            "final": "QB18"
+          },
+          {
+            "logical": 17,
+            "initial": "QB17",
+            "final": "QB17"
+          },
+          {
+            "logical": 18,
+            "initial": "QB25",
+            "final": "QB25"
+          },
+          {
+            "logical": 19,
+            "initial": "QB24",
+            "final": "QB24"
+          },
+          {
+            "logical": 20,
+            "initial": "QB16",
+            "final": "QB16"
+          },
+          {
+            "logical": 21,
+            "initial": "QB8",
+            "final": "QB8"
+          }
+        ],
+        "basis": "cluster_XZXZXZXZXZXZXZXZXZXZXZ"
+      },
+      {
+        "depth": 5,
+        "total_gate_count": 54,
+        "two_qubit_gate_count": 21,
+        "swap_operations": 0,
+        "physical_mapping": [
+          {
+            "logical": 0,
+            "initial": "QB53",
+            "final": "QB53"
+          },
+          {
+            "logical": 1,
+            "initial": "QB49",
+            "final": "QB49"
+          },
+          {
+            "logical": 2,
+            "initial": "QB43",
+            "final": "QB43"
+          },
+          {
+            "logical": 3,
+            "initial": "QB44",
+            "final": "QB44"
+          },
+          {
+            "logical": 4,
+            "initial": "QB50",
+            "final": "QB50"
+          },
+          {
+            "logical": 5,
+            "initial": "QB51",
+            "final": "QB51"
+          },
+          {
+            "logical": 6,
+            "initial": "QB45",
+            "final": "QB45"
+          },
+          {
+            "logical": 7,
+            "initial": "QB37",
+            "final": "QB37"
+          },
+          {
+            "logical": 8,
+            "initial": "QB29",
+            "final": "QB29"
+          },
+          {
+            "logical": 9,
+            "initial": "QB30",
+            "final": "QB30"
+          },
+          {
+            "logical": 10,
+            "initial": "QB22",
+            "final": "QB22"
+          },
+          {
+            "logical": 11,
+            "initial": "QB21",
+            "final": "QB21"
+          },
+          {
+            "logical": 12,
+            "initial": "QB20",
+            "final": "QB20"
+          },
+          {
+            "logical": 13,
+            "initial": "QB12",
+            "final": "QB12"
+          },
+          {
+            "logical": 14,
+            "initial": "QB11",
+            "final": "QB11"
+          },
+          {
+            "logical": 15,
+            "initial": "QB10",
+            "final": "QB10"
+          },
+          {
+            "logical": 16,
+            "initial": "QB18",
+            "final": "QB18"
+          },
+          {
+            "logical": 17,
+            "initial": "QB17",
+            "final": "QB17"
+          },
+          {
+            "logical": 18,
+            "initial": "QB25",
+            "final": "QB25"
+          },
+          {
+            "logical": 19,
+            "initial": "QB24",
+            "final": "QB24"
+          },
+          {
+            "logical": 20,
+            "initial": "QB16",
+            "final": "QB16"
+          },
+          {
+            "logical": 21,
+            "initial": "QB8",
+            "final": "QB8"
+          }
+        ],
+        "basis": "cluster_ZXZXZXZXZXZXZXZXZXZXZX"
+      }
+    ],
+    "preparation_sha256": "08eeb796c1ad430c7757ba866209b44c29085a6164a3e57ee1785af66c2c58b8",
+    "cz_order": "even_then_odd"
+  },
+  "excluded_pilot": "01a26e39-b399-750d-b30a-576791c92a12",
+  "native_sha256": [
+    "7e0abfd6573f811baa4160e23c4a15e7441b774f4a1fe9565b1be4a24be9a215",
+    "8a49b9328e7f788be929d2b31a357c348bbe559e9b9797851867b7b175895022"
+  ],
+  "circuits": [
+    "cluster_XZXZXZXZXZXZXZXZXZXZXZ_QB8",
+    "cluster_ZXZXZXZXZXZXZXZXZXZXZX_QB8"
+  ],
+  "runs": 10,
+  "shots_per_circuit": 4096,
+  "total_shots": 81920,
+  "primary": "half_credit",
+  "secondary": "two_color",
+  "rule": "All ten fresh runs. Pooled lower95 > 0.5 for primary, then test secondary.",
+  "penalty95": 0.00855207547673746,
+  "postselection": false,
+  "readout_mitigation": false
+}

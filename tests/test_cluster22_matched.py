@@ -32,3 +32,16 @@ def test_screen():
     assert m.screen(raw,p)["selected"] == "QB8"
     with pytest.raises(ValueError):
         m.screen(dict(raw,names=raw["names"][::-1]),p)
+
+
+def test_archived_screen_and_fresh_plan():
+    import json
+    plan = m.read(m.OUT/"plan.json")
+    raw = m.read(m.RAW/"raw.json")
+    assert json.loads(json.dumps(m.screen(raw,plan))) == m.read(m.RAW/"screen.json")
+    jobs, fresh = m.confirmation()
+    assert fresh == m.read(m.OUT/"confirmation.json")
+    assert fresh["excluded_pilot"] == raw["job_id"]
+    assert fresh["tip"] == "QB8" and len(jobs) == 10
+    assert sum(job.shots*len(job.circuits) for job in jobs) == 81920
+    assert all(job.calibration_set_id == m.SNAPSHOT for job in jobs)

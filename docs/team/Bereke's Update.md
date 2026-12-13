@@ -107,3 +107,7 @@ Completed exactly ten new jobs on c4624b70, with 81,920 shots and no retries. In
 ### Matched Emerald Cluster-22 pilot
 
 Froze the control and both QB16 extensions on c4624b70 with native payloads, calibration metrics, wiring checks and the [screening rule](../research/CLUSTER_PACKING.md#matched-cluster-22-screening-on-emerald-c4624b70). Two offline tests passed. One six-circuit pilot authorized. No confirmation jobs authorized.
+
+### Cluster-22 pilot outcome
+
+One authorized Emerald job returned all six histograms. QB8 passed screening at 0.520386, lower limit 0.493342. QB15 failed screening. No certification claim or CSV change. Prepared ten unsubmitted QB8 definitions excluding the pilot. Three focused tests passed. [Recorded outcomes](../research/CLUSTER_PACKING.md#matched-cluster-22-screening-on-emerald-c4624b70).

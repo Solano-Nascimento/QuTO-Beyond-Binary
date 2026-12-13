@@ -153,3 +153,37 @@ def collect(job):
     outcome = screen(raw,plan)
     record(RAW/"screen.json",outcome)
     return outcome
+
+
+def confirmation():
+    """Build ten independent, unsubmitted definitions only for the screened winner."""
+    from iqm.iqm_client import CircuitJobDefinition
+    from iqm.pulse import Circuit, CircuitOperation
+    plan = read(OUT/"plan.json")
+    raw = read(RAW/"raw.json")
+    native = read(OUT/"native.json")
+    if (digest(plan) != PLAN_HASH or read(RAW/"intent.json")["plan_sha256"] != PLAN_HASH
+            or raw["job_id"] != read(RAW/"job.json")["job_id"]
+            or [digest(c) for c in native] != plan["native_sha256"]):
+        raise ValueError("Unverified pilot")
+    selected = screen(raw,plan)["selected"]
+    if selected is None:
+        raise ValueError("No qualifying extension")
+    i = LABELS.index(selected)
+    pair = native[2*i:2*i+2]
+    part = plan["experiments"][i]
+    jobs = []
+    for _ in range(10):
+        circuits = [Circuit(name=c["name"], metadata=c["metadata"], instructions=tuple(
+            CircuitOperation(**dict(op,locus=tuple(op["locus"]))) for op in c["instructions"])) for c in pair]
+        job = CircuitJobDefinition(circuits=circuits, shots=SHOTS, calibration_set_id=SNAPSHOT)
+        if (review_job(job_metadata(job,[part["layout"]]),expected_calibration=SNAPSHOT)
+                or [digest(asdict(c)) for c in job.circuits] != [digest(c) for c in pair]):
+            raise ValueError("Changed confirmation payload")
+        jobs.append(job)
+    return jobs, dict(snapshot=str(SNAPSHOT), tip=selected, experiment=part,
+        excluded_pilot=raw["job_id"], native_sha256=[digest(c) for c in pair],
+        circuits=[c["name"] for c in pair], runs=len(jobs), shots_per_circuit=SHOTS,
+        total_shots=20*SHOTS, primary="half_credit", secondary="two_color",
+        rule="All ten fresh runs. Pooled lower95 > 0.5 for primary, then test secondary.",
+        penalty95=sqrt(log(20)/(10*SHOTS)), postselection=False, readout_mitigation=False)

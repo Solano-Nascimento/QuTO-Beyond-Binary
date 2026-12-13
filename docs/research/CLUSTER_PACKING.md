@@ -204,3 +204,15 @@ One job contains the confirmed 21-site control, its QB15 extension and its QB8 e
 | QB8 | 0.4743% | 0.6875% | 0.69% |
 
 Before acquisition, require control half-credit score > 0.5 and candidate half-credit score > 0.5085520754767375. This projects the ten-job Hoeffding penalty and does not establish certification. Select the highest eligible score, breaking exact ties toward QB8 for its lower CZ and assignment errors. Two-color is secondary only. No pilot counts enter confirmation. A selected path still requires ten fresh independent jobs and a pooled lower limit above 0.5.
+
+[Matched pilot archive](../../results/raw/cluster_batches/cluster22_matched_c4624b70) · [Unsubmitted confirmation plan](../../results/processed/cluster22_matched_c4624b70/confirmation.json)
+
+Job `01a26e39-b399-750d-b30a-576791c92a12` returned all 24,576 shots on the frozen calibration. Execution took 12.835630 seconds (estimated 9.63 credits). The screening protocol was committed at f62326f before dispatch.
+
+| Path | Half-credit | Lower 95% | Two-color | Lower 95% |
+|---|---:|---:|---:|---:|
+| 21 control | 0.512817 | 0.485773 | 0.484131 | 0.457087 |
+| 22 via QB15 | 0.491699 | 0.464655 | 0.462891 | 0.435847 |
+| 22 via QB8 | 0.520386 | 0.493342 | 0.490234 | 0.463190 |
+
+QB8 passed screening. No individual bound exceeded 0.5. This comparison cannot attribute the difference to the added CZ alone. The selected score may reflect favorable sampling. The ten separate QB8 definitions from `src.cluster22_matched.confirmation()` require 81,920 new shots. Scaling the pilot by shots gives about 42.8 seconds or 32.09 credits before variation in job overhead. Require new authorization, current calibration and duplicate checks before execution.
