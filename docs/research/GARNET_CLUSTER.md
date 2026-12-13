@@ -1,5 +1,9 @@
 # Garnet linear cluster experiments · 13 December 2026
 
+**13 Dec 2026 | [Final data and decision rule](../../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
+
+
+
 ## Resume here
 
 **13 December 2026 | Cluster-15 confirmed**. [Archive](../../results/raw/garnet_confirm15_20261213-051104) and [all scores](../../results/raw/garnet_confirm15_20261213-051104/scores.json). Ten distinct fresh jobs, pilot excluded, 40,960 shots per color. Pilot circuit hashes matched. Independent pooling reproduced the report. Requested calibration 07812df3-2b4e-485c-869d-c38f5e4afb33. No readout inversion or postselection.

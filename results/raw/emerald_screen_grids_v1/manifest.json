@@ -1,0 +1,216 @@
+{
+  "mode": "grids",
+  "config": {
+    "proxy": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+    "tree": [
+      "QB36",
+      "QB35",
+      "QB44",
+      "QB43",
+      "QB50",
+      "QB34",
+      "QB26",
+      "QB18",
+      "QB37",
+      "QB49",
+      "QB29",
+      "QB30",
+      "QB33",
+      "QB25",
+      "QB53",
+      "QB22"
+    ],
+    "parents": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      5,
+      6,
+      0,
+      3,
+      8,
+      10,
+      5,
+      12,
+      9,
+      11
+    ],
+    "grids": [
+      [
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB8",
+        "QB16",
+        "QB24"
+      ],
+      [
+        "QB3",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB33",
+        "QB4",
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB34"
+      ]
+    ]
+  },
+  "calibration": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+  "shots": 4096,
+  "batches": [
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ]
+  ],
+  "rows": [
+    {
+      "label": "grid3x3_0",
+      "tag": "grid3x3",
+      "path": [
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB8",
+        "QB16",
+        "QB24"
+      ],
+      "cz": 12,
+      "shape": [
+        3,
+        3
+      ],
+      "depth": 7,
+      "prefix": "1a1b3c30d638caf6",
+      "fingerprint": "e7dd400bf51a84ee"
+    },
+    {
+      "label": "grid3x3_1",
+      "tag": "grid3x3",
+      "path": [
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB8",
+        "QB16",
+        "QB24"
+      ],
+      "cz": 12,
+      "shape": [
+        3,
+        3
+      ],
+      "depth": 7,
+      "prefix": "1a1b3c30d638caf6",
+      "fingerprint": "385ac57ee386d7c0"
+    },
+    {
+      "label": "grid2x5_0",
+      "tag": "grid2x5",
+      "path": [
+        "QB3",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB33",
+        "QB4",
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB34"
+      ],
+      "cz": 13,
+      "shape": [
+        2,
+        5
+      ],
+      "depth": 6,
+      "prefix": "c1949ed15bbaccae",
+      "fingerprint": "5804442fe9b18a27"
+    },
+    {
+      "label": "grid2x5_1",
+      "tag": "grid2x5",
+      "path": [
+        "QB3",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB33",
+        "QB4",
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB34"
+      ],
+      "cz": 13,
+      "shape": [
+        2,
+        5
+      ],
+      "depth": 6,
+      "prefix": "c1949ed15bbaccae",
+      "fingerprint": "50ca09c8e50e7ed3"
+    }
+  ]
+}

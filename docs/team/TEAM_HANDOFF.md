@@ -1,6 +1,9 @@
 # IQM challenge | GHZ and hardware handoff
 
-**13 Dec 2026 | [Current cluster handoff](../research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
+**13 Dec 2026 | [Final data and decision rule](../../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
+
+
+
 
 **13 Dec 2026 · Latest offline review** — Half-credit passed 23 focused cluster/packing/layout tests. Emerald 21 has five complete local runs and no run 06 counts; run 06 ID is `01a26d65-9476-7178-9377-2e19bde4ce6e`. Do not submit or duplicate it. A one-job Garnet 15/16/17 scale screen is prepared offline with six circuits and 24,576 shots.
 

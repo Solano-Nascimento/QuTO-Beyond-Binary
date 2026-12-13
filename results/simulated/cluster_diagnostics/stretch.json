@@ -1,0 +1,33 @@
+{
+  "dicke": {
+    "ideal_overlap": 0.9999999999999956,
+    "biseparable_bound": 0.5999999999999976,
+    "star_cx": 31,
+    "depth": 58
+  },
+  "mermin": {
+    "6": {
+      "normalized": 0.7998046875,
+      "lower": 0.7681883018687129,
+      "threshold": 0.7071067811865475
+    },
+    "7": {
+      "normalized": 0.7796630859375,
+      "lower": 0.757306925261008,
+      "threshold": 0.7071067811865475
+    },
+    "8": {
+      "normalized": 0.74951171875,
+      "lower": 0.7337035259343565,
+      "threshold": 0.7071067811865475
+    }
+  },
+  "feedforward": {
+    "ideal": true,
+    "data": 6,
+    "ancillas": 5,
+    "cx_layers": 2,
+    "conditional_x": 15,
+    "hardware_verified": false
+  }
+}

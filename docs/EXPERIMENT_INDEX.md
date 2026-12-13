@@ -1,5 +1,11 @@
 # Experiment index
 
+**13 Dec 2026 | [Final data and decision rule](../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
+
+
+[Cluster-12 family](../results/raw/garnet_confirm_cluster12_20261213-101407) | 655,360 shots excluding pilot | [Scale and identification](../results/processed/cluster_diagnostics/scale_and_family.png) | [GHZ controls](../results/processed/cluster_diagnostics/emerald_ghz.png)
+
+**13 Dec 2026 | [Current cluster handoff](research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
 [Official Part 2 table](../submission/PART_2.csv) · [Offline reproduction](../notebooks/part2_resonance.ipynb) · [Methods and limitations](../submission/PART_2_RESONANCE.md)
 
 Ten Part 2 rows use 90 distinct jobs. Emerald Cluster-21 is the largest certified register. The four-target Garnet series shares ten jobs across the four basis rows.

@@ -29,23 +29,20 @@ def graph_state_circuit(n: int, edges: list[tuple[int, int]],
     if readout_error:
         circuit.append("X_ERROR", range(n), readout_error)
     circuit.append("M", range(n))
-    del seed
-    samples = circuit.compile_sampler().sample(shots=shots)
+    samples = circuit.compile_sampler(seed=seed).sample(shots=shots)
 
     adjacency = [set() for _ in range(n)]
     for a, b in edges:
         adjacency[a].add(b)
         adjacency[b].add(a)
 
-    passed = 0
-    for outcome in samples:
-        bits = np.asarray(outcome, dtype=np.uint8)
-        if all(
-            (int(bits[vertex]) + sum(int(bits[neighbor]) for neighbor in adjacency[vertex])) % 2 == 0
-            for vertex in selected
-        ):
-            passed += 1
-    return passed / shots
+    valid = np.ones(shots, dtype=bool)
+    for vertex in selected:
+        parity = samples[:,vertex].copy()
+        for neighbor in adjacency[vertex]:
+            parity ^= samples[:,neighbor]
+        valid &= ~parity
+    return float(valid.mean())
 
 
 def ghz_circuit(n: int, equatorial: bool,
@@ -64,8 +61,7 @@ def ghz_circuit(n: int, equatorial: bool,
     if readout_error:
         circuit.append("X_ERROR", range(n), readout_error)
     circuit.append("M", range(n))
-    del seed
-    samples = circuit.compile_sampler().sample(shots=shots)
+    samples = circuit.compile_sampler(seed=seed).sample(shots=shots)
 
     passed = 0
     for outcome in samples:

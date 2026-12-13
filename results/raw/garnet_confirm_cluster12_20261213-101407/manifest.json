@@ -1,0 +1,1562 @@
+{
+  "name": "garnet_confirm_cluster12",
+  "folder": "results\\raw\\garnet_confirm_cluster12_20261213-101407",
+  "created_at": "2026-12-13T09:14:07.097240+00:00",
+  "backend": "garnet",
+  "optimization_level": 1,
+  "transpile_options": {
+    "num_processes": 1,
+    "seed_transpiler": 42,
+    "routing_method": "none"
+  },
+  "initial_layout": [
+    17,
+    18,
+    14,
+    9,
+    8,
+    13,
+    12,
+    7,
+    2,
+    3,
+    0,
+    1
+  ],
+  "meta": {
+    "primary": "half",
+    "alpha": 0.05,
+    "targets": 8,
+    "protocol": "confirmation",
+    "calibration_set_id": "07812df3-2b4e-485c-869d-c38f5e4afb33"
+  },
+  "settings": [
+    {
+      "label": "graph_000_0",
+      "shots": 4096,
+      "info": {
+        "target": 0,
+        "mask": 0,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "64eb7504e90a91a9",
+      "circuit_hash": "e00cf9e7b506cb85"
+    },
+    {
+      "label": "graph_000_1",
+      "shots": 4096,
+      "info": {
+        "target": 0,
+        "mask": 0,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "64eb7504e90a91a9",
+      "circuit_hash": "107438a978b13fcf"
+    },
+    {
+      "label": "graph_001_0",
+      "shots": 4096,
+      "info": {
+        "target": 1,
+        "mask": 3,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "420bbcaccdfae843",
+      "circuit_hash": "6d59d497a3dafc2b"
+    },
+    {
+      "label": "graph_001_1",
+      "shots": 4096,
+      "info": {
+        "target": 1,
+        "mask": 3,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "420bbcaccdfae843",
+      "circuit_hash": "ae4af62043573275"
+    },
+    {
+      "label": "graph_010_0",
+      "shots": 4096,
+      "info": {
+        "target": 2,
+        "mask": 48,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "fb82211f1fea0372",
+      "circuit_hash": "18e6873ca12245a8"
+    },
+    {
+      "label": "graph_010_1",
+      "shots": 4096,
+      "info": {
+        "target": 2,
+        "mask": 48,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "fb82211f1fea0372",
+      "circuit_hash": "9de58a2e4068928b"
+    },
+    {
+      "label": "graph_011_0",
+      "shots": 4096,
+      "info": {
+        "target": 3,
+        "mask": 51,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "22997d06f73eeca6",
+      "circuit_hash": "e2faedf67f6f56eb"
+    },
+    {
+      "label": "graph_011_1",
+      "shots": 4096,
+      "info": {
+        "target": 3,
+        "mask": 51,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "22997d06f73eeca6",
+      "circuit_hash": "dc3f46a1a286f22f"
+    },
+    {
+      "label": "graph_100_0",
+      "shots": 4096,
+      "info": {
+        "target": 4,
+        "mask": 768,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "f7c4777dc7bc19af",
+      "circuit_hash": "f2bb7e5dc37a21a6"
+    },
+    {
+      "label": "graph_100_1",
+      "shots": 4096,
+      "info": {
+        "target": 4,
+        "mask": 768,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "f7c4777dc7bc19af",
+      "circuit_hash": "cc22b047f3a4ff10"
+    },
+    {
+      "label": "graph_101_0",
+      "shots": 4096,
+      "info": {
+        "target": 5,
+        "mask": 771,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "d7a72c8f474dff90",
+      "circuit_hash": "abdcb620b068b06f"
+    },
+    {
+      "label": "graph_101_1",
+      "shots": 4096,
+      "info": {
+        "target": 5,
+        "mask": 771,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "d7a72c8f474dff90",
+      "circuit_hash": "0cc43bbc82bc00dc"
+    },
+    {
+      "label": "graph_110_0",
+      "shots": 4096,
+      "info": {
+        "target": 6,
+        "mask": 816,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "b45fa99f8a2a05f0",
+      "circuit_hash": "d95967454d84acb8"
+    },
+    {
+      "label": "graph_110_1",
+      "shots": 4096,
+      "info": {
+        "target": 6,
+        "mask": 816,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "b45fa99f8a2a05f0",
+      "circuit_hash": "ee3be3305bc34157"
+    },
+    {
+      "label": "graph_111_0",
+      "shots": 4096,
+      "info": {
+        "target": 7,
+        "mask": 819,
+        "color": 0
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "24b8076830081edb",
+      "circuit_hash": "2372658f54216362"
+    },
+    {
+      "label": "graph_111_1",
+      "shots": 4096,
+      "info": {
+        "target": 7,
+        "mask": 819,
+        "color": 1
+      },
+      "cz": 11,
+      "logical_2q": 11,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        }
+      ],
+      "prep_hash": "24b8076830081edb",
+      "circuit_hash": "af7a31ddbf013664"
+    }
+  ],
+  "same_preparation_prefix": false,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eae-5a43-752a-91cb-da554cb287f5",
+      "submitted_at": "2026-12-13T09:14:10.353387+00:00",
+      "collected_at": "2026-12-13T09:14:32.401582+00:00"
+    },
+    {
+      "rep": 1,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eae-b122-770b-9053-50ee4ad87683",
+      "submitted_at": "2026-12-13T09:14:32.632670+00:00",
+      "collected_at": "2026-12-13T09:14:54.636507+00:00"
+    },
+    {
+      "rep": 2,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eaf-07d5-7224-9143-71d1ca47058a",
+      "submitted_at": "2026-12-13T09:14:54.836540+00:00",
+      "collected_at": "2026-12-13T09:15:16.759601+00:00"
+    },
+    {
+      "rep": 3,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eaf-5f0b-71d2-9b01-a7e3efcfa286",
+      "submitted_at": "2026-12-13T09:15:17.161024+00:00",
+      "collected_at": "2026-12-13T09:15:39.011794+00:00"
+    },
+    {
+      "rep": 4,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eaf-b6f1-73b2-aeb4-cf78dd30a64e",
+      "submitted_at": "2026-12-13T09:15:39.641656+00:00",
+      "collected_at": "2026-12-13T09:16:01.691058+00:00"
+    },
+    {
+      "rep": 5,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eb0-0ee6-70c7-9c1d-25e07de20a9d",
+      "submitted_at": "2026-12-13T09:16:02.564268+00:00",
+      "collected_at": "2026-12-13T09:16:24.426652+00:00"
+    },
+    {
+      "rep": 6,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eb0-6739-75cf-a953-43380c4c5a33",
+      "submitted_at": "2026-12-13T09:16:24.771996+00:00",
+      "collected_at": "2026-12-13T09:16:47.651559+00:00"
+    },
+    {
+      "rep": 7,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eb0-c175-7423-bbda-33e431c26887",
+      "submitted_at": "2026-12-13T09:16:47.872799+00:00",
+      "collected_at": "2026-12-13T09:17:09.676496+00:00"
+    },
+    {
+      "rep": 8,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eb1-1776-75c1-857d-41cb480e767a",
+      "submitted_at": "2026-12-13T09:17:10.131787+00:00",
+      "collected_at": "2026-12-13T09:17:32.015176+00:00"
+    },
+    {
+      "rep": 9,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "collected",
+      "job_id": "01a26eb1-6eeb-762f-b065-bdd4f254d925",
+      "submitted_at": "2026-12-13T09:17:32.262673+00:00",
+      "collected_at": "2026-12-13T09:17:54.143998+00:00"
+    }
+  ]
+}
