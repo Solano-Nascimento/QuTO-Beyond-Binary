@@ -32,4 +32,4 @@ Largest reported confirmed size: **Cluster-20**, 81,920 shots and nine of ten in
 
 GHZ and cluster are different families. Multiple GHZ sizes demonstrate scaling, not mutual orthogonality at a fixed Hilbert-space dimension. Phase- and bit-flipped GHZ basis targets are a potential further orthogonal-state experiment, but no such hardware confirmation is claimed here.
 
-GHZ-15/20 and Cluster-22/24 pilots remain inconclusive. Keep these out of confirmed rows; see the [experiment index](../docs/EXPERIMENT_INDEX.md). Further experiments depend on resources.
+GHZ-15/20 and Cluster-22/24 pilots remain inconclusive. The two additional 13 December Cluster-22 Emerald jobs were also inconclusive: witness-only score `0.470459`, lower limit `0.443415`; batched references/witness score `0.421387`, lower limit `0.394343`. Keep these out of confirmed rows; see the [experiment index](../docs/EXPERIMENT_INDEX.md). Further experiments depend on resources.

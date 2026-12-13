@@ -1,0 +1,25 @@
+{
+  "data_origin": "hardware",
+  "backend": "emerald",
+  "job_id": "01a26d2d-1be5-730c-8dd8-489f987e2fe6",
+  "calibration_set_id": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "target": 22,
+  "circuits": 8,
+  "shots_per_circuit": 4096,
+  "reference_match_probabilities": {
+    "0000_fit": 0.87158203125,
+    "1111_fit": 0.713134765625,
+    "0101_validate": 0.728515625,
+    "1010_validate": 0.830078125,
+    "0011_validate": 0.81982421875,
+    "1100_validate": 0.694580078125
+  },
+  "even_pass_probability": 0.7119140625,
+  "odd_pass_probability": 0.70947265625,
+  "witness_score": 0.42138671875,
+  "one_sided_95pct_lower": 0.39434268152183927,
+  "certified_genuine_entanglement": false,
+  "postselection": false,
+  "readout_mitigation": false,
+  "raw_directory": "results/raw/cluster/182b04afb7c5406b8e17fd262341673b"
+}

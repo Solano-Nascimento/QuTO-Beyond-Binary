@@ -35,6 +35,8 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 | GHZ-20 Emerald | 0.37692 | 0.35663 | Inconclusive |
 | Cluster-22 Emerald | 0.47217 | 0.44512 | Inconclusive |
 | Cluster-24 Emerald | 0.43701 | 0.40997 | Inconclusive |
+| Cluster-22 witness, 13 Dec Emerald | 0.47046 | 0.44341 | Inconclusive |
+| Cluster-22 references + witness, 13 Dec Emerald | 0.42139 | 0.39434 | Inconclusive |
 
 Simulated mitigation feasibility is not a measured improvement. GHZ-5 tomography has ten fresh runs. [Matched controls](LAGRANGE_ERRORS.md) cannot separate preparation from readout. No device-independent result, experimentally established dominant error source or confirmed orthogonal-state hardware series is claimed here. Neither a failed pilot nor a theoretical witness proves a maximum attainable hardware size.
 

@@ -86,3 +86,105 @@ Check for 4,096 shots per setting, no heralding, matching wiring and ordinary me
 2. After authorization, start with the 22-site layout. Use all-zero and all-one strings for fitting. Reserve alternating strings and repeating 0011 and 1100 strings for validation. Generate patterns in logical order and record the physical mapping. Use the same simultaneous measurement group and interleave references with fresh witness data.
 3. An initial diagnostic design uses six patterns × two time blocks × 2,048 shots = 24,576 reference shots, plus 8,192 witness shots. Verify cost and provider limits first. This screens for large discrepancies and does not guarantee sub-percent precision.
 4. Compare per-bit and neighboring joint errors across patterns and time. Distinguish preparation errors in reference circuits from readout. Stop on mapping changes, calibration changes or unexplained residuals. Before confirmation, freeze the method and allocate the confidence budget across calibration and witness sampling. Keep raw and processed results separate. Repeat independently on LAGRANGE.
+
+## Offline 22-qubit reference pilot
+
+The repository now has a dry-run implementation in `src/cluster_emerald_readout.py`. It does not open an account, submit circuits or spend credits. Run it with:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m src.cluster_emerald_readout
+python -m pytest -q tests/test_cluster_emerald_readout.py
+~~~
+
+The plan allocates 32,768 shots: 24,576 for six reference patterns in two 2,048-shot blocks, plus 8,192 for the even-X and odd-X witness settings. The fitting set is all-zero and all-one. Alternating `0101`/`1010` and repeating `0011`/`1100` are held out for validation. The script records the 22-site logical-to-physical layout and refuses to submit.
+
+## Cluster-22 live result · 13 December 2026
+
+Job `01a26d00-2b2c-7044-87ae-fca26b38ec47` completed with 4,096 even-setting shots and 4,096 odd-setting shots. Both bases returned the pinned calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`.
+
+| Basis | Pass probability | Raw shots |
+|---|---:|---:|
+| Even-X | 0.730712890625 | 4,096 |
+| Odd-X | 0.73974609375 | 4,096 |
+
+The raw witness score was `0.470458984375` and the individual one-sided 95% lower limit was `0.44341494714683927`. It did not certify genuine entanglement in this run and must not be combined with Cluster-20 as a confirmation series. The result is archived under `results/raw/cluster/56de67f0abed4bce886b923366f5c3e4/`.
+
+## Queue-optimized batched design
+
+The first queue wait was about 36 minutes, while execution was about 5 seconds. The completed queue-optimized design used one Cluster-22 job containing six known readout patterns and the two witness bases, rather than repeating a witness-only job:
+
+- 8 circuits total;
+- 4,096 shots per circuit;
+- 32,768 total shots;
+- 22-qubit witness with no post-selection or readout mitigation;
+- all-zero/all-one fitting patterns;
+- alternating and 0011/1100 held-out patterns;
+- one queue entry and one returned calibration ID.
+
+This batch is prepared for offline review by `batched_job_plan()`. It remains submission-disabled until a live preflight, credit review and explicit approval. Do not assume the batch will improve the witness: its purpose is to distinguish preparation loss from readout inconsistency and time drift.
+
+Run a live metadata/native preflight without submitting:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m src.cluster_emerald_readout --live
+~~~
+
+After reviewing the matched layout and calibration, submit the single optimized job with:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m src.cluster_emerald_readout --live --submit
+~~~
+
+The command asks for the Resonance token through a hidden prompt, then requires the exact text `SUBMIT EMERALD CLUSTER22 READOUT`. The six reference circuits and two witness circuits use 4,096 shots each and are collected in one job.
+
+## Batched Cluster-22 live result · 13 December 2026
+
+Job `01a26d2d-1be5-730c-8dd8-489f987e2fe6` returned eight circuits with 4,096 shots each in one Emerald batch. All circuits used calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`.
+
+| Circuit | Match/pass probability |
+|---|---:|
+| 000...0 reference | 0.871582 |
+| 111...1 reference | 0.713135 |
+| 0101 reference | 0.728516 |
+| 1010 reference | 0.830078 |
+| 0011 reference | 0.819824 |
+| 1100 reference | 0.694580 |
+| Even-X witness | 0.711914 |
+| Odd-X witness | 0.709473 |
+
+The witness score was `0.42138671875`, and the individual one-sided 95% lower limit was `0.39434268152183927`. The batch did not certify genuine entanglement and did not improve on the previous Cluster-22 witness run (`0.470459`).
+
+The unequal reference matches are evidence for a follow-up study, not a ready-to-use readout correction. The archived snapshot assignment model remains inconsistent with prior Cluster-20 diagnostics. Before another QPU job, we should freeze a time-drift/reference analysis and compare at least:
+
+1. fitted two-pattern rates;
+2. independent held-out pattern residuals;
+3. neighbor-joint readout residuals;
+4. raw witness behavior without mitigation;
+5. an offline simulated candidate at equal total shots.
+
+## Live submission handoff
+
+No IQM token is stored in the repository or environment. Submission therefore remains disabled until an interactive Resonance session is opened.
+
+The smallest Cluster-22 QPU experiment uses the archived 22-site layout, 21 CZ gates per witness circuit, two witness bases and 4,096 shots per basis. From the repository root:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m src.cluster_pilot calibration_data/calibration-data-2026-12-12T05_15_42.060875Z.json --qubits 22 --parallel --shots 4096 --live
+~~~
+
+The live command pins the Emerald calibration, verifies the layout and native preparation, and stops without submission. Add `--submit-one` only after reviewing the provider dashboard and type the exact confirmation prompt. It will ask for the token through a hidden terminal prompt and must not be passed in chat or written to Git.
+
+## Cluster-22 live status
+
+Two completed Cluster-22 Emerald jobs are now archived:
+
+- Witness-only job `01a26d00-2b2c-7044-87ae-fca26b38ec47`: score `0.470458984375`, lower limit `0.44341494714683927`.
+- Eight-circuit reference/witness batch `01a26d2d-1be5-730c-8dd8-489f987e2fe6`: score `0.42138671875`, lower limit `0.39434268152183927`.
+
+Both are inconclusive. Neither result supersedes Cluster-20. Preserve the raw directories and do not apply the archived assignment model as a correction without an independent held-out validation.
+
+## Why the second job returned faster
+
+The faster result was not evidence of a stable queue advantage. The first job waited roughly 36 minutes and ran in roughly 5 seconds; the second batch had shorter observed queue time and similarly short execution. Queue priority and availability are dynamic. A provider queue counter is not a timing guarantee.
+
+The second submission did reduce operational overhead by combining six reference patterns and two witness settings into one job. It was 8 circuits and 32,768 shots, with one queue entry and one shared calibration context. Future jobs should continue batching independent measurements only after prespecifying circuit order, shot allocation, mapping and stop conditions.

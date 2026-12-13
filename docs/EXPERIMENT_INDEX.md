@@ -22,6 +22,8 @@
 | Cluster-5/10/15 Emerald | Exploratory single repetitions; [pilot descriptions](research/README_CLUSTER.md) |
 | Cluster-17/20 Emerald | Exploratory pilots; [archive](../results/raw/cluster_batches/526acd86de6542ccb531951541e0c2c1) |
 | Cluster-22/24 Emerald | Inconclusive; [archive](../results/raw/cluster_batches/b72687f4d6314e6a9b20cf295b62989a) |
+| Cluster-22 witness, 13 Dec Emerald | Inconclusive at score `0.470459`, lower limit `0.443415`; [raw archive](../results/raw/cluster/56de67f0abed4bce886b923366f5c3e4) |
+| Cluster-22 batched references + witness, 13 Dec Emerald | Inconclusive at score `0.421387`, lower limit `0.394343`; [raw archive](../results/raw/cluster/182b04afb7c5406b8e17fd262341673b); [processed summary](../results/processed/cluster_diagnostics/cluster22_batched_20261213.md) |
 
 ## Other evidence
 
