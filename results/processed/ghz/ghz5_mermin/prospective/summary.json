@@ -1,0 +1,11 @@
+{
+  "mean": 12.10625,
+  "sample_sd": 0.1426693605542978,
+  "threshold": 11.313708498984761,
+  "margin": 5.555092543599148,
+  "pooled_lower95": 11.9694167923722,
+  "individual_passes": 10,
+  "shots_used": 81920,
+  "above_bound": true,
+  "execution_seconds": 33.508089
+}

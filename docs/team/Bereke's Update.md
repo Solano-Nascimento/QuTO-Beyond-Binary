@@ -79,3 +79,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 13 December 2026 · LAGRANGE error study
 - Verified live-calibrated pulse timing and completed ten randomized blocks, 194,560 shots and 77.721118 QPU seconds. Preserved all job IDs and counts. No tomography or Garnet execution.
 - Recorded the conditional assignment matrix and paired time and driven contrasts. SPAM is the strongest lead, with no dominant mechanism established. Updated the Part 1 optimization notes without changing any certification score.
+
+## 13 December 2026 · Mermin
+- Reproduced the retrospective analysis separately and froze the dedicated protocol at 79f917b. Ten new jobs returned 81,920 shots in 33.508089 s. Mean 12.10625, pooled lower 11.96942.
+- Added the canonical row, notebook, plots, proof and marginal checks. Six QB5 flags after Holm correction limit local-model inference. No Garnet execution.

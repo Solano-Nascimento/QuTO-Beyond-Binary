@@ -120,3 +120,42 @@ an unqualified device-independent result.
 [Retrospective runs](../results/processed/ghz/ghz5_mermin/retrospective/runs.csv) ·
 [Context diagnostics](../results/processed/ghz/ghz5_mermin/retrospective/contexts.csv) ·
 [Frozen prospective protocol](../results/processed/ghz/ghz5_mermin/protocol.json)
+
+## Prospective confirmation · 13 December 2026
+
+[Protocol commit 79f917b](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/commit/79f917b)
+preceded dispatch. Each independent job used all 16 settings in a shuffled
+order (seed 516512 + run number). Ten fresh jobs returned all 81,920 shots.
+No pilot or retrospective observations were included. The ten provider
+timelines sum to 33.508089 execution seconds. Calibration
+`78ca3e2f-e0df-4052-97f9-9072f9c10c58`, preparation, wiring and returned
+circuit fingerprints matched. The default project and personal queue
+were operator-confirmed. Project-wide history was unavailable.
+
+| Statistic | Dedicated jobs |
+|---|---:|
+| Mean M₅ | 12.106250 |
+| Sample SD | 0.142669361 |
+| Quantum biseparable threshold | 11.313708499 |
+| Challenge margin | 5.555093 |
+| Pooled one-sided 95% lower | 11.969416792 |
+| Individual lower limits exceeding 8√2 | 10/10 |
+
+**The numerical criterion passed. The local measurement model is in doubt.**
+Six of 600 comparisons were flagged after Holm correction, all involving
+the single-site X marginal at q4 (QB5). For example the XXXXX minus XXYYX
+expectation difference was +0.133984 (adjusted p = 0.00516), corresponding
+to a 6.70 percentage point difference in the probability of bit zero.
+This also appeared retrospectively (+0.122266). The difference persisted
+despite changing acquisition order. This challenges context invariance,
+without identifying the mechanism. The pooled statistical bound cannot
+compensate for a context-dependent observable. The CSV reports the score
+against the theoretical threshold, not a validated device-independent
+proof. Level 5 remains for organizer review.
+
+![Dedicated scores and limits](../results/processed/ghz/ghz5_mermin/prospective/violation.png)
+
+[Offline notebook](../notebooks/ghz5_mermin.ipynb) ·
+[Dedicated raw archives](../results/raw/ghz/ghz5_mermin) ·
+[Runs and signed terms](../results/processed/ghz/ghz5_mermin/prospective/runs.csv) ·
+[Context diagnostics](../results/processed/ghz/ghz5_mermin/prospective/contexts.csv)

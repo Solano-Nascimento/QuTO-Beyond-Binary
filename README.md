@@ -11,6 +11,8 @@ We prepare GHZ and linear cluster states, certify genuine multipartite entanglem
 
 **20 genuinely entangled qubits** (largest reported confirmation series, Cluster-20) · **14-qubit GHZ** · **70 repetitions / 1,571,840 shots** across seven reported confirmation series.
 
+[Dedicated Mermin test](submission/MERMIN.md) · Ten additional jobs and 81,920 shots, outside the fidelity totals. Mean 12.10625, SD 0.14267, pooled 95% lower 11.96942 versus 8√2. Six QB5 context flags undermine the local-measurement assumption. No unrestricted DI claim.
+
 ## Main experimental results
 
 | State | Backend | Runs | Mean score | Sample SD | Pooled one-sided 95% lower bound |
