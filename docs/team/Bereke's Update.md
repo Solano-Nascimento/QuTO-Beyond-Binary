@@ -87,3 +87,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ### Emerald Cluster-21 replacement preflight
 
 Based on merged PR #17 (56b6930). Independently reproduced replacement run 01, isolated the original series and added explicit replacement selection and duplicate guards. The mocked continuation covered nine dispatches and blocked a repeat. All 24 focused tests passed. No hardware submissions or confirmation row. See [audit and pending checks](../research/CLUSTER_PACKING.md#emerald-21-replacement-confirmation-partial).
+
+### Emerald account and status checks
+
+Added a read-only [VS Code notebook](../../emerald_cluster21.ipynb) for hidden authentication, status-only queries for original 06 and replacement 01, and the replacement preflight. Validated notebook structure and mocked both status queries. The dashboard limits provided by the operator cover 2 circuits × 4,096 shots per job and 73,728 remaining shots. The rate is 0.75 credits per billed second. Balance, billable duration and pending work require account verification. No authority to submit is implied by connecting.
