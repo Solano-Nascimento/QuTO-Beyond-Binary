@@ -1,6 +1,6 @@
 # Criterion 2 — Hardware-aware implementation
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
 
 | Device / state | Recorded approach |
 |---|---|
@@ -21,7 +21,7 @@ The archived naive/optimized hardware comparison measured Z endpoint population,
 
 ## Measurement sophistication
 
-Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/modular_witness_validation/handoff_report.md).
+Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](../results/processed/ghz/modular_witness_validation/handoff_report.md).
 
 ## Planned controlled validation
 

@@ -64,3 +64,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Verified ten collected Cluster-5 jobs and complete returned counts in Bekzhan’s 5bb38a5. Last collection 00:21:31 Rome time. Provider status operational and live calibration unchanged.
 - Prepared a separate 512-shot manifest and switched the preflight and analysis to 512. All 243 fingerprints match the original. One planned job, 124,416 shots, estimated 51–53 execution seconds, direct one-sided 95% penalty 0.030236152814101167.
 - Hold for dashboard verification of project balance and concurrent shots. Project views returned HTTP 401 and the SDK did not provide an active project job list. No submission.
+
+## 13 December 2026 · Final completion
+- Used the existing final worktree at 866a4ba. Verified both combined offline notebooks against the six archived series and the organizer headers. Reviewed all 66 Emerald generator diagnostics and checked four ideal Garnet basis targets. Follow-up protocols remain offline.
+- Submitted exactly one authorized GHZ-5 tomography batch after live fingerprint and calibration checks. Job 01a26cef-eba6-713c-8082-cf9ce6353cbe is recorded for collection only. No retry.

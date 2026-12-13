@@ -1,6 +1,6 @@
 # Criterion 1 — Theoretical correctness
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
 
 The target is genuine multipartite entanglement (GME), i.e. exclusion of biseparable states. These are trusted-device fidelity witnesses, not device-independent Bell tests.
 
@@ -24,4 +24,4 @@ Compute the mean of complete independent repetitions, sample SD (ddof=1), and ch
 
 Common preparation, logical bit order, trusted local rotations, complete histograms, independent shots and calibration consistency are central assumptions. Compilation hashes and regression tests constrain several failure modes; they do not prove physical noise is identical. A classical incoherent mixture can have P_Z=1 without GME, so endpoint population alone is not certification.
 
-**Evidence:** [GHZ archive notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) · [Cluster-5 audit](../src/cluster5_audit.py) · [regression tests](../tests/test_cluster5_audit.py) · [Limitations](LIMITATIONS.md).
+**Evidence:** [GHZ archive notebook](../notebooks/ghz_submission_reproduction.ipynb) · [Cluster-5 audit](../src/cluster5_audit.py) · [regression tests](../tests/test_cluster5_audit.py) · [Limitations](LIMITATIONS.md).

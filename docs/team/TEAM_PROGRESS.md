@@ -8,10 +8,10 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 
 | Deliverable | Evidence today | Next decision |
 |---|---|---|
-| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Coordinate GHZ tomography before spending credits |
-| Part 2 · Resonance (70%) | Garnet GHZ-14 reported and Emerald Cluster-20 confirmed, ten repetitions each | Reconcile GHZ evidence and retain both baselines while testing improvements offline |
+| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [combined CSV](../../submission/part1.csv), pilot inclusion and separate tomography evidence |
+| Part 2 · Resonance (70%) | Garnet GHZ-14 reported and Emerald Cluster-20 confirmed, ten repetitions each | Review the four combined confirmation rows |
 | Shared execution | Hardware runner and mock records available | Bekzhan coordinates new jobs. Agree on budget, protocol, job IDs and stop conditions before submitting |
-| Submission | Results are distributed across branches | Consolidate executable notebooks, raw and processed tables, plots, form and slides |
+| Submission | [Combined tables and notebooks](../../submission/README.md) | Review form and slides |
 
 ## Confirmed hardware series
 
@@ -36,8 +36,8 @@ The team reports 60 repetitions and 327,680 shots across these series. Bereke in
 - [x] Record Emerald GHZ-20 pilot, score 0.37692 and lower limit 0.35663. Inconclusive. [Pilot and Garnet GHZ-15 preflight](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/1b9506b/results/processed/ghz/ghz20_emerald_and_ghz15_garnet_handoff.md)
 - [x] Record Bekzhan's Garnet GHZ-14 series and [Bereke's audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/440ac59/Bereke%27s%20Update.md). One pilot plus nine repetitions, 20 job IDs and 81,920 shots. Reported mean 0.56876, sample SD 0.01178, margin 5.84 and pooled lower limit 0.56235. The GHZ-15 pilot remains inconclusive (0.50985, lower limit 0.48957).
 - [ ] Reconcile [GHZ evidence](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) before export. Note missing per-job calibration responses and submitted circuit files for GHZ-14.
-- [x] Prepare GHZ reconciliation, mathematical proofs, submission CSVs and reproducible notebooks in PR #5, according to Bereke. Review and merge separately.
-- [x] Prepare the [revised GHZ-5 tomography plan](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5c/Bereke%27s%20Update.md) on Bereke's branch. The 13 December revision keeps all 243 settings and halves the allocation to 512 shots each (124,416 total). Bereke reports no submission at that revision. Project balance and concurrent shots still need dashboard verification.
+- [x] Prepare GHZ reconciliation, mathematical proofs, submission CSVs and reproducible notebooks in merged PR #5.
+- [x] Submitted the [512-shot plan](../../results/processed/ghz/ghz5_lagrange_tomography_512_manifest.json) once. [Job ID](../../results/raw/ghz/ghz5_lagrange_tomography_512/job.json). Do not duplicate.
 
 ## Solano · Cluster states and readout research
 
@@ -86,7 +86,7 @@ Cluster-20 used 81,920 fresh shots without mitigation or postselection. Sample S
 
 ## Current responsibilities and next steps
 
-- **Bereke** — lead GHZ-5 tomography for the Part 1 Level 4 cross-check. Verify budget, queue and calibration before requesting authorization for one job. Compare the reconstruction with the original witness and document GHZ-5 pilot inclusion.
+- **Bereke** — lead GHZ-5 tomography for the Part 1 Level 4 cross-check. Compare the reconstruction with the original witness and document GHZ-5 pilot inclusion.
 - **Bekzhan** — calibrate Garnet readout, compare a readout-aware GHZ-15 layout against the previous layout and plan a raw pilot. Investigate the dominant hardware error experimentally. Document the decision to continue after the pilot and check tomography cost and queue with Bereke. Save submitted circuits in QPY and returned calibration IDs for future jobs.
 - **Solano** — finalize Cluster-5 and Cluster-20 certification notes, check the mathematical assumptions and review the two-state draft with the team. Compare Cluster-20 and Cluster-22 stabilizer failures from existing counts before proposing more Emerald jobs.
 
@@ -100,7 +100,7 @@ Reuse the witness, parity checks and statistical analysis across devices. Recomp
 
 ## Remaining team priorities
 
-- [ ] Review the Part 1 draft, consolidate PR #5 evidence and finish both submission tables.
+- [x] Integrate PR #5 evidence and reproduce [Part 1](../../submission/part1.ipynb) and [Part 2](../../submission/part2.ipynb).
 - [ ] Evaluate additional orthogonal states for flexibility and a calibrated GHZ-20 mitigation experiment if resources permit.
 - [ ] Assemble the unified README, final presentation and Google Form submission with links to reproducible evidence.
 
