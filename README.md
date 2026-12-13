@@ -25,6 +25,8 @@ We prepare GHZ and linear cluster states, certify genuine multipartite entanglem
 
 All seven series use raw counts without post-selection or readout mitigation. Each pooled lower bound exceeds 0.5 under trusted-measurement, common-preparation and sampling assumptions. Pooled certification does not mean every individual run passed; Cluster-20 retained its individually inconclusive run. Pilot inclusion and incomplete hardware provenance are documented in [Limitations](submission/LIMITATIONS.md).
 
+[LAGRANGE error-source investigation](submission/LAGRANGE_ERRORS.md) · Ten diagnostic blocks, separate from confirmation statistics.
+
 ## Start here
 
 | Challenge component | Evidence and explanation |

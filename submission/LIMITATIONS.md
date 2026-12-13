@@ -26,6 +26,6 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 | Cluster-22 Emerald | 0.47217 | 0.44512 | Inconclusive |
 | Cluster-24 Emerald | 0.43701 | 0.40997 | Inconclusive |
 
-Simulated mitigation feasibility is not a measured improvement. Tomography is planned only in this snapshot. No device-independent result, experimentally established dominant error source or confirmed orthogonal-state hardware series is claimed here. Neither a failed pilot nor a theoretical witness proves a maximum attainable hardware size.
+Simulated mitigation feasibility is not a measured improvement. GHZ-5 tomography has ten fresh runs. [Matched controls](LAGRANGE_ERRORS.md) cannot separate preparation from readout. No device-independent result, experimentally established dominant error source or confirmed orthogonal-state hardware series is claimed here. Neither a failed pilot nor a theoretical witness proves a maximum attainable hardware size.
 
 Review [GHZ reconciliation](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/RECONCILIATION_REPORT.md) before final export.

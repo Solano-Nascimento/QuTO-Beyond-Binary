@@ -75,3 +75,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Ten fresh jobs under the frozen 243 × 512 protocol, 1,244,160 shots and 501.096930 execution seconds. Verified all payloads and excluded the earlier pilot.
 - Linear mean 0.794297508, SD 0.005146978, standardized margin 57.178705, pooled lower 0.784735997, 10/10 individual certifications.
 - Added the canonical Part 1 tomography entry, reproducible notebook, matched witness comparison, plots and raw archives. No further submission authorized.
+
+## 13 December 2026 · LAGRANGE error study
+- Verified live-calibrated pulse timing and completed ten randomized blocks, 194,560 shots and 77.721118 QPU seconds. Preserved all job IDs and counts. No tomography or Garnet execution.
+- Recorded the conditional assignment matrix and paired time and driven contrasts. SPAM is the strongest lead, with no dominant mechanism established. Updated the Part 1 optimization notes without changing any certification score.

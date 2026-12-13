@@ -1,4 +1,4 @@
 State type,Method,Result (entanglement),Threshold (to prove entanglement),Error bar (of different runs for your result),Margin,Raw / processed,optimizations
-GHZ-5,Two-setting stabilizer witness,0.72861328125,0.5,0.01203502953463441,18.995656021623933,Raw,Star-topology-aware mapping
+GHZ-5,Two-setting stabilizer witness,0.72861328125,0.5,0.01203502953463441,18.995656021623933,Raw,"Star-topology-aware mapping. Matched controls: SPAM model loss 0.2252, dominant cause unresolved (LAGRANGE_ERRORS.md)"
 Cluster-5,Two-colour stabilizer witness,0.58359375,0.5,0.01707790381515302,4.89484839034099,Raw,Star routing with 6 CZ per setting and logical bit remapping
-GHZ-5 tomography,Full Pauli tomography (linear GHZ+ fidelity),0.7942975079571758,0.5,0.0051469775320669925,57.17870461326608,Raw,"Fixed QB3 star, four CZ, 243 matched settings, 512 shots each"
+GHZ-5 tomography,Full Pauli tomography (linear GHZ+ fidelity),0.7942975079571758,0.5,0.0051469775320669925,57.17870461326608,Raw,"Fixed QB3 star, four CZ, 243 matched settings, 512 shots each. Separate Z/X controls only, no tomography-wide attribution (LAGRANGE_ERRORS.md)"
