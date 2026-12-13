@@ -191,3 +191,16 @@ Inspect the archive and dashboard again before explicitly resuming at the exact 
 [Raw records and statistics](../../results/raw/cluster_confirmation/emerald21_v2_c4624b70) · [Part 2 report](../../submission/PART_2_RESONANCE.md)
 
 Ten unique jobs returned 81,920 shots. After job 01 a stale notebook import interrupted analysis. Reloading the module recovered the already saved result and dispatch continued at 02. No job was retried. The primary pooled bound passed (0.51295671, 2/10 individual passes). The secondary bound failed (0.48397722, 0/10). Execution timelines total 34.010195 seconds, about 25.51 credits at the reported rate. Actual invoice unavailable.
+
+### Matched Cluster-22 screening on Emerald c4624b70
+
+[Plan](../../results/processed/cluster22_matched_c4624b70/plan.json) · [Native circuits](../../results/processed/cluster22_matched_c4624b70/native.json)
+
+One job contains the confirmed 21-site control, its QB15 extension and its QB8 extension, in that order. Each pair uses 4,096 shots per color. The previous unsuccessful 22-site path is excluded. Both extensions use 21 CZ in two layers at depth five without routing. Assignment errors are for constant readout. Initialization values are model estimates, with no heralding or mitigation in the acquisition.
+
+| Added tip | CZ error from QB16 | Initialization error | Assignment error |
+|---|---:|---:|---:|
+| QB15 | 2.0258% | 0.6051% | 1.36% |
+| QB8 | 0.4743% | 0.6875% | 0.69% |
+
+Before acquisition, require control half-credit score > 0.5 and candidate half-credit score > 0.5085520754767375. This projects the ten-job Hoeffding penalty and does not establish certification. Select the highest eligible score, breaking exact ties toward QB8 for its lower CZ and assignment errors. Two-color is secondary only. No pilot counts enter confirmation. A selected path still requires ten fresh independent jobs and a pooled lower limit above 0.5.
