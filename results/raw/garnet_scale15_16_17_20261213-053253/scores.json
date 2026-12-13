@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "confirmed15_original": {
+        "score": 0.51025390625,
+        "lower": 0.48320986902183927
+      },
+      "confirmed15_half": {
+        "score": 0.5408935546875,
+        "lower": 0.5138495174593393
+      },
+      "candidate16_original": {
+        "score": 0.46923828125,
+        "lower": 0.44219424402183927
+      },
+      "candidate16_half": {
+        "score": 0.4993896484375,
+        "lower": 0.47234561120933927
+      },
+      "candidate17_original": {
+        "score": 0.431640625,
+        "lower": 0.40459658777183927
+      },
+      "candidate17_half": {
+        "score": 0.475830078125,
+        "lower": 0.44878604089683927
+      }
+    }
+  ]
+}

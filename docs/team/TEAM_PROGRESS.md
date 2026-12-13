@@ -1,5 +1,7 @@
 # QuTO Beyond Binary | Team progress
 
+**13 Dec 2026 | [Current cluster handoff](../research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
+
 **Tomography confirmation** · Ten fresh LAGRANGE jobs, 501.097 execution seconds. [Analysis](../../notebooks/ghz5_tomography_confirmation.ipynb). The original pilot remains separate.
 
 **13 December 2026** · Integration branch **feature/ghz** · [Challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Technical handoff](TEAM_HANDOFF.md) · [Cluster evidence](../research/README_CLUSTER.md)
@@ -11,6 +13,20 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 **13 December · [Mermin study](../../submission/MERMIN.md)** · Ten dedicated LAGRANGE jobs in addition to the seven fidelity series. The score clears 8√2, but the context screen flags QB5. Preserve this qualification for judging.
 
 ## Submission readiness
+
+**13 December · Solano · [Garnet cluster handoff](../research/GARNET_CLUSTER.md)**
+
+- [x] Archive the three-size pilot and verify four offline studies. Register 15 new Garnet job IDs across four manifests, 147,456 requested shots. Operator reports IQM completion.
+- [x] [Confirm Garnet Cluster-14](../research/GARNET_CLUSTER.md#hardware-findings) on ten fresh jobs, half-credit lower limit 0.553875 and original 0.528045. Audit the separate layout and scheduling job. Keep two CZ layers. The alternate 17-site path improved but remained inconclusive.
+- [x] Simulate redundant readout and test QB6 on known inputs. Direct readout won this screen.
+- [x] Audit confirm15 on ten fresh jobs. Retain Cluster-20 Emerald as largest confirmed baseline.
+- [x] Independently review the half-credit implementation and cut argument locally. `test_cluster_packing.py` and layout tests pass.
+- [x] Add an offline bipartite graph-state witness and arbitrary graph-state random-stabilizer implementation. Star and path ideal tests pass; half-credit remains explicitly limited to linear-path packing.
+- [x] Screen alternative Garnet 15/16/17 paths offline. One 6-circuit, 24,576-shot layout probe is prepared; no hardware submission occurred.
+- [x] Run the live Garnet preflight for the 15/16/17 screen. Calibration `07812df3-2b4e-485c-869d-c38f5e4afb33` matched, all six circuits had no routing CZ and each size pair had a common preparation hash.
+- [x] Collect Garnet 15/16/17 job `01a26dac-e5ed-70bb-8bcb-47bcef32887d`. Results: confirmed15 original `0.510254`/`0.483210`, half-credit `0.540894`/`0.513850`; candidate16 half-credit `0.499390`/`0.472346`; candidate17 half-credit `0.475830`/`0.448786`.
+- [x] Fix future Garnet job handling so `--submit` waits and collects counts in the same process, saving job JSON and `scores.json` before return.
+- [ ] Audit the pending Emerald 21 run 06 by ID after authentication; do not resubmit or pool until calibration and raw counts are verified.
 
 | Deliverable | Evidence today | Next decision |
 |---|---|---|
@@ -123,6 +139,9 @@ Reuse the witness, parity checks and statistical analysis across devices. Recomp
 - [ ] Solano — repeat the read-only lookup in the original project. Check heralding, measurement overrides and wiring. Review the 22-site reference design with Bekzhan before scheduling hardware.
 - [ ] **LAGRANGE follow-up** — revisit Cluster-5 independently of GHZ tomography. Use the six-CZ, depth-14 star circuit as the baseline. Check the latest calibration, compare leaf assignments and schedules offline, then verify both logical distributions, preparation hashes and wiring.
 - [ ] **Hardware validation on each device** — after authorization, interleave the baseline and candidate at the same target size and shot budget. Change one factor at a time, log calibration IDs and compare raw witness scores, variability and per-generator failures. Report any mitigation separately and count reference shots in the budget. Claim an improvement only on devices where it was measured.
+
+- [x] Audit the 16-site Garnet series. Retain the inconclusive result and all ten jobs.
+- [ ] Review the half-credit proof independently and simulate alternative layouts at 16 sites.
 
 ## Remaining team priorities
 

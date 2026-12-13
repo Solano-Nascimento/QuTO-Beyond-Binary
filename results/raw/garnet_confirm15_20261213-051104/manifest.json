@@ -1,0 +1,391 @@
+{
+  "name": "garnet_confirm15",
+  "folder": "results/raw\\garnet_confirm15_20261213-051104",
+  "created_at": "2026-12-13T04:11:04.933667+00:00",
+  "backend": "garnet",
+  "optimization_level": 1,
+  "transpile_options": {
+    "num_processes": 1,
+    "seed_transpiler": 42,
+    "routing_method": "none"
+  },
+  "initial_layout": [
+    17,
+    18,
+    14,
+    9,
+    8,
+    13,
+    12,
+    7,
+    2,
+    3,
+    0,
+    1,
+    4,
+    5,
+    6,
+    11,
+    10,
+    15,
+    16
+  ],
+  "meta": {
+    "study": "confirm15",
+    "calibration_set_id": "07812df3-2b4e-485c-869d-c38f5e4afb33",
+    "primary": "alt15_half"
+  },
+  "settings": [
+    {
+      "label": "alt15_0",
+      "shots": 4096,
+      "info": {
+        "tag": "alt15",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10
+        ],
+        "layers": 2
+      },
+      "cz": 14,
+      "logical_2q": 14,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        }
+      ],
+      "prep_hash": "063c0ed4ab05942e",
+      "circuit_hash": "ecaa551c9340b016"
+    },
+    {
+      "label": "alt15_1",
+      "shots": 4096,
+      "info": {
+        "tag": "alt15",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10
+        ],
+        "layers": 2
+      },
+      "cz": 14,
+      "logical_2q": 14,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        }
+      ],
+      "prep_hash": "063c0ed4ab05942e",
+      "circuit_hash": "46493c6e4ce94a47"
+    }
+  ],
+  "same_preparation_prefix": true,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-ec8d-708f-8513-606f69cb09f7",
+      "submitted_at": "2026-12-13T04:11:08.755617+00:00",
+      "collected_at": "2026-12-13T04:11:13.029720+00:00"
+    },
+    {
+      "rep": 1,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-ed31-742c-bea6-350ba4088de6",
+      "submitted_at": "2026-12-13T04:11:08.938377+00:00",
+      "collected_at": "2026-12-13T04:11:17.647680+00:00"
+    },
+    {
+      "rep": 2,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-edf4-70dc-af3a-5f63172c3521",
+      "submitted_at": "2026-12-13T04:11:09.122869+00:00",
+      "collected_at": "2026-12-13T04:11:18.256961+00:00"
+    },
+    {
+      "rep": 3,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-ee9d-7036-b876-92c5b2b7adcd",
+      "submitted_at": "2026-12-13T04:11:09.307403+00:00",
+      "collected_at": "2026-12-13T04:11:20.742504+00:00"
+    },
+    {
+      "rep": 4,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-ef59-7245-9d59-4f682be3a0b5",
+      "submitted_at": "2026-12-13T04:11:09.474307+00:00",
+      "collected_at": "2026-12-13T04:11:23.222822+00:00"
+    },
+    {
+      "rep": 5,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-f018-736d-be01-e3f6dc353b97",
+      "submitted_at": "2026-12-13T04:11:09.678476+00:00",
+      "collected_at": "2026-12-13T04:11:25.787782+00:00"
+    },
+    {
+      "rep": 6,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-f0df-711b-be7c-e9d527f1f290",
+      "submitted_at": "2026-12-13T04:11:10.222711+00:00",
+      "collected_at": "2026-12-13T04:11:27.775135+00:00"
+    },
+    {
+      "rep": 7,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-f2f8-707f-af8f-572d5b78ae28",
+      "submitted_at": "2026-12-13T04:11:10.402183+00:00",
+      "collected_at": "2026-12-13T04:11:30.268881+00:00"
+    },
+    {
+      "rep": 8,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-f397-7268-b995-eff56ec72896",
+      "submitted_at": "2026-12-13T04:11:11.361390+00:00",
+      "collected_at": "2026-12-13T04:11:33.387300+00:00"
+    },
+    {
+      "rep": 9,
+      "shots": 4096,
+      "settings": [
+        0,
+        1
+      ],
+      "status": "collected",
+      "job_id": "01a26d98-f75a-7765-b293-e974d35816c8",
+      "submitted_at": "2026-12-13T04:11:11.528070+00:00",
+      "collected_at": "2026-12-13T04:11:34.847500+00:00"
+    }
+  ]
+}

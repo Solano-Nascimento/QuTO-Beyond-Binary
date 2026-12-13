@@ -1,8 +1,23 @@
 # IQM challenge | GHZ and hardware handoff
 
+**13 Dec 2026 | [Current cluster handoff](../research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
+
+**13 Dec 2026 · Latest offline review** — Half-credit passed 23 focused cluster/packing/layout tests. Emerald 21 has five complete local runs and no run 06 counts; run 06 ID is `01a26d65-9476-7178-9377-2e19bde4ce6e`. Do not submit or duplicate it. A one-job Garnet 15/16/17 scale screen is prepared offline with six circuits and 24,576 shots.
+
+**Live preflight complete** — Garnet 15/16/17 compiled at calibration `07812df3-2b4e-485c-869d-c38f5e4afb33`. The one-job screen has 6 circuits and 24,576 shots, with no routing CZ for 15, 16 or 17 qubits. `--live` means live native preflight only; `--submit` already enables the live connection and asks for manual confirmation. Use `--submit` only after team approval.
+
+**One Garnet screen completed** — Job `01a26dac-e5ed-70bb-8bcb-47bcef32887d` was collected. Confirmed15 half-credit certified (`0.540894`, lower `0.513850`) while candidates 16/17 did not. Preserve [raw counts](../../results/raw/garnet_scale15_16_17_20261213-053253/job_000_rep00.json) and [scores](../../results/raw/garnet_scale15_16_17_20261213-053253/scores.json). Future `--submit` calls use immediate submission/collection.
+
+## Next chat | Solano
+
+Read the linked guide first and check current files before relying on this snapshot. Respond in Portuguese and keep team documents in English. The usage reset mentioned by the operator concerns Codex, not IQM credits. Minimize redundant polling. The operator runs all live scripts and enters the token manually. Do not open terminals, submit or collect live jobs on their behalf. Run analysis and simulation locally. Keep raw records, processed scores and simulations distinct. Update these handoff notes, progress, experiment plan, experiment index and research log after every batch. Local changes may still be uncommitted. Do not discard other contributors' work.
+
 The immediate goal is to verify the GHZ analysis offline and prepare a reproducible hardware plan. Bereke owns the witness and proof. Bekzhan owns compilation, execution records and statistics. Solano owns the linear cluster state and its certification.
 
 ## Start here
+
+
+**13 December 2026 · Cluster track** — Read the [Garnet acquisition log and resume instructions](../research/GARNET_CLUSTER.md) first, then [team progress](TEAM_PROGRESS.md) and [the experiment plan](EXPERIMENT_PLAN.md). The operator submits and collects manually. Reuse the archived IDs. Record each new batch with date, owner, backend, layout, calibration, job and shot counts, raw path, decision rule, outcome and exact next command. Update this page, team progress and the experiment index together. Keep the submission tables separate from exploratory results.
 
 The offline reports [Stage 0](../audits/STAGE_0.md) and [Stage 1](../research/STAGE_1.md) were produced against 9d446b5. The upstream snapshot e81b196 also contains Garnet results and shared hardware tools. Re-run the checks after integrating both lines of work. The original GHZ baseline lives in `src/ghz_witness.py`. Preserve its historical confidence rule and keep the raw archive unchanged.
 

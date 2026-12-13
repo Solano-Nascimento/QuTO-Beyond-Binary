@@ -1,0 +1,773 @@
+{
+  "name": "garnet_scale15_16_17",
+  "folder": "results/raw\\garnet_scale15_16_17_20261213-053253",
+  "created_at": "2026-12-13T04:32:53.890430+00:00",
+  "backend": "garnet",
+  "optimization_level": 1,
+  "transpile_options": {
+    "num_processes": 1,
+    "seed_transpiler": 42,
+    "routing_method": "none"
+  },
+  "initial_layout": [
+    17,
+    18,
+    14,
+    9,
+    8,
+    13,
+    12,
+    7,
+    2,
+    3,
+    0,
+    1,
+    4,
+    5,
+    6,
+    11,
+    10,
+    15,
+    16
+  ],
+  "meta": {
+    "study": "scale15_16_17",
+    "calibration_set_id": "07812df3-2b4e-485c-869d-c38f5e4afb33",
+    "primary": "exploratory"
+  },
+  "settings": [
+    {
+      "label": "confirmed15_0",
+      "shots": 4096,
+      "info": {
+        "tag": "confirmed15",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10
+        ],
+        "layers": 2
+      },
+      "cz": 14,
+      "logical_2q": 14,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        }
+      ],
+      "prep_hash": "063c0ed4ab05942e",
+      "circuit_hash": "ecaa551c9340b016"
+    },
+    {
+      "label": "confirmed15_1",
+      "shots": 4096,
+      "info": {
+        "tag": "confirmed15",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10
+        ],
+        "layers": 2
+      },
+      "cz": 14,
+      "logical_2q": 14,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        }
+      ],
+      "prep_hash": "063c0ed4ab05942e",
+      "circuit_hash": "46493c6e4ce94a47"
+    },
+    {
+      "label": "candidate16_0",
+      "shots": 4096,
+      "info": {
+        "tag": "candidate16",
+        "path": [
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10,
+          15,
+          16
+        ],
+        "layers": 2
+      },
+      "cz": 15,
+      "logical_2q": 15,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 18
+        },
+        {
+          "clbit": 1,
+          "physical": 14
+        },
+        {
+          "clbit": 2,
+          "physical": 9
+        },
+        {
+          "clbit": 3,
+          "physical": 8
+        },
+        {
+          "clbit": 4,
+          "physical": 13
+        },
+        {
+          "clbit": 5,
+          "physical": 12
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 2
+        },
+        {
+          "clbit": 8,
+          "physical": 3
+        },
+        {
+          "clbit": 9,
+          "physical": 0
+        },
+        {
+          "clbit": 10,
+          "physical": 1
+        },
+        {
+          "clbit": 11,
+          "physical": 4
+        },
+        {
+          "clbit": 12,
+          "physical": 5
+        },
+        {
+          "clbit": 13,
+          "physical": 10
+        },
+        {
+          "clbit": 14,
+          "physical": 15
+        },
+        {
+          "clbit": 15,
+          "physical": 16
+        }
+      ],
+      "prep_hash": "bfca16950f9bf9dd",
+      "circuit_hash": "9a8825bc45974d05"
+    },
+    {
+      "label": "candidate16_1",
+      "shots": 4096,
+      "info": {
+        "tag": "candidate16",
+        "path": [
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10,
+          15,
+          16
+        ],
+        "layers": 2
+      },
+      "cz": 15,
+      "logical_2q": 15,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 18
+        },
+        {
+          "clbit": 1,
+          "physical": 14
+        },
+        {
+          "clbit": 2,
+          "physical": 9
+        },
+        {
+          "clbit": 3,
+          "physical": 8
+        },
+        {
+          "clbit": 4,
+          "physical": 13
+        },
+        {
+          "clbit": 5,
+          "physical": 12
+        },
+        {
+          "clbit": 6,
+          "physical": 7
+        },
+        {
+          "clbit": 7,
+          "physical": 2
+        },
+        {
+          "clbit": 8,
+          "physical": 3
+        },
+        {
+          "clbit": 9,
+          "physical": 0
+        },
+        {
+          "clbit": 10,
+          "physical": 1
+        },
+        {
+          "clbit": 11,
+          "physical": 4
+        },
+        {
+          "clbit": 12,
+          "physical": 5
+        },
+        {
+          "clbit": 13,
+          "physical": 10
+        },
+        {
+          "clbit": 14,
+          "physical": 15
+        },
+        {
+          "clbit": 15,
+          "physical": 16
+        }
+      ],
+      "prep_hash": "bfca16950f9bf9dd",
+      "circuit_hash": "7afb88d1adfe82bc"
+    },
+    {
+      "label": "candidate17_0",
+      "shots": 4096,
+      "info": {
+        "tag": "candidate17",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10,
+          15,
+          16
+        ],
+        "layers": 2
+      },
+      "cz": 16,
+      "logical_2q": 16,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        },
+        {
+          "clbit": 15,
+          "physical": 15
+        },
+        {
+          "clbit": 16,
+          "physical": 16
+        }
+      ],
+      "prep_hash": "6cedcc82524d3f50",
+      "circuit_hash": "a61ee94faff6cf58"
+    },
+    {
+      "label": "candidate17_1",
+      "shots": 4096,
+      "info": {
+        "tag": "candidate17",
+        "path": [
+          17,
+          18,
+          14,
+          9,
+          8,
+          13,
+          12,
+          7,
+          2,
+          3,
+          0,
+          1,
+          4,
+          5,
+          10,
+          15,
+          16
+        ],
+        "layers": 2
+      },
+      "cz": 16,
+      "logical_2q": 16,
+      "extra_cz_from_routing": 0,
+      "depth": 5,
+      "virtual_to_physical": [
+        17,
+        18,
+        14,
+        9,
+        8,
+        13,
+        12,
+        7,
+        2,
+        3,
+        0,
+        1,
+        4,
+        5,
+        6,
+        11,
+        10,
+        15,
+        16
+      ],
+      "clbit_to_physical": [
+        {
+          "clbit": 0,
+          "physical": 17
+        },
+        {
+          "clbit": 1,
+          "physical": 18
+        },
+        {
+          "clbit": 2,
+          "physical": 14
+        },
+        {
+          "clbit": 3,
+          "physical": 9
+        },
+        {
+          "clbit": 4,
+          "physical": 8
+        },
+        {
+          "clbit": 5,
+          "physical": 13
+        },
+        {
+          "clbit": 6,
+          "physical": 12
+        },
+        {
+          "clbit": 7,
+          "physical": 7
+        },
+        {
+          "clbit": 8,
+          "physical": 2
+        },
+        {
+          "clbit": 9,
+          "physical": 3
+        },
+        {
+          "clbit": 10,
+          "physical": 0
+        },
+        {
+          "clbit": 11,
+          "physical": 1
+        },
+        {
+          "clbit": 12,
+          "physical": 4
+        },
+        {
+          "clbit": 13,
+          "physical": 5
+        },
+        {
+          "clbit": 14,
+          "physical": 10
+        },
+        {
+          "clbit": 15,
+          "physical": 15
+        },
+        {
+          "clbit": 16,
+          "physical": 16
+        }
+      ],
+      "prep_hash": "6cedcc82524d3f50",
+      "circuit_hash": "54b7fef11115a4f7"
+    }
+  ],
+  "same_preparation_prefix": false,
+  "jobs": [
+    {
+      "rep": 0,
+      "shots": 4096,
+      "settings": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "collected",
+      "job_id": "01a26dac-e5ed-70bb-8bcb-47bcef32887d",
+      "submitted_at": "2026-12-13T04:32:57.789844+00:00",
+      "collected_at": "2026-12-13T04:35:17.234060+00:00"
+    }
+  ]
+}

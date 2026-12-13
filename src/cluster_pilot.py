@@ -17,6 +17,20 @@ from src.cluster_two import estimate, measurements
 from src.ghz_lagrange import backend_topology, circuit_metrics
 
 
+def extend_cluster21(snapshot, sizes, tip):
+    """Keep the Emerald 21-site path and append one new site in logical order."""
+    if sizes not in ([22], [21, 22]) or tip not in ("QB8", "QB15"):
+        raise ValueError("Expected 22 or 21 22 and one simulated tip")
+    source = (Path(__file__).resolve().parents[1] /
+              "results/raw/cluster_batches/emerald20_21_v1/plan.json")
+    ref = json.loads(source.read_text(encoding="utf-8"))
+    path = ref["experiments"][1]["layout"]
+    if (snapshot != ref["snapshot"] or len(path) != 21 or path[-1] != "QB16"
+            or ref["experiments"][1]["cz_order"] != "even_then_odd"):
+        raise ValueError("Check Emerald calibration and parent layout")
+    return [path if n == 21 else path + [tip] for n in sizes]
+
+
 def prepare(backend, layout, *, parallel=False):
     names = backend_topology(backend)["index_to_name"]
     n = len(layout)
@@ -70,13 +84,25 @@ def submit_one(backend, circuits, plan, directory, *, execute=False):
         result = job.result()
         counts = result.get_counts()
         ids = [str(getattr(r, "calibration_set_id", None)) for r in result.results]
-        save("raw.json", dict(counts=counts, calibration_ids=ids))
+        raw = dict(counts=counts, calibration_ids=ids)
+        if "extend_21" in plan:
+            raw["names"] = [r.header["name"] for r in result.results]
+        save("raw.json", raw)
+        if "extend_21" in plan and raw["names"] != plan["circuits"]:
+            raise ValueError("Unexpected returned circuit order")
         if (not result.success or len(counts) != len(circuits)
                 or ids != [plan["live_calibration"]]*len(circuits)
                 or any(sum(c.values()) != plan["shots"] for c in counts)):
             raise ValueError("Check calibration, job status and returned shots")
         bounds = [estimate(*counts[2*i:2*i+2], len(part["layout"]))
                   for i, part in enumerate(parts)]
+        if "extend_21" in plan:
+            from src.cluster_packing import evaluate
+            scores = {str(n): asdict(evaluate(*counts[2*i:2*i+2], n, half_credit=True))
+                      for i, n in enumerate(len(part["layout"]) for part in parts)}
+            save("half_credit.json", scores)
+            for n, row in scores.items():
+                print(f"Cluster-{n} half credit {row['score']:.6f} lower95={row['lower95']:.6f}")
         if len(parts) == 1:
             save("estimate.json", asdict(bounds[0]))
             return bounds[0]
@@ -93,6 +119,8 @@ def main():
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("--qubits", type=int, nargs="+", default=[5])
     parser.add_argument("--parallel", action="store_true", help="Schedule disjoint CZ pairs together")
+    parser.add_argument("--extend-21", choices=["QB8", "QB15"],
+                        help="Use the fixed 21-site Emerald path with --qubits 22 or 21 22")
     parser.add_argument("--shots", type=int, default=1024)
     parser.add_argument("--live", action="store_true", help="Read Emerald metadata")
     parser.add_argument("--submit-one", action="store_true", help="Request one paid pilot")
@@ -102,7 +130,12 @@ def main():
     snapshot, nodes, edges = profile(args.snapshot)
     if len(args.qubits) > 2 or len(set(args.qubits)) != len(args.qubits):
         parser.error("Choose one or two distinct sizes per job.")
-    layouts = [choose(nodes, edges, n) for n in args.qubits]
+    if args.extend_21:
+        if not args.parallel or args.shots != 4096 or args.qubits not in ([22], [21, 22]):
+            parser.error("--extend-21 needs --qubits 22 or 21 22, --parallel and --shots 4096")
+        layouts = extend_cluster21(snapshot, args.qubits, args.extend_21)
+    else:
+        layouts = [choose(nodes, edges, n) for n in args.qubits]
     if args.live:
         if not sys.stdin.isatty():
             parser.error("Use an interactive terminal for the hidden token prompt")
@@ -126,6 +159,9 @@ def main():
         circuits.extend(pair)
         parts.append(part)
     plan = parts[0] if len(parts) == 1 else dict(experiments=parts)
+    if args.extend_21:
+        plan.update(extend_21=args.extend_21, primary="Cluster-22 half_credit",
+                    secondary="two_color", circuits=[c.name for c in circuits])
     plan.update(target="emerald", backend=str(backend.name), live_calibration=str(current),
                 snapshot=snapshot, shots=args.shots, total_shots=len(circuits)*args.shots,
                 created_utc=datetime.now(timezone.utc).isoformat())

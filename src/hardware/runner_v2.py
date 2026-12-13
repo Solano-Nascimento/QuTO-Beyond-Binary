@@ -4,6 +4,7 @@ Usage:
     exp, tqcs = prepare("ghz5_garnet", settings, backend, initial_layout=[...])
     plan(exp, n_reps=10)                       # dry run: writes the plan, submits nothing
     submit(exp, tqcs, backend)                 # live, only after team authorization
+    submit_and_collect(exp, tqcs, backend)     # live, waits and saves each result
     collect(exp["folder"], backend)            # retrieve results later, safe to re-run
 """
 import json, os, hashlib
@@ -94,7 +95,11 @@ def prepare(name, settings, backend, initial_layout=None, optimization_level=1,
 
 
 def plan(exp, n_reps=10, max_circuits_per_job=None):
-    """Dry run: one job per (repetition, shot group). Submits nothing."""
+    """Split each repetition and shot group at the Garnet circuit limit."""
+    if exp.get("backend") == "garnet":
+        max_circuits_per_job = min(100, max_circuits_per_job or 100)
+    if max_circuits_per_job is not None and max_circuits_per_job < 1:
+        raise ValueError("Invalid circuit limit")
     groups = {}
     for i, r in enumerate(exp["settings"]):
         groups.setdefault(r["shots"], []).append(i)
@@ -115,6 +120,9 @@ def plan(exp, n_reps=10, max_circuits_per_job=None):
 
 def submit(exp, tqcs, backend):
     """LIVE: only after the team has authorized the budget."""
+    if exp.get("backend") == "garnet" and any(
+            len(j["settings"]) > 100 for j in exp["jobs"] if j["status"] == "planned"):
+        raise ValueError("Garnet accepts at most 100 circuits per job")
     for job in exp["jobs"]:
         if job["status"] != "planned":
             continue
@@ -128,6 +136,52 @@ def submit(exp, tqcs, backend):
         _save(exp)
 
 
+def submit_and_collect(exp, tqcs, backend):
+    """LIVE: submit and collect every job in the same process."""
+    if exp.get("backend") == "garnet" and any(
+            len(j["settings"]) > 100 for j in exp["jobs"] if j["status"] == "planned"):
+        raise ValueError("Garnet accepts at most 100 circuits per job")
+
+    for k, job in enumerate(exp["jobs"]):
+        if job["status"] != "planned":
+            continue
+        try:
+            iqm_job = backend.run([tqcs[i] for i in job["settings"]], shots=job["shots"])
+            uid = str(iqm_job.job_id())
+            job.update({"status": "submitted", "job_id": uid, "submitted_at": _now()})
+            print(f"rep {job['rep']} shots {job['shots']}: {uid}", flush=True)
+            _save(exp)
+
+            result = iqm_job.result(timeout=7200, cancel_after_timeout=False)
+            if not result.success or str(result.job_id) != uid:
+                raise ValueError("Provider failure or job ID mismatch")
+            counts = result.get_counts()
+            if not isinstance(counts, list):
+                counts = [counts]
+            if len(counts) != len(job["settings"]) or not counts:
+                raise ValueError("Missing or unexpected circuit results")
+            if any(sum(c.values()) != job["shots"] for c in counts):
+                raise ValueError("Incomplete shot count")
+
+            results = []
+            for i, c in zip(job["settings"], counts):
+                results.append({"setting": i, "label": exp["settings"][i]["label"],
+                                "requested_shots": job["shots"],
+                                "returned_shots": int(sum(c.values())), "counts": c})
+            with open(os.path.join(exp["folder"], f"job_{k:03d}_rep{job['rep']:02d}.json"), "w") as f:
+                json.dump({"job_id": uid, "rep": job["rep"], "results": results}, f)
+            job.update({"status": "collected", "collected_at": _now()})
+            print(f"rep {job['rep']} collected", flush=True)
+        except Exception as exc:
+            status = "collect_failed" if job["status"] == "submitted" else "submit_failed"
+            job.update({"status": status, "error": repr(exc), "failed_at": _now()})
+            print(f"rep {job['rep']}: {status.upper()} {exc!r}", flush=True)
+        _save(exp)
+    done = sum(j["status"] == "collected" for j in exp["jobs"])
+    print(f"Collected {done}/{len(exp['jobs'])} jobs")
+    return exp
+
+
 def collect(folder, backend):
     """Retrieve results by job ID. Safe to re-run; keeps failures."""
     with open(os.path.join(folder, "manifest.json")) as f:
@@ -136,9 +190,16 @@ def collect(folder, backend):
         if job["status"] != "submitted":
             continue
         try:
-            counts = backend.retrieve_job(job["job_id"]).result().get_counts()
+            result = backend.retrieve_job(job["job_id"]).result()
+            if not result.success or str(result.job_id) != str(job["job_id"]):
+                raise ValueError("Provider failure or job ID mismatch")
+            counts = result.get_counts()
             if not isinstance(counts, list):
                 counts = [counts]
+            if len(counts) != len(job["settings"]) or not counts:
+                raise ValueError("Missing or unexpected circuit results")
+            if any(sum(c.values()) != job["shots"] for c in counts):
+                raise ValueError("Incomplete shot count")
             results = []
             for i, c in zip(job["settings"], counts):
                 results.append({"setting": i, "label": exp["settings"][i]["label"],
