@@ -1,5 +1,9 @@
 ## Bereke's Update
 
+### P0.4 · Part 2 final evidence
+
+Merged approved PRs #21 and #22 and used 8cf57a0 as the integration base. Added the verified Cluster-15 result. The official table contains ten rows and 90 unique jobs. Cluster-14 lacks its raw archive. Cluster-16 and Cluster-22 missed their pooled thresholds. Both Part 2 notebooks reproduce the canonical CSV offline. No hardware activity. The proposed 30% scale and 10% flexibility split remains pending team approval.
+
 ### P0.3 · Part 1 final evidence
 
 Rebuilt five organizer rows from 50 archived jobs. Reproduced the separate idle/CZ and product-reference controls and the paired timing comparison. Both offline notebooks executed. The optimized Mermin lower limit is 11.738167 and the signed QB5 contrast fell 55.42%. [Part 1 assessment](../../submission/PART_1_LAGRANGE.md) supports Level 4 and submits conditional Mermin evidence for Level 5 review. Locality and dominant error attribution remain unresolved. No hardware activity.

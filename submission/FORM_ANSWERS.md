@@ -24,11 +24,15 @@ For GHZ and connected graph states the largest squared Schmidt coefficient acros
 
 For GHZ-10 we combine endpoint population and X parity. For GHZ-13 and GHZ-14 we isolate endpoint coherence by averaging signed equatorial parities over n angles. The full modular filter cancels unwanted coherences. GHZ-14 reached 0.56876 with a pooled lower limit of 0.56235. These are trusted-device conclusions assuming comparable preparations across settings and independent shots for the sampling bounds. The limits are per series and do not cover systematic measurement error.
 
+For Cluster-15 and Cluster-21 the half-credit witness adds ½ for two failed generators with disjoint supports within a color. The biseparable bound remains 0.5. This is a GME score with pooled lower limits of 0.518218 and 0.512957 respectively. Cluster-14 lacks a complete raw archive and is excluded.
+
 ## Part 2 · Criterion 2 · Which hardware adjustments matter?
 
 We matched the graph to the processor. On Emerald, a calibration-weighted path search balances readout and gate errors. Alternating even and odd edges schedules 19 CZ gates in two disjoint layers with no SWAPs. Both measurement circuits have depth five. We checked the shared preparation fingerprint and logical readout wiring, then excluded the exploratory pilot from confirmation. On Garnet we used branching GHZ trees and fixed layouts across settings. Modular GHZ repetitions combine two jobs per repetition. GHZ-14 has consistent manifests but lacks archived per-job calibration responses.
 
 We also tested the limitations of our optimization. A 22-site path selected for better predicted readout increased summed CZ infidelity from 0.0505 to 0.0697. Its simulated advantage reversed as gate noise increased. Archived assignment rates produced implausible local inverse estimates. We therefore report only raw hardware rows.
+
+Cluster-15 on Garnet and Cluster-21 on Emerald used connected paths with two parallel CZ layers, depth five and no extra routing CZs. The next ten-job series at 16 and 22 sites had pooled lower limits of 0.481597 and 0.496782. We retained all runs. The Emerald QB8 screen was excluded from the fresh 22-site test.
 
 ## Part 2 · Criteria 3 and 4 · Scale and flexibility
 
