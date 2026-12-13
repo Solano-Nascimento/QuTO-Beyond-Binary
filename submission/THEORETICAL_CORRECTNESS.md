@@ -1,6 +1,6 @@
 # Criterion 1 — Theoretical correctness
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 The target is genuine multipartite entanglement (GME), i.e. exclusion of biseparable states. These are trusted-device fidelity witnesses, not device-independent Bell tests.
 

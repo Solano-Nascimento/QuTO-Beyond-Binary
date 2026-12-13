@@ -11,7 +11,7 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 | Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Coordinate GHZ tomography before spending credits |
 | Part 2 · Resonance (70%) | Garnet GHZ-14 reported and Emerald Cluster-20 confirmed, ten repetitions each | Reconcile GHZ evidence and retain both baselines while testing improvements offline |
 | Shared execution | Hardware runner and mock records available | Bekzhan coordinates new jobs. Agree on budget, protocol, job IDs and stop conditions before submitting |
-| Submission | Results are distributed across branches | Consolidate executable notebooks, raw and processed tables, plots, form and slides |
+| Submission | [Both CSVs and notebooks](../../submission/README.md) reproduced offline | Verify judge access after publishing and approve [form answers](../../submission/FORM_ANSWERS.md) and weights |
 
 ## Confirmed hardware series
 
@@ -35,8 +35,8 @@ The team reports 60 repetitions and 327,680 shots across these series. Bereke in
 - [x] Report Garnet GHZ-10 mean 0.5977 over ten runs and GHZ-13 modular mean 0.6013, SD 0.0100 and margin 10.12 over ten runs. [Team report](TEAM_HANDOFF.md) · [GHZ-13 archive on Bereke's branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/1b9506b/results/processed/ghz/ghz13_garnet_modular_10runs_summary.json)
 - [x] Record Emerald GHZ-20 pilot, score 0.37692 and lower limit 0.35663. Inconclusive. [Pilot and Garnet GHZ-15 preflight](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/1b9506b/results/processed/ghz/ghz20_emerald_and_ghz15_garnet_handoff.md)
 - [x] Record Bekzhan's Garnet GHZ-14 series and [Bereke's audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/440ac59/Bereke%27s%20Update.md). One pilot plus nine repetitions, 20 job IDs and 81,920 shots. Reported mean 0.56876, sample SD 0.01178, margin 5.84 and pooled lower limit 0.56235. The GHZ-15 pilot remains inconclusive (0.50985, lower limit 0.48957).
-- [ ] Reconcile [GHZ evidence](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) before export. Note missing per-job calibration responses and submitted circuit files for GHZ-14.
-- [x] Prepare GHZ reconciliation, mathematical proofs, submission CSVs and reproducible notebooks in PR #5, according to Bereke. Review and merge separately.
+- [x] Reconcile GHZ results from merged PR #5. Preserve the GHZ-14 calibration and circuit provenance limitations.
+- [x] Integrate the GHZ proofs and notebooks and cross-check all four GHZ rows against the combined CSVs.
 - [x] Prepare the [revised GHZ-5 tomography plan](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5c/Bereke%27s%20Update.md) on Bereke's branch. The 13 December revision keeps all 243 settings and halves the allocation to 512 shots each (124,416 total). Bereke reports no submission at that revision. Project balance and concurrent shots still need dashboard verification.
 
 ## Solano · Cluster states and readout research
@@ -47,7 +47,7 @@ The team reports 60 repetitions and 327,680 shots across these series. Bereke in
 - [x] Archive the Emerald results below. Preserve Cluster-20 as the confirmed baseline.
 - [x] Compare [randomized stabilizers](../research/CLUSTER_SCALING.md) and [scheduling and redundant readout](../research/CLUSTER_TRADEOFF.md) offline. The simulated benefit of redundancy depends on gate duration.
 - [x] Audit Bekzhan's LAGRANGE Cluster-5 counts, check both logical distributions on a mock star and export [job scores](../../results/processed/lagrange/cluster5_runs.csv) and the two-state draft. See [offline audit](../../src/cluster5_audit.py) and [regression tests](../../tests/test_cluster5_audit.py).
-- [ ] Review the pilot policy and publish a reproducible Part 1 notebook with both proofs and raw data links.
+- [x] Reproduce the two Part 1 rows in a unified notebook. Keep the pilot selection caveats visible.
 - [ ] Resume Emerald scaling offline. Compare asymmetric readout correction on held-out patterns and grouped stabilizers at equal total shots including calibration. Propagate calibration uncertainty and compare against raw scores. Validate routing and timing before considering ancillas.
 
 ### LAGRANGE Cluster-5 audit · 13 December 2026
@@ -94,13 +94,19 @@ Cluster-20 used 81,920 fresh shots without mitigation or postselection. Sample S
 
 Reuse the witness, parity checks and statistical analysis across devices. Recompute the physical layout, gate schedule and readout model for each backend and calibration. Keep the original raw series unchanged.
 
-- [ ] **Emerald first** — compare per-generator failures in Cluster-20 and the 22/24 pilots. Map each generator to its physical qubits. Use correlations with calibration data to propose controlled tests. A single pilot cannot identify a causal error source.
+- [x] **Emerald diagnostics** — [compare physical stabilizer supports and calibrated readout](../research/CLUSTER_DIAGNOSTICS.md). The 22/24 pilots share 19 checks. No new hardware jobs were used.
+- [x] Compare two 22-site paths under three gate noise scales. The ranking changes and the model underestimates Cluster-20.
+- [x] [Test asymmetric readout offline](../research/CLUSTER_READOUT.md). The exact snapshot fails local consistency checks. No processed score is eligible for submission from this analysis. Cluster-20 remains the raw baseline.
+- [x] Compare both unheralded assignment families offline. Both trigger local consistency flags. Prepare a [read-only historical metadata check](../research/CLUSTER_READOUT.md#measurement-definitions-and-historical-metadata).
+- [x] [Verify historical Emerald metadata](../research/CLUSTER_READOUT.md#historical-metadata-verified-on-13-december-2026). All 28 sites default to measure.constant for ordinary measurement. Both rate families match the archived quality set exactly.
+- [ ] Solano and Bekzhan — verify job-level measurement overrides and heralding, then review the 22-site reference design. No matched held-out references were found. Check budget and obtain authorization before hardware work.
 - [ ] **LAGRANGE follow-up** — revisit Cluster-5 independently of GHZ tomography. Use the six-CZ, depth-14 star circuit as the baseline. Check the latest calibration, compare leaf assignments and schedules offline, then verify both logical distributions, preparation hashes and wiring.
 - [ ] **Hardware validation on each device** — after authorization, interleave the baseline and candidate at the same target size and shot budget. Change one factor at a time, log calibration IDs and compare raw witness scores, variability and per-generator failures. Report any mitigation separately and count reference shots in the budget. Claim an improvement only on devices where it was measured.
 
 ## Remaining team priorities
 
-- [ ] Review the Part 1 draft, consolidate PR #5 evidence and finish both submission tables.
+- [x] Integrate PRs #5 and #8, rebuild both submission tables and run both notebooks offline.
+- [ ] Verify links after publication, check the exact live form fields and approve the proposed 30/10 split before submission.
 - [ ] Evaluate additional orthogonal states for flexibility and a calibrated GHZ-20 mitigation experiment if resources permit.
 - [ ] Assemble the unified README, final presentation and Google Form submission with links to reproducible evidence.
 

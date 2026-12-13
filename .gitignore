@@ -1,5 +1,7 @@
 # Authentication and local environment files
 tokens.json
+/calibration_data/emerald_history_local.json
+/calibration_data/emerald_jobs_local.json
 **/tokens.json
 .env
 .env.*

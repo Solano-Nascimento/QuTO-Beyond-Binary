@@ -3,7 +3,7 @@
 **Scalable multipartite entanglement certification on IQM quantum computers**  
 QuTO Hackathon 2026 · IQM Challenge — Witness My Entanglement!
 
-> **Submission preparation snapshot — 13 December 2026.** Review draft, not a submitted Google Form. Integration baseline: `dc49915`. GHZ evidence awaiting [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) is linked to immutable commit `ccc6d5c`. Original files remain unchanged.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 ## Overview
 
@@ -28,8 +28,8 @@ All six series use raw counts without post-selection or readout mitigation. Each
 
 | Challenge component | Evidence and explanation |
 |---|---|
-| Part 1 — LAGRANGE (30%) | [Results](submission/PART_1_LAGRANGE.md) · [Two-state CSV draft](results/processed/lagrange/part1_draft.csv) |
-| Part 2 — IQM Resonance (70%) | [Results](submission/PART_2_RESONANCE.md) · [GHZ-only CSV (pending integration)](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/GHZ_PART2_SUBMISSION.csv) |
+| Part 1 — LAGRANGE (30%) | [Results](submission/PART_1_LAGRANGE.md) · [Notebook](notebooks/part1_lagrange.ipynb) · [CSV](submission/PART_1.csv) |
+| Part 2 — IQM Resonance (70%) | [Results](submission/PART_2_RESONANCE.md) · [Notebook](notebooks/part2_resonance.ipynb) · [CSV](submission/PART_2.csv) |
 | Theoretical correctness | [Witnesses and proof](submission/THEORETICAL_CORRECTNESS.md) |
 | Hardware-specific implementation | [Optimization evidence](submission/HARDWARE_OPTIMIZATION.md) |
 | Scalability and bonus directions | [Scaling analysis](submission/SCALABILITY.md) |
@@ -40,7 +40,7 @@ See the [submission checklist](submission/README.md), [experiment index](docs/EX
 
 ## Status
 
-Two distinct five-qubit state families have recorded ten-repetition raw series. GHZ-5 tomography is prepared but has no hardware result in this snapshot. The final cross-family Part 2 CSV, merged reproduction workflow and Google Form remain pending. Original source code, notebooks, results, tests and team logs stay at their original paths.
+Both notebooks reproduce the raw CSVs offline. GHZ-5 tomography remains a proposal. Review the [draft answers](submission/FORM_ANSWERS.md), confirm public access to the published files and verify the live form before submission.
 
 ## Team
 

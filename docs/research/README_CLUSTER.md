@@ -1,5 +1,7 @@
 # Linear cluster | Offline study and Emerald pilots
 
+**13 December update.** [Physical stabilizer diagnostics](CLUSTER_DIAGNOSTICS.md) and [asymmetric readout checks](CLUSTER_READOUT.md) cover the ten Cluster-20 jobs and the 22/24 pilots. Keep the archived raw results. The snapshot alone fails consistency checks and does not support a new certification.
+
 See [team progress](../team/TEAM_PROGRESS.md) before planning new jobs. Coordinate future submissions with Bekzhan through the shared runner. The standalone pilot commands below document how the initial pilots were collected. Do not replay completed jobs.
 
 ## Archived hardware results

@@ -12,6 +12,19 @@ from src.ghz13_modular_handoff import (
 from src.ghz_bekzhan_witness import native_circuit_fingerprint
 
 
+def test_offline_roundoff_check_rejects_changed_operations():
+    from qiskit import QuantumCircuit
+    from src.ghz13_modular_handoff import _same_native_operations
+    def circuit(angle, target):
+        c = QuantumCircuit(2)
+        c.r(angle, 0, target)
+        return c
+    original = circuit(1., 0)
+    assert _same_native_operations(original, circuit(1.+2e-16, 0))
+    assert not _same_native_operations(original, circuit(1.+1e-9, 0))
+    assert not _same_native_operations(original, circuit(1., 1))
+
+
 def test_frozen_circuits_and_unequal_batches(monkeypatch):
     backend = IQMFakeGarnet()
     monkeypatch.setattr(backend, "run", lambda *a, **k: pytest.fail("QPU run was called"))

@@ -1,0 +1,54 @@
+import csv
+from types import SimpleNamespace
+
+import pytest
+from iqm.iqm_client import CircuitJobDefinition
+from iqm.pulse import Circuit, CircuitOperation
+
+from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata
+from src.submission_tables import ROOT, build, table
+
+
+@pytest.mark.parametrize("part,count,total_jobs", [(1, 2, 20), (2, 4, 60)])
+def test_submission_archive(part, count, total_jobs):
+    series = build(part)
+    assert len(series) == count
+    assert sum(len(s["job_ids"]) for s in series) == total_jobs
+    with (ROOT / f"submission/PART_{part}.csv").open(encoding="utf-8", newline="") as f:
+        assert list(csv.reader(f)) == [list(map(str, row)) for row in table(part, series)]
+    assert all(len(s["scores"]) == 10 and s["lower95"] > .5 for s in series)
+    if part == 2:
+        for s in series:
+            assert (ROOT / "notebooks" / s["row"][-1].split("/")[-1]).is_file()
+
+
+def test_job_wiring_with_sdk_types():
+    path = ["QB3", "QB1"]
+    circuit = Circuit(name="test", instructions=tuple(
+        CircuitOperation(name="measure", locus=(q,), args={"key": f"c_2_0_{i}"})
+        for i, q in enumerate(path)))
+    payload = CircuitJobDefinition(circuits=[circuit, circuit], shots=4096)
+    report = job_metadata(payload, [path])
+    assert report["heralding"] == "none"
+    assert all(c["wiring_matches"] for c in report["circuits"])
+    assert not job_metadata(payload, [path[::-1]])["circuits"][0]["wiring_matches"]
+
+
+def test_denied_metadata_is_redacted():
+    def deny(uid):
+        raise PermissionError("secret")
+    report = inspect_jobs(SimpleNamespace(get_job=deny), {n: [] for n in (20, 22, 24)})
+    assert len(report["jobs"]) == 11
+    assert all(j["error"] == "PermissionError" for j in report["jobs"])
+    assert "secret" not in str(report)
+
+
+def test_pulse_scope_and_units():
+    fields = ["gates.cz.test.QB2__QB1.duration", "gates.cz.test.QB1__QB3.duration",
+              "gates.measure.constant.QB1.integration_length", "gates.measure.constant.QB2.waveform"]
+    obs = [SimpleNamespace(dut_field=f, invalid=False, value=1e-7, unit="s") for f in fields]
+    data = SimpleNamespace(observation_set_id=CAL, invalid=False, observations=obs)
+    client = SimpleNamespace(get_calibration_set=lambda uid: data)
+    result = pulse_metadata(client, {2: ["QB1", "QB2"]})
+    assert set(result) == {fields[0], fields[2]}
+    assert result[fields[0]]["unit"] == "s"
