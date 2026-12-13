@@ -115,3 +115,7 @@ One authorized Emerald job returned all six histograms. QB8 passed screening at 
 ### Fresh Cluster-22 QB8 series complete
 
 All ten fresh Emerald jobs returned 81,920 shots under the pinned calibration. The pilot was excluded. Half-credit mean 0.505334, lower bound 0.496782. Certification failed, so Cluster-21 remains the largest official result. All 18 focused tests passed, including independent recounts and submission checks. [Full outcome and billing caveat](../research/CLUSTER_PACKING.md#fresh-qb8-confirmation-outcome).
+
+### Cluster-22 reconciliation after PR #19
+
+PR #19 merged through da084ff. Prepared a separate integration PR carrying 130136a. Verified the ten tracked intent, job, raw and usage records against summary.json. The certified Cluster-21 archive and submission/PART_2.csv match the integrated branch byte for byte.
