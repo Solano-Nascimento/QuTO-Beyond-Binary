@@ -25,4 +25,4 @@ Full modular GHZ filtering isolates endpoint coherence while avoiding full tomog
 
 ## Planned controlled validation
 
-The [team roadmap](../TEAM_PROGRESS.md) proposes generator-failure analysis on existing Emerald data, offline LAGRANGE leaf/schedule comparisons and interleaved baseline/candidate experiments at equal size and shot budget. Change one factor at a time; save calibration and submitted circuits, and account for reference shots. A correlation with calibration metrics is not experimental identification of a dominant causal error. Readout-aware GHZ-15 and mitigation remain conditional on resources and validation.
+The [team roadmap](../docs/team/TEAM_PROGRESS.md) proposes generator-failure analysis on existing Emerald data, offline LAGRANGE leaf/schedule comparisons and interleaved baseline/candidate experiments at equal size and shot budget. Change one factor at a time; save calibration and submitted circuits, and account for reference shots. A correlation with calibration metrics is not experimental identification of a dominant causal error. Readout-aware GHZ-15 and mitigation remain conditional on resources and validation.

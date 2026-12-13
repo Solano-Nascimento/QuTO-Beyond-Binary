@@ -14,7 +14,7 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 
 - GHZ-5: original pilot hash absent in its raw sidecar; later read-only payload retrieval supports matching submitted circuits. [Hash audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md).
 - GHZ-14: archive manifests/dry run match preparation, wiring and circuit fingerprints. Per-job returned calibration and submitted QPY are absent. [Validation record](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz14_garnet_modular_validation.json).
-- Cluster-5: ten unique job records and matching manifest settings are archived, but the manifests cannot establish calibration stability or independently reconstruct submitted native circuits. [Cluster-5 audit notes](../TEAM_PROGRESS.md).
+- Cluster-5: ten unique job records and matching manifest settings are archived, but the manifests cannot establish calibration stability or independently reconstruct submitted native circuits. [Cluster-5 audit notes](../docs/team/TEAM_PROGRESS.md).
 - Cluster-20: one of ten individual lower bounds is below 0.5; its counts were retained. [Confirmation summary](../results/raw/cluster_confirmation/emerald20_v1/summary.json).
 
 ## Incomplete experiments

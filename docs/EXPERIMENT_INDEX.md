@@ -19,7 +19,7 @@
 |---|---|
 | GHZ-15 Garnet | Not certified at individual 95% rule; [raw pilot](../results/raw/ghz15_garnet_modular_pilot_20261213-022850) |
 | GHZ-20 Emerald | Not certified; [pilot summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) |
-| Cluster-5/10/15 Emerald | Exploratory single repetitions; [pilot descriptions](../README_CLUSTER.md) |
+| Cluster-5/10/15 Emerald | Exploratory single repetitions; [pilot descriptions](research/README_CLUSTER.md) |
 | Cluster-17/20 Emerald | Exploratory pilots; [archive](../results/raw/cluster_batches/526acd86de6542ccb531951541e0c2c1) |
 | Cluster-22/24 Emerald | Inconclusive; [archive](../results/raw/cluster_batches/b72687f4d6314e6a9b20cf295b62989a) |
 
@@ -30,7 +30,7 @@
 | [Hardware diagnostics](../notebooks/hardware_results.ipynb) | Z endpoint population, not a GME certificate |
 | [Garnet preflight](../results/processed/preflight_garnet.csv) | Compiler comparison |
 | [GHZ noise scaling](../results/simulated/ghz/ghz_noise_scaling_summary.csv) | Simulation |
-| [Cluster scaling](../CLUSTER_SCALING.md) | Offline model |
+| [Cluster scaling](research/CLUSTER_SCALING.md) | Offline model |
 | [GHZ-5 tomography manifest](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz5_lagrange_tomography_512_manifest.json) | Planned hardware, not acquired |
 
 Keep raw, processed and simulated evidence distinct. These navigational tables do not replace the organizer's CSVs.

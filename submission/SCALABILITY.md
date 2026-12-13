@@ -11,7 +11,7 @@
 
 For n=100 and n=1,000, the original GHZ and two-color witnesses still use two settings; the full modular witness uses 101 and 1,001. These are setting counts, not guaranteed shot budgets, accuracy, execution costs or hardware entanglement capacities.
 
-The team's GHZ simulation reaches 50 qubits in a synthetic noise model, separately from the real 14-qubit GHZ and 20-qubit cluster confirmation series. Do not extrapolate synthetic results to hundreds or thousands of physical qubits as observed hardware performance. See [GHZ noise scaling notebook](../notebooks/ghz_noise_scaling.ipynb) and [simulation summary](../results/simulated/ghz/ghz_noise_scaling_summary.csv). The [cluster scaling study](../CLUSTER_SCALING.md) and [trade-off study](../CLUSTER_TRADEOFF.md) explore alternative estimators and redundant readout under model assumptions.
+The team's GHZ simulation reaches 50 qubits in a synthetic noise model, separately from the real 14-qubit GHZ and 20-qubit cluster confirmation series. Do not extrapolate synthetic results to hundreds or thousands of physical qubits as observed hardware performance. See [GHZ noise scaling notebook](../notebooks/ghz_noise_scaling.ipynb) and [simulation summary](../results/simulated/ghz/ghz_noise_scaling_summary.csv). The [cluster scaling study](../docs/research/CLUSTER_SCALING.md) and [trade-off study](../docs/research/CLUSTER_TRADEOFF.md) explore alternative estimators and redundant readout under model assumptions.
 
 ## Bonus evidence status
 

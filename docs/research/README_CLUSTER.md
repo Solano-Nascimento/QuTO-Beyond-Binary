@@ -1,6 +1,6 @@
 # Linear cluster | Offline study and Emerald pilots
 
-See [team progress](TEAM_PROGRESS.md) before planning new jobs. Coordinate future submissions with Bekzhan through the shared runner. The standalone pilot commands below document how the initial pilots were collected. Do not replay completed jobs.
+See [team progress](../team/TEAM_PROGRESS.md) before planning new jobs. Coordinate future submissions with Bekzhan through the shared runner. The standalone pilot commands below document how the initial pilots were collected. Do not replay completed jobs.
 
 ## Archived hardware results
 
@@ -8,9 +8,9 @@ Emerald, calibration b578d9a8-71ee-43aa-84aa-603f88a4775f, 1,024 shots per setti
 
 | Qubits | CZ order | CZ / depth per circuit | Even pass | Odd pass | Score | Individual lower 95% |
 |---:|---|---|---:|---:|---:|---:|
-| [5](results/raw/cluster/c9f3026025444907be7bb9cc0342851e/) | Sequential | 4 / 7 | 967 | 983 | 0.90430 | 0.85021 |
-| [10](results/raw/cluster_batches/7d2c156e5fe24c9d9246cc4f52027d00/) | Parallel | 9 / 5 | 902 | 870 | 0.73047 | 0.67638 |
-| [15](results/raw/cluster_batches/7d2c156e5fe24c9d9246cc4f52027d00/) | Parallel | 14 / 5 | 837 | 801 | 0.61816 | 0.56408 |
+| [5](../../results/raw/cluster/c9f3026025444907be7bb9cc0342851e/) | Sequential | 4 / 7 | 967 | 983 | 0.90430 | 0.85021 |
+| [10](../../results/raw/cluster_batches/7d2c156e5fe24c9d9246cc4f52027d00/) | Parallel | 9 / 5 | 902 | 870 | 0.73047 | 0.67638 |
+| [15](../../results/raw/cluster_batches/7d2c156e5fe24c9d9246cc4f52027d00/) | Parallel | 14 / 5 | 837 | 801 | 0.61816 | 0.56408 |
 
 Each folder contains the plan, job ID, raw histograms and estimate. These are exploratory lower bounds under the assumptions below. Cross-size differences do not isolate the effect of scheduling. The Emerald pilots do not fulfill the LAGRANGE requirement.
 

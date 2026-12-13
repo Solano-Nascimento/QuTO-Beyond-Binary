@@ -1,6 +1,6 @@
 # Cluster scaling | Offline pilot brief
 
-Historical offline plan at b03482f, based on archives through 15 qubits. The 17 and 20 pilots have since run. See [team progress](TEAM_PROGRESS.md) for hardware results before scheduling any further work. The simulation commands require a local calibration snapshot.
+Historical offline plan at b03482f, based on archives through 15 qubits. The 17 and 20 pilots have since run. See [team progress](../team/TEAM_PROGRESS.md) for hardware results before scheduling any further work. The simulation commands require a local calibration snapshot.
 
 ## Runner v2 handoff
 
