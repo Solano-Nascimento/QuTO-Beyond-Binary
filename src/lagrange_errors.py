@@ -131,20 +131,20 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def verify(folder, block, seen, *, settings=38):
+def verify(folder, block, seen, *, settings=38, calibration=LOCK):
     from datetime import datetime
     uid = read(folder/'job.json')['job_id']
     raw = read(folder/'raw.json')
     payload = read(folder/'returned.json')
     check(uid and uid not in seen and raw['job_id']==uid, 'job ID')
-    check(payload['calibration']==LOCK and payload['shots']==SHOTS and
+    check(payload['calibration']==calibration and payload['shots']==SHOTS and
           digest(payload['circuits'])==block['sha256']==digest(read(folder/'submitted.json')),
           'payload mismatch')
     check([r['name'] for r in raw['records']]==block['order'],'order')
     hists = {}
     for r in raw['records']:
         hist = r['counts']
-        check(r['calibration']==LOCK and r['shots']==sum(hist.values())==512 and
+        check(r['calibration']==calibration and r['shots']==sum(hist.values())==512 and
               all(len(k)==5 and set(k)<=set('01') and type(v)==int and v>=0
                   for k,v in hist.items()),'histogram')
         hists[r['name']] = hist
@@ -183,7 +183,7 @@ def execute(b, *, authorized, seconds, active_shots, project_checked, fresh):
         print('validated',i,spent,flush=True)
 
 
-def dispatch(b, job, folder, seen):
+def dispatch(b, job, folder, seen, *, guard=check_default):
     """Submit once to an exclusive directory and collect, without retry."""
     from src.final_tomography import save
     from qiskit.providers import JobStatus
@@ -198,7 +198,7 @@ def dispatch(b, job, folder, seen):
     check(uid not in seen,'duplicate')
     handle = b.retrieve_job(uid)
     while True:
-        check_default(b)
+        guard(b)
         status = handle.status()
         if status==JobStatus.DONE:
             break
@@ -214,4 +214,4 @@ def dispatch(b, job, folder, seen):
          circuits=[asdict(c) for c in payload.circuits]))
     save(folder/'timeline.json',[dict(status=e.status,timestamp=e.timestamp.isoformat())
                                 for e in handle._job_tracker.job_data.timeline])
-    check_default(b)
+    guard(b)
