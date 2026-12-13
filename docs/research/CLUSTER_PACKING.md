@@ -1,0 +1,133 @@
+# Two-setting GME test for linear clusters
+
+We use the same two global measurements as the [two-color witness](../../src/cluster_two.py). The new score retains information about **which** stabilizers fail. It can certify genuine multipartite entanglement (GME) under trusted measurements. It does **not** lower-bound fidelity. The biseparable threshold is $1/2$.
+
+## What to compute
+
+For each path site $i$ define $K_i = X_i\prod_{j\sim i} Z_j$. Measure X on the even sites and Z on the odd sites, then interchange X and Z on a fresh preparation. Each shot gives all stabilizer signs for one color. An odd bit sum on a center and its existing neighbors means a failed check. Logical site 0 is the rightmost bit.
+
+For a shot, let $k$ be the maximum number of failed checks whose supports are pairwise disjoint. A greedy left-to-right scan works because their supports are ordered intervals. For the primary score it suffices to check whether the outermost failed centers are at least three indices apart. Same-color distances on a path are even.
+
+| Failed checks in one setting | Two-color | Pilot packing | Half credit |
+|---|---:|---:|---:|
+| None | 1 | 1 | 1 |
+| One, or two with a common neighbor | 0 | 0 | 0 |
+| Two or more disjoint supports among the failures | 0 | $(2^{k-1}-1)/(2^k-1)$ | 1/2 |
+
+Sum the two mean payoffs and subtract 1. Keep **every** shot. No inference about the cause of an error or inversion of a readout model enters the calculation. The half-credit score $S$ dominates the pilot packing score, which dominates the two-color score. The latter is a lower bound on target fidelity by the union bound on the commuting projectors.
+
+For example, applying Z at sites 0 and 4 of an ideal five-site cluster gives a graph-basis vector orthogonal to the target. Its half-credit score is 0.5. This illustrates why converting the new score to fidelity would be incorrect.
+
+## Biseparable bound
+
+Write $P_E(s)$ and $P_O(s)$ for the probabilities of observing the exact failure strings $s$ on the two colors. Call a nonempty string *simple* if all its failed checks have a common site, or equivalently $k=1$ on a path. Then
+
+$$
+2S=P_E(0)-P_E(\mathrm{simple})+P_O(0)-P_O(\mathrm{simple}).
+$$
+
+Fix any nontrivial bipartition $A|B$ of the qubits. Over $\mathbb F_2$, form the even-by-odd matrix $C$ of graph edges crossing this cut. The path is connected. Pick $C_{ij}=1$ and set $a=C e_j$, $b=C^T e_i$. Both strings are simple, since all the indicated centers have the same neighbor. Thus
+
+$$
+2S\le [P_E(0)-P_E(a)] + [P_O(0)-P_O(b)].
+$$
+
+For a binary string $x$ on the even sites, write $K_E(x)=\prod_{i\in E} K_i^{x_i}$, and define $K_O(y)$ similarly. The first bracket equals the uniform average of $\langle K_E(x)\rangle$ on $a^T x=1$. Indeed the corresponding mean of $(-1)^{x^Ts}$ is 1 at $s=0$, −1 at $s=a$, and zero otherwise. The second bracket uses $b^T y=1$.
+
+**Pairing the two averages.** The following coupling has exactly these uniform marginals and $x^T C y=1$ in every pair. Factor $C+ab^T=UV^T$ over $\mathbb F_2$, with both factors of full column rank $d$. Row $i$ and column $j$ of this remainder vanish, so row $i$ of $U$ and row $j$ of $V$ vanish. Since $a_i=b_j=1$, the columns of $[a,U]$ are independent, as are those of $[b,V]$. Draw $t$ uniformly from $d$ bits. Sample uniformly on the two affine sets
+
+$$
+a^T x=1,\quad U^T x=t,\qquad
+b^T y=1,\quad V^T y=\mathbf 1+t.
+$$
+
+Full rank gives equal nonzero fiber sizes, including the rank-zero case. Consequently each marginal is uniform on the desired hyperplane and $x^T C y=1+t^T(\mathbf 1+t)=1$.
+
+**Local anticommutation.** On side A, each selected even–odd edge internal to A contributes two local X/Z anticommutations. Each selected crossing edge contributes one. The total parity is $x^T C y=1$. The same holds on B. Hence on either side the two restricted Pauli products anticommute. Their expectation vector has Euclidean norm at most one, as seen by squaring any real linear combination of the two Pauli products. For a state product across this cut, Cauchy–Schwarz bounds the sum of the two global expectations by one. Averaging the coupled pairs gives $2S\le 1$. The bound extends by linearity to mixtures across all cuts. The choice of crossing edge is only for the proof, with no cut chosen during analysis.
+
+Z dephasing of a single endpoint of the ideal cluster produces a separable mixture across that cut and attains $S=1/2$. Pointwise domination gives the same tight threshold for pilot packing. The [offline tests](../../tests/test_cluster_packing.py) also find a perfect matching of the two uniform distributions using the anticommutation constraint for every bipartition through 10 sites, padding a shorter color with a dummy bit.
+
+## Generalization to other graph states
+
+The linear packing proof is not claimed for arbitrary graphs. The repository now includes a separate implementation in `src/graph_state.py`:
+
+- graph preparation and stabilizer generators for arbitrary undirected simple graphs;
+- bipartitioning for graph states with two local measurement settings;
+- two-color fidelity lower-bound evaluation;
+- random stabilizer settings and signed expectations for arbitrary graph states.
+
+For a connected bipartite graph, the even and odd stabilizer sets give two commuting projectors whose product is the graph-state projector. The standard two-color bound is still
+
+$$
+S=P_E+P_O-1,
+$$
+
+and $S>1/2$ remains a conditional GME witness under trusted measurements and a common preparation. It does not estimate fidelity or inherit the linear-path half-credit gain.
+
+The star graph is included as a small GHZ-class test. The ideal state passes both the path and star graph-state tests. Random stabilizer draws include repeated masks and the identity, preserve signs and compare each sampled Pauli expectation directly.
+
+The packing half-credit rule is **not** automatically valid on trees or loops. It needs a new proof based on the failed stabilizer supports and cut structure. Hardware optimization for one graph family must be frozen separately for another graph family; no claim of universal scaling should follow from Cluster-15 alone.
+
+## Flexibility, orthogonal states and scoring
+
+GHZ and linear cluster states are different quantum-state families. The statement that GHZ and cluster states are orthogonal is not generally meaningful without specifying the register size and the exact basis states. For example, GHZ variants can be made mutually orthogonal by changing computational amplitudes or signs, while the GHZ and cluster states on the same Hilbert space can overlap as ordinary state vectors.
+
+For flexibility scoring, a valid experiment can demonstrate more than one well-defined state family or several mutually orthogonal targets within a family. It does not earn a flexibility claim merely by changing the witness threshold or path layout.
+
+The next offline and hardware protocol should therefore:
+
+- state whether each target is unique, distinguishable and mutually orthogonal to the others;
+- identify the Hilbert-space dimension and exact preparation circuit;
+- preserve one common witness if the method generalizes, or freeze separate witnesses;
+- run a control and candidate in matched calibration blocks;
+- avoid counting pilots and confirmation runs twice;
+- report per-target lower bounds and a multiplicity rule chosen before acquisition.
+
+The graph-state implementation is useful for this plan because star, path and more general bipartite graphs can share stabilizer construction and random-stabilizer sampling. The half-credit construction itself remains linear-path-specific until its proof is generalized.
+
+The standard two-setting graph-state construction is described by [Tóth and Gühne](https://www.gtoth.eu/Publications/PRL05.pdf). Related graph-state witness improvements using separated neighborhoods appear in [Jungnitsch, Moroder and Gühne](https://arxiv.org/abs/1106.1114). The argument above is self-contained. We make no priority claim.
+
+## Statistical interpretation
+
+For $N_E,N_O$ independent shots and payoffs in $[0,1]$, subtract $\sqrt{(\ln 20)(1/N_E+1/N_O)/2}$ for a one-sided 95% Hoeffding lower limit. Compare strictly against 0.5. The penalty is 0.02704404 per job and 0.00855208 pooled across ten equal jobs. The sample SD describes between-job scatter. The challenge margin is the mean minus 0.5 divided by the sample SD.
+
+This tests a common prepared state, or an equal mixture of the per-job states if the two bases in each job sample the same state. It assumes trusted Pauli measurements and independent shots. Basis-dependent preparation, correlated readout, drift between settings or shot correlations could invalidate the interpretation. Identical preparation instructions help check this assumption but cannot prove it. These are conditional GME statements. No device-independent result follows.
+
+## Emerald measurements and simulation
+
+The [20/21 pilot](../../results/raw/cluster_batches/emerald20_21_v1) reversed the archived Cluster-20 path and appended QB16 at QB24. The 19 common stabilizers retain their physical supports. The total rejections across both settings rose from 1,847 to 1,989. Of these, 1,801 and 1,863 involved at least one common check. The remaining 46 and 126 involved only changed supports. Neither difference identifies a causal noise source.
+
+| Pilot | Two-color | Pilot packing | Half credit (retrospective) |
+|---|---:|---:|---:|
+| 20 | 0.549072 | 0.562302 | 0.568604 |
+| 21 | 0.514404 | 0.531122 | 0.539063 |
+
+At 21 sites the two measurements had 102 and 100 outcomes with disjoint failures, giving a gain of 202 / 8,192 in the half-credit score. The pilot met the original screening criteria (20-site lower limit above 0.5 and 21-site two-color score above 0.5085521). The ten-job [confirmation plan](../../results/raw/cluster_confirmation/emerald21_v1/plan.json) excluded the pilot, fixed half credit as primary and two-color as secondary before acquisition, and retained pilot packing for descriptive comparison. Test the secondary only if the primary passes. Intervals are pointwise.
+
+On the older 22-site path, retrospective half-credit lower limits for the joint pilot, witness-only run and readout batch were 0.477106, 0.476252 and 0.435725. The 24-site pilot gives 0.451838. None clears the threshold.
+
+### Offline comparison
+
+Use `python -m src.cluster_packing_study` with the local quality export. The [simulation table](../../results/simulated/cluster_diagnostics/emerald_packing.csv) contains ten paired seeds per configuration, 4,096 shots per basis. The last column adds an X error only at the new tip before preparation, at the dashboard initialization rate. This sensitivity check can double count assignment effects. It is not a correction applied to hardware data.
+
+| Path | Two-color mean | Half-credit mean | Half-credit with extra X |
+|---|---:|---:|---:|
+| 20 | 0.48030 | 0.51074 | — |
+| 21 via QB16 | 0.44548 | 0.47906 | 0.48257 |
+| 21 via QB54 | 0.44795 | 0.48202 | 0.46687 |
+| 22 via QB16, QB8 | 0.42239 | 0.46050 | 0.45757 |
+| 22 via QB16, QB15 | 0.41982 | 0.45841 | 0.45774 |
+
+At 22 the differences are small. Prefer QB15 as a first pilot because it has the smaller added CZ error (0.294% vs 0.425%) and initialization estimate (0.079% vs 0.533%). QB8 has lower assignment error. Both extensions keep 20 of the 21 physical stabilizer supports. No simulated 22-site mean passes 0.5, and model bias at 20 is substantial. The choice is exploratory.
+
+### Manual next pilot
+
+From the repository root in PowerShell, with the project environment active, run the usual [cluster pilot](../../src/cluster_pilot.py). The example uses one 22-site pair, 8,192 shots. The last line is the only one that requests a paid job. Inspect the printed plan, then enter `SUBMIT EMERALD` only if you intend to run it.
+
+```powershell
+$snapshot = "calibration_data/calibration-data-2026-12-12T05_15_42.060875Z.json"
+python -m src.cluster_pilot $snapshot --qubits 22 --parallel --shots 4096 --extend-21 QB15
+python -m src.cluster_pilot $snapshot --qubits 22 --parallel --shots 4096 --extend-21 QB15 --live --submit-one
+```
+
+For live verification alone omit `--submit-one`. Preserve the returned directory. It contains the usual two-color estimate and a separate `half_credit.json`. Check the 22-site half-credit lower limit against 0.5. If planning a fresh ten-job confirmation, the projected minimum mean is 0.5085521. A pilot only screens the candidate and stays outside any fresh series.

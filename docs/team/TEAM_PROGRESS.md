@@ -1,32 +1,55 @@
 # QuTO Beyond Binary | Team progress
 
+**13 Dec 2026 | [Current cluster handoff](../research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
+
+**Tomography confirmation** · Ten fresh LAGRANGE jobs, 501.097 execution seconds. [Analysis](../../notebooks/ghz5_tomography_confirmation.ipynb). The original pilot remains separate.
+
 **13 December 2026** · Integration branch **feature/ghz** · [Challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Technical handoff](TEAM_HANDOFF.md) · [Cluster evidence](../research/README_CLUSTER.md)
 
 Update this page in each PR. Check a box only when the named deliverable exists. Add a link, backend, run count and date for new evidence. Distinguish pilots, simulations, processed estimates and raw confirmation series. Replace the next action when it changes.
 
+**LAGRANGE controls** · [Ten randomized blocks](../../submission/LAGRANGE_ERRORS.md) completed on 13 December. No further jobs authorized. Dominant cause unresolved.
+
+**13 December · [Mermin study](../../submission/MERMIN.md)** · Ten dedicated LAGRANGE jobs in addition to the seven fidelity series. The score clears 8√2, but the context screen flags QB5. Preserve this qualification for judging.
+
 ## Submission readiness
+
+**13 December · Solano · [Garnet cluster handoff](../research/GARNET_CLUSTER.md)**
+
+- [x] Archive the three-size pilot and verify four offline studies. Register 15 new Garnet job IDs across four manifests, 147,456 requested shots. Operator reports IQM completion.
+- [x] [Confirm Garnet Cluster-14](../research/GARNET_CLUSTER.md#hardware-findings) on ten fresh jobs, half-credit lower limit 0.553875 and original 0.528045. Audit the separate layout and scheduling job. Keep two CZ layers. The alternate 17-site path improved but remained inconclusive.
+- [x] Simulate redundant readout and test QB6 on known inputs. Direct readout won this screen.
+- [x] Audit confirm15 on ten fresh jobs. Retain Cluster-20 Emerald as largest confirmed baseline.
+- [x] Independently review the half-credit implementation and cut argument locally. `test_cluster_packing.py` and layout tests pass.
+- [x] Add an offline bipartite graph-state witness and arbitrary graph-state random-stabilizer implementation. Star and path ideal tests pass; half-credit remains explicitly limited to linear-path packing.
+- [x] Screen alternative Garnet 15/16/17 paths offline. One 6-circuit, 24,576-shot layout probe is prepared; no hardware submission occurred.
+- [x] Run the live Garnet preflight for the 15/16/17 screen. Calibration `07812df3-2b4e-485c-869d-c38f5e4afb33` matched, all six circuits had no routing CZ and each size pair had a common preparation hash.
+- [x] Collect Garnet 15/16/17 job `01a26dac-e5ed-70bb-8bcb-47bcef32887d`. Results: confirmed15 original `0.510254`/`0.483210`, half-credit `0.540894`/`0.513850`; candidate16 half-credit `0.499390`/`0.472346`; candidate17 half-credit `0.475830`/`0.448786`.
+- [x] Fix future Garnet job handling so `--submit` waits and collects counts in the same process, saving job JSON and `scores.json` before return.
+- [ ] Audit the pending Emerald 21 run 06 by ID after authentication; do not resubmit or pool until calibration and raw counts are verified.
 
 | Deliverable | Evidence today | Next decision |
 |---|---|---|
-| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Coordinate GHZ tomography before spending credits |
+| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Review the ten-job tomography entry |
 | Part 2 · Resonance (70%) | Garnet GHZ-14 reported and Emerald Cluster-20 confirmed, ten repetitions each | Reconcile GHZ evidence and retain both baselines while testing improvements offline |
 | Shared execution | Hardware runner and mock records available | Bekzhan coordinates new jobs. Agree on budget, protocol, job IDs and stop conditions before submitting |
 | Submission | [Both CSVs and notebooks](../../submission/README.md) reproduced offline | Verify judge access after publishing and approve [form answers](../../submission/FORM_ANSWERS.md) and weights |
 
 ## Confirmed hardware series
 
-Team results reported by Bereke in d6075e3 and reconciled with the Cluster archives. All six series use raw counts without postselection or readout mitigation. The largest certified sizes so far are Cluster-20 and GHZ-14.
+Team results reported by Bereke in d6075e3 and reconciled with the Cluster archives. All seven series use raw counts without postselection or readout mitigation. The largest certified sizes so far are Cluster-20 and GHZ-14.
 
 | State | Backend | Runs | Mean score | Pooled 95% lower bound |
 |---|---|---:|---:|---:|
 | GHZ-5 | LAGRANGE | 10 | 0.72861 | 0.70177 |
+| GHZ-5 tomography | LAGRANGE | 10 | 0.794298 | 0.784736 |
 | Cluster-5 | LAGRANGE | 10 | 0.58359 | 0.57150 |
 | GHZ-10 | Garnet | 10 | 0.59766 | 0.57081 |
 | GHZ-13 | Garnet | 10 | 0.60133 | 0.59492 |
 | GHZ-14 | Garnet | 10 | 0.56876 | 0.56235 |
 | Cluster-20 | Emerald | 10 | 0.54641 | 0.53786 |
 
-The team reports 60 repetitions and 327,680 shots across these series. Bereke independently reproduced the Cluster-5 scores and confirmed that all ten individual lower limits exceed 0.5.
+The team reports 70 repetitions and 1,571,840 shots across these series. Bereke independently reproduced the Cluster-5 scores and confirmed that all ten individual lower limits exceed 0.5.
 
 ## Bereke · GHZ and proof
 
@@ -37,7 +60,7 @@ The team reports 60 repetitions and 327,680 shots across these series. Bereke in
 - [x] Record Bekzhan's Garnet GHZ-14 series and [Bereke's audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/440ac59/Bereke%27s%20Update.md). One pilot plus nine repetitions, 20 job IDs and 81,920 shots. Reported mean 0.56876, sample SD 0.01178, margin 5.84 and pooled lower limit 0.56235. The GHZ-15 pilot remains inconclusive (0.50985, lower limit 0.48957).
 - [x] Reconcile GHZ results from merged PR #5. Preserve the GHZ-14 calibration and circuit provenance limitations.
 - [x] Integrate the GHZ proofs and notebooks and cross-check all four GHZ rows against the combined CSVs.
-- [x] Prepare the [revised GHZ-5 tomography plan](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5c/Bereke%27s%20Update.md) on Bereke's branch. The 13 December revision keeps all 243 settings and halves the allocation to 512 shots each (124,416 total). Bereke reports no submission at that revision. Project balance and concurrent shots still need dashboard verification.
+- [x] Prepare the [revised GHZ-5 tomography plan](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5c/Bereke%27s%20Update.md) on Bereke's branch. The 13 December revision keeps all 243 settings and halves the allocation to 512 shots each (124,416 total). Bereke reports no submission at that revision. The operator later confirmed available resources and authorized ten fresh jobs.
 
 ## Solano · Cluster states and readout research
 
@@ -99,7 +122,7 @@ Cluster-20 used 81,920 fresh shots without mitigation or postselection. Sample S
 
 ## Current responsibilities and next steps
 
-- **Bereke** — lead GHZ-5 tomography for the Part 1 Level 4 cross-check. Verify budget, queue and calibration before requesting authorization for one job. Compare the reconstruction with the original witness and document GHZ-5 pilot inclusion.
+- **Bereke** — [GHZ-5 tomography](../../submission/PART_1_LAGRANGE.md) completed with ten fresh jobs beyond the pilot. Review the Part 1 form.
 - **Bekzhan** — calibrate Garnet readout, compare a readout-aware GHZ-15 layout against the previous layout and plan a raw pilot. Investigate the dominant hardware error experimentally. Document the decision to continue after the pilot and check tomography cost and queue with Bereke. Save submitted circuits in QPY and returned calibration IDs for future jobs.
 - **Solano** — finalize Cluster-5 and Cluster-20 certification notes, check the mathematical assumptions and review the two-state draft with the team. Compare Cluster-20 and Cluster-22 stabilizer failures from existing counts before proposing more Emerald jobs.
 
@@ -116,6 +139,9 @@ Reuse the witness, parity checks and statistical analysis across devices. Recomp
 - [ ] Solano — repeat the read-only lookup in the original project. Check heralding, measurement overrides and wiring. Review the 22-site reference design with Bekzhan before scheduling hardware.
 - [ ] **LAGRANGE follow-up** — revisit Cluster-5 independently of GHZ tomography. Use the six-CZ, depth-14 star circuit as the baseline. Check the latest calibration, compare leaf assignments and schedules offline, then verify both logical distributions, preparation hashes and wiring.
 - [ ] **Hardware validation on each device** — after authorization, interleave the baseline and candidate at the same target size and shot budget. Change one factor at a time, log calibration IDs and compare raw witness scores, variability and per-generator failures. Report any mitigation separately and count reference shots in the budget. Claim an improvement only on devices where it was measured.
+
+- [x] Audit the 16-site Garnet series. Retain the inconclusive result and all ten jobs.
+- [ ] Review the half-credit proof independently and simulate alternative layouts at 16 sites.
 
 ## Remaining team priorities
 
