@@ -12,13 +12,14 @@ def test_four_ghz_variants_are_mutually_orthogonal():
 
 
 def test_ideal_adaptation_recovers_target_witness():
-    n = 10
-    for target in TARGETS:
-        z = {("0" * n): 512, ("1" * n): 512}
-        x = {format(i, f"0{n}b"): 0 for i in range(1 << n)}
-        x = {"0" * n: 512, "1" * n: 512}
-        estimate = adapt_counts(z, x, n, target)
-        assert estimate.fidelity_lower_bound >= 0
+    for n in (5,10):
+        for target in TARGETS:
+            z = {format(int(target.flip),f"0{n}b"):512,
+                 format((1<<n)-1-int(target.flip),f"0{n}b"):512}
+            x = {format(int(target.minus),f"0{n}b"):1024}
+            assert adapt_counts(z,x,n,target).fidelity_lower_bound == 1
+            wrong = {format(int(not target.minus),f"0{n}b"):1024}
+            assert adapt_counts(z,wrong,n,target).fidelity_lower_bound == 0
 
 
 def test_batched_orthogonal_plan_is_one_job_per_repetition():
