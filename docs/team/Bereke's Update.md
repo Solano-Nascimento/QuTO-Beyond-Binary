@@ -1,5 +1,15 @@
 ## Bereke's Update
 
+### P0.4 · Part 2 final evidence
+
+Merged approved PRs #21 and #22 and used 8cf57a0 as the integration base. Added the verified Cluster-15 result. The official table contains ten rows and 90 unique jobs. Cluster-14 lacks its raw archive. Cluster-16 and Cluster-22 missed their pooled thresholds. Both Part 2 notebooks reproduce the canonical CSV offline. No hardware activity. The proposed 30% scale and 10% flexibility split remains pending team approval.
+
+### P0.3 · Part 1 final evidence
+
+Rebuilt five organizer rows from 50 archived jobs. Reproduced the separate idle/CZ and product-reference controls and the paired timing comparison. Both offline notebooks executed. The optimized Mermin lower limit is 11.738167 and the signed QB5 contrast fell 55.42%. [Part 1 assessment](../../submission/PART_1_LAGRANGE.md) supports Level 4 and submits conditional Mermin evidence for Level 5 review. Locality and dominant error attribution remain unresolved. No hardware activity.
+
+### Earlier GHZ deliverables
+
 Committed and pushed the verified GHZ deliverables to `feature/bereke-ghz` as **`930deac`**. I verified the remote branch points to that commit. No branches were merged or rebased, and no QPU jobs were submitted.
 
 The 56-file commit adds the GHZ-10 ten-run raw archive and separate Star baseline, the LAGRANGE [pilot hash audit](../../results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md), updated [GHZ documentation](../research/GHZ_CERTIFICATION.md), the [reconciliation report](../../results/processed/ghz/RECONCILIATION_REPORT.md), and a prepared [PR description](../../results/processed/ghz/INTEGRATION_PR_DESCRIPTION.md).
@@ -83,3 +93,47 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 13 December 2026 · Mermin
 - Reproduced the retrospective analysis separately and froze the dedicated protocol at 79f917b. Ten new jobs returned 81,920 shots in 33.508089 s. Mean 12.10625, pooled lower 11.96942.
 - Added the canonical row, notebook, plots, proof and marginal checks. Six QB5 flags after Holm correction limit local-model inference. No Garnet execution.
+
+### Emerald Cluster-21 replacement preflight
+
+Based on merged PR #17 (56b6930). Independently reproduced replacement run 01, isolated the original series and added explicit replacement selection and duplicate guards. The mocked continuation covered nine dispatches and blocked a repeat. All 24 focused tests passed. No hardware submissions or confirmation row. See [audit and pending checks](../research/CLUSTER_PACKING.md#emerald-21-replacement-confirmation-partial).
+
+### Emerald account and status checks
+
+Added a read-only [VS Code notebook](../../emerald_cluster21.ipynb) for hidden authentication, status-only queries for original 06 and replacement 01, and the replacement preflight. Validated notebook structure and mocked both status queries. The dashboard limits provided by the operator cover 2 circuits × 4,096 shots per job and 73,728 remaining shots. The rate is 0.75 credits per billed second. Balance, billable duration and pending work require account verification. No authority to submit is implied by connecting.
+
+### Cluster-21 fresh calibration
+
+Verified live Emerald calibration c4624b70, connectivity, both native hashes and wiring twice. Archived an independent zero-run [v2 protocol](../research/CLUSTER_PACKING.md#fresh-emerald-cluster-21-confirmation-on-c4624b70). All 17 focused tests passed. No jobs submitted. Balance, duplicate checks and authorization remain open.
+
+### Cluster-21 v2 execution readiness
+
+Added the frozen-payload runner with sequential dispatch, durable intent and ID records, collection-only recovery, calibration checks and a proposed 80-credit projection safeguard. SDK serialization and mocked failure paths passed within 23 focused tests. No live preflight repeat or submission. Dashboard duplicate clearance and explicit spending approval remain outstanding. See [recovery instructions](../research/CLUSTER_PACKING.md#v2-dispatch-and-recovery).
+
+### Cluster-21 confirmed on Emerald
+
+Completed exactly ten new jobs on c4624b70, with 81,920 shots and no retries. Independently counted both scores from all raw histograms. Half-credit passed the pooled test (0.512957 lower bound), two-color did not. Added only the primary score to the canonical Part 2 table. Re-executed the offline notebook with its figure and CSV check. All 19 focused runner, protocol and submission tests passed. The execution timeline totals 34.010195 seconds. See the [confirmation report](../../submission/PART_2_RESONANCE.md).
+
+### Matched Emerald Cluster-22 pilot
+
+Froze the control and both QB16 extensions on c4624b70 with native payloads, calibration metrics, wiring checks and the [screening rule](../research/CLUSTER_PACKING.md#matched-cluster-22-screening-on-emerald-c4624b70). Two offline tests passed. One six-circuit pilot authorized. No confirmation jobs authorized.
+
+### Cluster-22 pilot outcome
+
+One authorized Emerald job returned all six histograms. QB8 passed screening at 0.520386, lower limit 0.493342. QB15 failed screening. No certification claim or CSV change. Prepared ten unsubmitted QB8 definitions excluding the pilot. Three focused tests passed. [Recorded outcomes](../research/CLUSTER_PACKING.md#matched-cluster-22-screening-on-emerald-c4624b70).
+
+### Fresh Cluster-22 QB8 series complete
+
+All ten fresh Emerald jobs returned 81,920 shots under the pinned calibration. The pilot was excluded. Half-credit mean 0.505334, lower bound 0.496782. Certification failed, so Cluster-21 remains the largest official result. All 18 focused tests passed, including independent recounts and submission checks. [Full outcome and billing caveat](../research/CLUSTER_PACKING.md#fresh-qb8-confirmation-outcome).
+
+### Cluster-22 reconciliation after PR #19
+
+PR #19 merged through da084ff. Prepared a separate integration PR carrying 130136a. Verified the ten tracked intent, job, raw and usage records against summary.json. The certified Cluster-21 archive and submission/PART_2.csv match the integrated branch byte for byte.
+
+### Garnet GHZ-10 orthogonal family
+
+Confirmed all four targets on ten matched eight-circuit jobs after an excluded pilot. All four simultaneous lower bounds exceeded 0.5. The ideal Gram matrix is identity. Noisy-state overlaps were not measured. Preserved all 90,112 shots including the screen. The timelines sum to 29.543370 seconds (estimated 14.77 credits). Independent parity and population recounts, 11 focused tests and offline notebook reproduction passed. [Scientific report](../../submission/PART_2_RESONANCE.md#four-ghz-targets-on-the-same-ten-garnet-qubits).
+
+### Final public submission consistency check
+
+PR #23 merged at 4c37b2d. Updated submission-facing documentation for Cluster-21, the inconclusive ten-run QB8 series and the four certified GHZ-10 targets. Confirmed 136 linked paths, anonymous access to the public branch and form-facing files, and byte identity of both official CSVs. No hardware activity.

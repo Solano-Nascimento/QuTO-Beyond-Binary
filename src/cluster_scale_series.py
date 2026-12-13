@@ -6,6 +6,7 @@ import hashlib
 import json
 from statistics import mean
 import sys
+from pathlib import Path
 
 from qiskit import qpy
 
@@ -16,6 +17,46 @@ from src.cluster_two import estimate
 from src.emerald_metrics import CAL, job_metadata, review_job
 
 DEST = ROOT / "results/raw/cluster_confirmation/emerald21_v1"
+
+
+REPLACEMENT = DEST.parent/"emerald21_v1_replacement_20261213"
+FIRST = "01a26ded-61df-7208-bf7d-1ad2291de150"
+
+
+def series_folder(value):
+    path = Path(value).resolve()
+    if path not in (DEST, REPLACEMENT):
+        raise ValueError("Choose the exact original or replacement archive")
+    return path
+
+
+def replacement_guard(folder):
+    if folder != REPLACEMENT or folder.is_symlink():
+        raise ValueError("Unexpected replacement path")
+    if read(folder/"run_01/job.json")["job_id"] != FIRST:
+        raise ValueError("Wrong replacement anchor")
+    excluded = {read(f)["job_id"] for f in DEST.glob("run_*/job.json")}
+    for i, run in enumerate(sorted(folder.glob("run_*")), 1):
+        if run.is_symlink() or not (run/"job.json").exists():
+            raise RuntimeError("Uncertain dispatch. Stop and inspect provider history")
+        intent = read(run/"intent.json")
+        if (intent["index"] != i or intent["shots"] != 8192
+                or read(run/"job.json")["job_id"] in excluded):
+            raise ValueError("Wrong intent or repeated original job")
+
+
+def preflight(backend):
+    pair, plan = frozen()
+    check_current(backend)
+    if backend.max_circuits is not None and backend.max_circuits < 2:
+        raise ValueError("Batch limit")
+    validate(backend.create_circuit_job_definition(pair, shots=SHOTS))
+    rows = audit(REPLACEMENT, plan, offline=True)
+    if len(rows) != 1 or len(list(REPLACEMENT.glob("run_*"))) != 1:
+        raise ValueError("Expected exactly one completed replacement job")
+    check_current(backend)
+    return dict(remaining=9, shots=73728, max_circuits=backend.max_circuits,
+                preparation=plan["preparation_sha256"])
 
 
 def now():
@@ -43,6 +84,13 @@ def frozen():
                 rule="1 for no failures, 0.5 for disjoint failed supports, 0 otherwise. "
                      "Sum color means minus 1. Test pooled lower95 > 0.5, then two_color.",
                 readout_mitigation=False)
+    for c in pair:
+        cut = next(i for i, op in enumerate(c.data) if op.operation.name == "barrier")
+        prefix = [(op.operation.name, [str(v) for v in op.operation.params],
+                   [c.find_bit(q).index for q in op.qubits]) for op in c.data[:cut]]
+        if (hashlib.sha256(json.dumps(prefix).encode()).hexdigest() != plan["preparation_sha256"]
+                or c.depth() != 5 or c.count_ops().get("cz") != 20):
+            raise ValueError("Preparation mismatch")
     if [c.name for c in pair] != plan["circuits"] or len(pair) != 2:
         raise ValueError("Wrong circuit order")
     return pair, plan
@@ -57,14 +105,16 @@ def validate(definition):
     return native
 
 
-def analyze(raw, plan, uid):
+def analyze(raw, plan, uid, *, calibration=CAL, n_qubits=21):
     counts = raw["counts"]
     if (not raw["success"] or raw["job_id"] != uid or raw["names"] != plan["circuits"]
-            or raw["calibration_ids"] != [str(CAL)]*2 or len(counts) != 2
-            or any(sum(c.values()) != SHOTS for c in counts)):
+            or raw["calibration_ids"] != [str(calibration)]*2 or len(counts) != 2
+            or any(sum(c.values()) != SHOTS for c in counts)
+            or any(len(k) != n_qubits or set(k) - set("01") or type(n) is not int or n < 0
+                   for c in counts for k, n in c.items())):
         raise ValueError("Unexpected job metadata or shot counts")
-    rows = dict(half_credit=asdict(evaluate(*counts, 21, half_credit=True)),
-                two_color=asdict(estimate(*counts, 21)), packing=asdict(evaluate(*counts, 21)))
+    rows = dict(half_credit=asdict(evaluate(*counts, n_qubits, half_credit=True)),
+                two_color=asdict(estimate(*counts, n_qubits)), packing=asdict(evaluate(*counts, n_qubits)))
     return json.loads(json.dumps(rows))
 
 
@@ -79,6 +129,8 @@ def receive(job, run, uid):
 
 
 def audit(folder, plan, *, retrieve=None, offline=False):
+    if folder == REPLACEMENT:
+        replacement_guard(folder)
     if (read(folder/"plan.json") != plan or
             read(folder/"submitted_circuits.json") != read(PILOT/"submitted_circuits.json")[2:]):
         raise ValueError("Series protocol mismatch")
@@ -107,6 +159,12 @@ def audit(folder, plan, *, retrieve=None, offline=False):
         rows.append(row)
     if len(rows) == RUNS:
         summary = {k: summarize([r[k]["score"] for r in rows]) for k in rows[0]}
+        if folder == REPLACEMENT:
+            for key, stats in summary.items():
+                stats["individual_passes"] = sum(row[key]["lower95"] > .5 for row in rows)
+            primary = summary["half_credit"]["pooled_lower95"] > .5
+            summary["half_credit"]["confirmed"] = primary
+            summary["two_color"]["confirmed"] = primary and summary["two_color"]["pooled_lower95"] > .5
         if not offline and not (folder/"summary.json").exists():
             save(folder/"summary.json", summary)
         if (folder/"summary.json").exists() and read(folder/"summary.json") != summary:
@@ -121,19 +179,19 @@ def audit(folder, plan, *, retrieve=None, offline=False):
 
 def execute(backend, folder, *, approved=False, resume=False):
     from iqm.qiskit_iqm.iqm_job import IQMJob
-    if not approved or folder.exists() != resume:
+    if folder != REPLACEMENT or not resume or not approved or not folder.exists():
         raise RuntimeError("Unauthorized or duplicate start")
+    preflight(backend)
     pair, plan = frozen()
     check_current(backend)
     definition = backend.create_circuit_job_definition(pair, shots=SHOTS)
-    native = validate(definition)
-    if not resume:
-        folder.mkdir(exist_ok=False)
-        save(folder/"plan.json", plan)
-        save(folder/"submitted_circuits.json", native)
+    validate(definition)
     rows = audit(folder, plan)
+    if len(rows) != 1:
+        raise RuntimeError("Only runs 02 through 10 authorized")
     for i in range(len(rows)+1, RUNS+1):
         check_current(backend)
+        validate(backend.create_circuit_job_definition(pair, shots=SHOTS))
         validate(definition)
         run = folder/f"run_{i:02}"
         run.mkdir(exist_ok=False)
@@ -152,38 +210,42 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live", action="store_true", help="Check Emerald calibration and payload")
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--submit", action="store_true", help="Start a new 81,920-shot series")
+    parser.add_argument("--series-dir", type=series_folder, default=DEST)
     mode.add_argument("--collect", action="store_true", help="Retrieve existing IDs only")
     mode.add_argument("--resume", action="store_true", help="Authorize remaining jobs after an audit")
     args = parser.parse_args()
-    if (args.submit or args.resume) and not args.live:
+    folder = args.series_dir
+    if args.resume and folder != REPLACEMENT:
+        parser.error("Only explicit replacement resume is permitted")
+    if args.resume and not args.live:
         parser.error("Submission requires --live")
     pair, plan = frozen()
     if args.collect:
         print("Collection only. No submissions.")
-        audit(DEST, plan, retrieve=lambda uid: connect().retrieve_job(uid))
+        audit(folder, plan, retrieve=lambda uid: connect().retrieve_job(uid))
         return
-    rows = audit(DEST, plan, offline=not args.live) if DEST.exists() else []
+    rows = audit(folder, plan, offline=True) if folder.exists() else []
     remaining = RUNS-len(rows)
     print("Emerald | Cluster-21 | QB16 |", remaining, "results outstanding.")
     if not remaining or not args.live:
         print("Offline review. No submission.")
         return
     backend = connect()
-    check_current(backend)
-    validate(backend.create_circuit_job_definition(pair, shots=SHOTS))
-    if not (args.submit or args.resume):
+    if folder == REPLACEMENT:
+        print(preflight(backend))
+    else:
+        check_current(backend)
+        validate(backend.create_circuit_job_definition(pair, shots=SHOTS))
+    if not args.resume:
         print("Live preflight completed. No submission.")
         return
-    if args.resume != DEST.exists():
-        raise SystemExit("Check prior series. No new submission.")
     print(f"Authorize {remaining} paid jobs x 2 circuits x 4096 = {8192*remaining} shots.")
     print("Check project, price, balance and pending jobs. No automatic retries.")
     phrase = f"CONFIRM {remaining} JOBS"
     if input(f"Type {phrase} to spend credits: ") != phrase:
         print("Cancelled.")
         return
-    execute(backend, DEST, approved=True, resume=args.resume)
+    execute(backend, folder, approved=True, resume=args.resume)
 
 
 if __name__ == "__main__":

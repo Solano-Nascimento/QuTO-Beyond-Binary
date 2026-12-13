@@ -1,6 +1,6 @@
 # Part 1 — LAGRANGE Spark (30%)
 
-> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
 
 ## Required task
 
@@ -11,11 +11,12 @@ Prepare at least two qualitatively distinct states entangled on all five qubits,
 | GHZ-5 | Two-setting stabilizer witness | 0.72861328125 | 0.5 | 0.01203503 | 18.99566 | Raw | Central QB3 star, four native CZ gates |
 | GHZ-5 | Full Pauli tomography | 0.794297508 | 0.5 | 0.005146978 | 57.17870 | Raw | Frozen star prefix, 243 settings |
 | GHZ-5 | Mermin score | 12.106250 | 8√2 | 0.142669 | 5.55509 | Raw | Shuffled settings, QB5 context flags |
+| GHZ-5 | Mermin, QB4 timing | 11.875000 | 8√2 | 0.147739 | 3.799207 | Raw | QB4 analyser delayed 60 ns, lower QB5 context contrast |
 | Cluster-5 | Two-color stabilizer witness | 0.58359375 | 0.5 | 0.01707790 | 4.89485 | Raw | Routed star, six native CZ gates, logical readout remapping |
 
 The two witness rows each have ten distinct collected jobs (pilot plus nine follow-ups per state). GHZ uses 20,480 shots; Cluster uses 40,960. Pooled one-sided 95% lower bounds are 0.701771 and 0.571499. GHZ and linear cluster are distinct state families; the cluster has a different bipartite Schmidt rank across an appropriate cut.
 
-**Evidence:** [Part 1 CSV](PART_1.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb).
+**Evidence:** [Part 1 CSV](PART_1.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb).
 
 ## Dedicated Mermin entry
 
@@ -34,13 +35,31 @@ adjusted confidence level. The SPAM model accounts for 80.7% of the
 baseline witness deficit under a transfer assumption. No correction
 was applied. These blocks are outside every confirmation statistic.
 
-## Scoring roadmap
+## QB5 localization and paired timing
+
+Ten [product-state reference jobs](QB5_LOCALIZATION.md) tested spectator rotations and timing with fixed QB5 analysis. Both primary intervals included zero. In a separate [paired experiment](QB5_OPTIMIZATION.md), ten jobs each compared all 32 X/Y contexts at baseline and with the QB4 analyser delayed 60 ns. Each circuit received 512 shots. The total was 327,680 shots. Only the original 16 even-Y settings per arm contribute to Mermin. The other settings extend the context tests. No mitigation or post-selection was applied.
+
+| Paired measure | Baseline | Delayed QB4 |
+|---|---:|---:|
+| Mermin mean | 11.917578125 | 11.875000000 |
+| Sample SD | 0.119159479 | 0.147739128 |
+| Pooled one-sided 95% lower | 11.780745 | 11.738167 |
+| Mean QB5 X contrast by QB4 basis | 0.043262 | 0.019287 |
+| Holm flags per 2,880 comparisons | 2 | 0 |
+
+The signed contrast fell 55.42%. The mean paired decrease in absolute contrast was 0.017822 (95% interval 0.000221 to 0.035423). The score changed by −0.042578 (95% interval −0.213324 to 0.128168). Timing improved the context diagnostic. There is no evidence of a higher Mermin score. The residual targeted contrast still has a positive 95% interval. The paired baseline is a control and is separate from the dedicated prospective series. The optimized CSV entry uses ten delayed-arm values only.
+
+[Reproduce all five rows](../notebooks/part1_lagrange.ipynb) · [Recompute both Mermin tests and diagnostics](../notebooks/ghz5_mermin.ipynb) · [Paired counts](../results/raw/qb5/paired/)
+
+## Assessment against the [organizer rubric](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement#readme)
 
 | Level | Requirement | Evidence status |
 |---|---|---|
-| 3 | Two distinct types certified; error bars and raw results | Recorded; review pilot inclusion and provenance |
-| 4 | Level 3 plus a difficult third state OR a tomography cross-check, reported as a table entry | Ten fresh tomography runs reported separately in the CSV. Grading remains with the organizers. |
-| 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | [Mermin entry](MERMIN.md) exceeds 8√2 with context flags. [Error study](LAGRANGE_ERRORS.md) inconclusive on causation. Organizer review required. |
+| 3 | Two distinct state types with raw evidence and error bars | Supported by GHZ-5 and Cluster-5. Each row uses ten separate jobs. See the [pilot-selection caveat](LIMITATIONS.md). |
+| 4 | Level 3 plus a difficult third state or a tomography cross-check in the table | Supported through the tomography route. Ten fresh acquisitions compare the witness and reconstruction using matched data. The CSV has a separate tomography entry. |
+| 5 | Level 4 plus a device-independent test in the table or experimental identification of the main error source per entry | Submitted for review via the Mermin route. Both numerical violations exceed the quantum biseparable bound under local measurement assumptions. The shared processor leaves those assumptions unresolved. The alternative causal route is unproven. |
+
+The five rows use 50 separate jobs. The error-source and localization studies add 20 diagnostic jobs outside the table. The original tomography pilot remains separate. No claim of unconditional device independence, genuine multipartite nonlocality or a loophole-free Bell test follows from these data.
 
 ## GHZ-5 tomography confirmation
 

@@ -9,11 +9,18 @@ from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata,
 from src.submission_tables import ROOT, build, table
 
 
-@pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 4, 60)])
+@pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 10, 90)])
 def test_submission_archive(part, count, total_jobs):
     series = build(part)
+    if part == 1:
+        # The paired timing study adds one independent arm to the four original rows.
+        optimized, = [s for s in series if s["state"] == "GHZ-5 Mermin timing"]
+        assert optimized["row"][2] == 11.875
+        assert optimized["lower95"] == pytest.approx(11.738166792372201)
+        count += 1
+        total_jobs += 10
     assert len(series) == count
-    assert sum(len(s["job_ids"]) for s in series) == total_jobs
+    assert len({uid for s in series for uid in s["job_ids"]}) == total_jobs
     with (ROOT / f"submission/PART_{part}.csv").open(encoding="utf-8", newline="") as f:
         assert list(csv.reader(f)) == [list(map(str, row)) for row in table(part, series)]
     assert all(len(s["scores"]) == 10 and s["lower95"] > s["row"][3] for s in series)
@@ -68,3 +75,19 @@ def test_pulse_scope_and_units():
     result = pulse_metadata(client, {2: ["QB1", "QB2"]})
     assert set(result) == {fields[0], fields[2]}
     assert result[fields[0]]["unit"] == "s"
+
+
+def test_garnet_scaling_exclusions():
+    from src.garnet_cluster_audit import audit
+    from src.cluster21_runner import audit as emerald
+    ids, stats = audit(15)
+    other, negative = audit(16)
+    screen, pilot = audit("screen")
+    qb8 = emerald(qb8=True)
+    assert len(set(ids + other + screen + qb8["job_ids"])) == 31
+    assert stats["pooled_lower95"] == pytest.approx(.5182179440545126)
+    assert negative["pooled_lower95"] < .5
+    assert pilot["candidate17_half"]["lower"] < .5
+    assert not qb8["statistics"]["half_credit"]["passed"]
+    assert {s["state"] for s in build(2) if s["state"].startswith("Cluster")} == {
+        "Cluster-15", "Cluster-20", "Cluster-21"}

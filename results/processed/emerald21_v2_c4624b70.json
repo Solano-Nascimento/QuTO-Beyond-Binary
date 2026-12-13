@@ -1,0 +1,305 @@
+{
+  "series": "results/raw/cluster_confirmation/emerald21_v2_c4624b70",
+  "backend": "emerald",
+  "snapshot": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+  "layout": [
+    "QB53",
+    "QB49",
+    "QB43",
+    "QB44",
+    "QB50",
+    "QB51",
+    "QB45",
+    "QB37",
+    "QB29",
+    "QB30",
+    "QB22",
+    "QB21",
+    "QB20",
+    "QB12",
+    "QB11",
+    "QB10",
+    "QB18",
+    "QB17",
+    "QB25",
+    "QB24",
+    "QB16"
+  ],
+  "settings": [
+    {
+      "depth": 5,
+      "total_gate_count": 52,
+      "two_qubit_gate_count": 20,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB53",
+          "final": "QB53"
+        },
+        {
+          "logical": 1,
+          "initial": "QB49",
+          "final": "QB49"
+        },
+        {
+          "logical": 2,
+          "initial": "QB43",
+          "final": "QB43"
+        },
+        {
+          "logical": 3,
+          "initial": "QB44",
+          "final": "QB44"
+        },
+        {
+          "logical": 4,
+          "initial": "QB50",
+          "final": "QB50"
+        },
+        {
+          "logical": 5,
+          "initial": "QB51",
+          "final": "QB51"
+        },
+        {
+          "logical": 6,
+          "initial": "QB45",
+          "final": "QB45"
+        },
+        {
+          "logical": 7,
+          "initial": "QB37",
+          "final": "QB37"
+        },
+        {
+          "logical": 8,
+          "initial": "QB29",
+          "final": "QB29"
+        },
+        {
+          "logical": 9,
+          "initial": "QB30",
+          "final": "QB30"
+        },
+        {
+          "logical": 10,
+          "initial": "QB22",
+          "final": "QB22"
+        },
+        {
+          "logical": 11,
+          "initial": "QB21",
+          "final": "QB21"
+        },
+        {
+          "logical": 12,
+          "initial": "QB20",
+          "final": "QB20"
+        },
+        {
+          "logical": 13,
+          "initial": "QB12",
+          "final": "QB12"
+        },
+        {
+          "logical": 14,
+          "initial": "QB11",
+          "final": "QB11"
+        },
+        {
+          "logical": 15,
+          "initial": "QB10",
+          "final": "QB10"
+        },
+        {
+          "logical": 16,
+          "initial": "QB18",
+          "final": "QB18"
+        },
+        {
+          "logical": 17,
+          "initial": "QB17",
+          "final": "QB17"
+        },
+        {
+          "logical": 18,
+          "initial": "QB25",
+          "final": "QB25"
+        },
+        {
+          "logical": 19,
+          "initial": "QB24",
+          "final": "QB24"
+        },
+        {
+          "logical": 20,
+          "initial": "QB16",
+          "final": "QB16"
+        }
+      ],
+      "basis": "cluster_XZXZXZXZXZXZXZXZXZXZX"
+    },
+    {
+      "depth": 5,
+      "total_gate_count": 51,
+      "two_qubit_gate_count": 20,
+      "swap_operations": 0,
+      "physical_mapping": [
+        {
+          "logical": 0,
+          "initial": "QB53",
+          "final": "QB53"
+        },
+        {
+          "logical": 1,
+          "initial": "QB49",
+          "final": "QB49"
+        },
+        {
+          "logical": 2,
+          "initial": "QB43",
+          "final": "QB43"
+        },
+        {
+          "logical": 3,
+          "initial": "QB44",
+          "final": "QB44"
+        },
+        {
+          "logical": 4,
+          "initial": "QB50",
+          "final": "QB50"
+        },
+        {
+          "logical": 5,
+          "initial": "QB51",
+          "final": "QB51"
+        },
+        {
+          "logical": 6,
+          "initial": "QB45",
+          "final": "QB45"
+        },
+        {
+          "logical": 7,
+          "initial": "QB37",
+          "final": "QB37"
+        },
+        {
+          "logical": 8,
+          "initial": "QB29",
+          "final": "QB29"
+        },
+        {
+          "logical": 9,
+          "initial": "QB30",
+          "final": "QB30"
+        },
+        {
+          "logical": 10,
+          "initial": "QB22",
+          "final": "QB22"
+        },
+        {
+          "logical": 11,
+          "initial": "QB21",
+          "final": "QB21"
+        },
+        {
+          "logical": 12,
+          "initial": "QB20",
+          "final": "QB20"
+        },
+        {
+          "logical": 13,
+          "initial": "QB12",
+          "final": "QB12"
+        },
+        {
+          "logical": 14,
+          "initial": "QB11",
+          "final": "QB11"
+        },
+        {
+          "logical": 15,
+          "initial": "QB10",
+          "final": "QB10"
+        },
+        {
+          "logical": 16,
+          "initial": "QB18",
+          "final": "QB18"
+        },
+        {
+          "logical": 17,
+          "initial": "QB17",
+          "final": "QB17"
+        },
+        {
+          "logical": 18,
+          "initial": "QB25",
+          "final": "QB25"
+        },
+        {
+          "logical": 19,
+          "initial": "QB24",
+          "final": "QB24"
+        },
+        {
+          "logical": 20,
+          "initial": "QB16",
+          "final": "QB16"
+        }
+      ],
+      "basis": "cluster_ZXZXZXZXZXZXZXZXZXZXZ"
+    }
+  ],
+  "preparation_sha256": "0ba92cfc5f9b54d1f67c0e2311b64f217d6ec00e92d188a93b7acaba01991629",
+  "cz_order": "even_then_odd",
+  "circuits": [
+    "cluster_XZXZXZXZXZXZXZXZXZXZX",
+    "cluster_ZXZXZXZXZXZXZXZXZXZXZ"
+  ],
+  "native_sha256": [
+    "b2172c6829135caaaf7357c65c7f4394bdd48baa04f634f52bdd2bc3a88993c6",
+    "9e55a3e00043084a1eec0017c426a225f7dafc69d5c314d2b3e122329b9a0c8e"
+  ],
+  "metadata": {
+    "shots": 4096,
+    "heralding": "none",
+    "requested_calibration": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+    "circuits": [
+      {
+        "n": 21,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 21,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      }
+    ]
+  },
+  "runs": 10,
+  "shots_per_circuit": 4096,
+  "total_shots": 81920,
+  "primary": "half_credit",
+  "secondary": "two_color",
+  "rule": "1 for no failures, 0.5 for disjoint failed supports, 0 otherwise. Sum color means minus 1. Test pooled lower95 > 0.5, then two_color.",
+  "penalty95": 0.00855207547673746,
+  "historical_runs_included": 0,
+  "readout_mitigation": false,
+  "postselection": false
+}

@@ -182,14 +182,24 @@ def test_preflight_and_series(tmp_path):
     with pytest.raises(RuntimeError):
         execute(backend, dest)
     submit.assert_not_called()
-    with patch("iqm.qiskit_iqm.iqm_job.IQMJob", job):
-        assert len(execute(backend, dest, approved=True)) == 10
-    assert read(dest/"summary.json")["half_credit"]["mean"] == 1
-    with pytest.raises(RuntimeError):
-        execute(backend, dest, approved=True)
-    assert len(execute(backend, dest, approved=True, resume=True)) == 10
-    assert submit.call_count == 10
-    raw = read(dest/"run_01/raw.json")
+    from shutil import copytree
+    from src.cluster_scale_series import REPLACEMENT
+
+    copytree(REPLACEMENT/"run_01", dest/"run_01")
+    save(dest/"plan.json", plan)
+    save(dest/"submitted_circuits.json", read(PILOT/"submitted_circuits.json")[2:])
+    with patch("src.cluster_scale_series.REPLACEMENT", dest), patch(
+            "iqm.qiskit_iqm.iqm_job.IQMJob", job):
+        with pytest.raises(RuntimeError):
+            execute(backend, dest, approved=True)
+        assert len(execute(backend, dest, approved=True, resume=True)) == 10
+        with pytest.raises(ValueError):
+            execute(backend, dest, approved=True, resume=True)
+    stats = read(dest/"summary.json")["half_credit"]
+    assert stats["mean"] == (9 + 0.5162353515625)/10
+    assert stats["individual_passes"] == 9
+    assert submit.call_count == 9
+    raw = read(dest/"run_02/raw.json")
     for change in (dict(names=raw["names"][::-1]), dict(calibration_ids=[]),
                    dict(counts=[{"0"*21: 4095}]*2), dict(job_id="wrong")):
         with pytest.raises(ValueError):

@@ -68,7 +68,7 @@ def adapt_counts(z_counts: dict[str, int],
         z_counts = {format(int(key, 2) ^ 1, f"0{n}b"): value for key, value in z_counts.items()}
     if target.minus:
         x_counts = {
-            format(int(key, 2) ^ int("1" * n, 2), f"0{n}b"): value
+            format(int(key, 2) ^ 1, f"0{n}b"): value
             for key, value in x_counts.items()
         }
     return estimate_witness(z_counts, x_counts, n)
@@ -87,6 +87,6 @@ def batched_plan(n: int = 10, runs: int = 10, shots_per_setting: int = 1024) -> 
         "total_shots": runs * 8 * shots_per_setting,
         "jobs": runs,
         "primary": "mutually orthogonal GHZ targets",
-        "multiple_testing": "five-percent family-wise budget proposed",
+        "multiple_testing": "Bonferroni alpha 0.0125 per target",
         "submission": "disabled",
     }

@@ -134,3 +134,105 @@ python -m src.cluster_pilot $snapshot --qubits 22 --parallel --shots 4096 --exte
 ```
 
 For live verification alone omit `--submit-one`. Preserve the returned directory. It contains the usual two-color estimate and a separate `half_credit.json`. Check the 22-site half-credit lower limit against 0.5. If planning a fresh ten-job confirmation, the projected minimum mean is 0.5085521. A pilot only screens the candidate and stays outside any fresh series.
+
+### Emerald 21 replacement confirmation (partial)
+
+[Replacement plan](../../results/raw/cluster_confirmation/emerald21_v1_replacement_20261213/plan.json) · [run 01](../../results/raw/cluster_confirmation/emerald21_v1_replacement_20261213/run_01/raw.json)
+
+Job `01a26ded-61df-7208-bf7d-1ad2291de150` returned 4,096 shots per color on calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`. The two settings had 3,043 and 3,054 perfect outcomes and 227 additional outcomes with disjoint failures in total. Half credit gives (6097 + 227/2)/4096 − 1 = 0.5162353515625, with a one-sided 95% lower limit of 0.4891913143. Two-color gives 0.488525390625 with lower limit 0.4614813534. Neither individually passes.
+
+Run the following offline from the repository root. Adding only `--live` requests a hidden token and validates the current calibration and native payload without submitting.
+
+```sh
+python -m src.cluster_scale_series --series-dir results/raw/cluster_confirmation/emerald21_v1_replacement_20261213
+```
+
+The two fixed depth-5 circuits each use 20 CZ and zero swaps. The preparation SHA-256 is `da3b72fccd49e665b8ee65a3b46f2d8d2173180ac7129b64143d96deeb54300a`. Nine sequential jobs remain (73,728 shots). Verify operator handoff, replacement rationale, pending jobs, device limits, account and cost before requesting spending approval. The old archive contains a sixth ID without a local result. Its status cannot be inferred. Exclude all original jobs and the screening pilot. An outcome-dependent restart would compromise confirmatory interpretation.
+
+Keep all ten replacement runs. Test the half-credit mean minus sqrt(ln(20)/(4096 × 10)) strictly above 0.5, then test two-color under the same rule. Report sample SD, (mean − 0.5)/SD when defined, and individual lower-limit passes. No submission row at this stage. On interruption inspect the saved intent and provider history. Use collection only for known IDs. Never retry an uncertain dispatch.
+
+### Fresh Emerald Cluster-21 confirmation on c4624b70
+
+The old calibration expired. Both earlier series stay separate, including the unresolved original job 06. Neither contributes observations to this new series. Their replacement rationale remains unknown. Preserve this history when interpreting any future confirmation.
+
+[Live preflight manifest](../../results/processed/emerald21_v2_c4624b70.json) · [Native instructions](../../results/processed/emerald21_v2_c4624b70.native.json)
+
+Two live checks agreed on the fixed 21-site path, 20 CZ edges, depth 5, no swaps and the two 21-bit measurement maps. The only instruction difference from the previous design was PRX angle rounding by 2⁻⁵² radians. The fresh hashes are pinned exactly. No extra screening pilot is planned. Calibration changes can still change physical performance.
+
+Use the v2 notebook in a clean LAGRANGE kernel, then verify the saved protocol before any spending decision.
+
+```python
+from src import cluster21_fresh as f
+assert f.preflight(emerald_v2) == f.read(f.MANIFEST)
+```
+
+Ten fresh independent jobs each contain both colors at 4,096 shots each. Retain all outcomes. Half-credit passes if the ten-job mean exceeds 0.5085520754767375. Test two-color second only after that pass. Report each score, sample SD, challenge margin, pooled lower limit and individual passes. No mitigation or outcome-based stopping.
+
+Dashboard limits of 100 circuits, 20,000 shots per circuit and 2,000,000 total cover this 81,920-shot design. For planning only, the [earlier Emerald GHZ acquisition](../../results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) took 7.216939 QPU seconds for 8,192 shots across two jobs. Scaling by shots gives 72.17 seconds or 54.13 credits at 0.75 credits/s. Circuit, calibration, billing and job overhead differ. This is neither a quote nor an upper bound.
+
+No dispatch from this preflight. Require verified account balance, project job history and exclusive handoff, a spending limit and explicit authorization. Before each job revalidate the calibration and exact fingerprints. Persist intent before dispatch and ID immediately afterward. Stop on ambiguity, duplicate, resource or metadata mismatch without retrying.
+
+#### v2 dispatch and recovery
+
+[Runner](../../src/cluster21_runner.py) is inert on import. The earlier series CLI does not dispatch v2. Use only one operator and one working copy. Verify the dashboard for completed and pending v2 jobs and obtain explicit authorization before dispatch. The runner requires the approval phrase, dashboard clearance and the reviewed completed count (zero initially). Do not use the historical calibration notebook.
+
+The operator designated 80 credits as an alert and authorized the ten jobs within the available balance. Before each dispatch, estimated past spend plus the remaining job count times the larger of 8 credits or the highest observed job estimate must fit the authorized balance. The first job thus has an 8-credit planning allowance. Timing comes from execution start and end events. Missing or inconsistent timing blocks continuation. Execution time may differ from billable time. A local projection cannot enforce a hard provider debit cap or stop an in-flight job. Require a provider limit if an absolute ceiling is necessary.
+
+Use these non-dispatch operations from the repository root.
+
+```python
+from src import cluster21_runner as runner
+state = runner.audit()  # offline
+# Only for interrupted collection with an archived provider ID:
+# state = runner.audit(recover_backend=emerald_v2)
+```
+
+Inspect the archive and dashboard again before explicitly resuming at the exact completed count. An intent without ID or a corrupt record requires manual reconciliation. Never remove an intent to repeat a dispatch. Retain every completed result regardless of score. Final statistics are available from the offline audit even if interrupted before the summary write.
+
+### Completed v2 series
+
+[Raw records and statistics](../../results/raw/cluster_confirmation/emerald21_v2_c4624b70) · [Part 2 report](../../submission/PART_2_RESONANCE.md)
+
+Ten unique jobs returned 81,920 shots. After job 01 a stale notebook import interrupted analysis. Reloading the module recovered the already saved result and dispatch continued at 02. No job was retried. The primary pooled bound passed (0.51295671, 2/10 individual passes). The secondary bound failed (0.48397722, 0/10). Execution timelines total 34.010195 seconds, about 25.51 credits at the reported rate. Actual invoice unavailable.
+
+### Matched Cluster-22 screening on Emerald c4624b70
+
+[Plan](../../results/processed/cluster22_matched_c4624b70/plan.json) · [Native circuits](../../results/processed/cluster22_matched_c4624b70/native.json)
+
+One job contains the confirmed 21-site control, its QB15 extension and its QB8 extension, in that order. Each pair uses 4,096 shots per color. The previous unsuccessful 22-site path is excluded. Both extensions use 21 CZ in two layers at depth five without routing. Assignment errors are for constant readout. Initialization values are model estimates, with no heralding or mitigation in the acquisition.
+
+| Added tip | CZ error from QB16 | Initialization error | Assignment error |
+|---|---:|---:|---:|
+| QB15 | 2.0258% | 0.6051% | 1.36% |
+| QB8 | 0.4743% | 0.6875% | 0.69% |
+
+Before acquisition, require control half-credit score > 0.5 and candidate half-credit score > 0.5085520754767375. This projects the ten-job Hoeffding penalty and does not establish certification. Select the highest eligible score, breaking exact ties toward QB8 for its lower CZ and assignment errors. Two-color is secondary only. No pilot counts enter confirmation. A selected path still requires ten fresh independent jobs and a pooled lower limit above 0.5.
+
+[Matched pilot archive](../../results/raw/cluster_batches/cluster22_matched_c4624b70) · [Unsubmitted confirmation plan](../../results/processed/cluster22_matched_c4624b70/confirmation.json)
+
+Job `01a26e39-b399-750d-b30a-576791c92a12` returned all 24,576 shots on the frozen calibration. Execution took 12.835630 seconds (estimated 9.63 credits). The screening protocol was committed at f62326f before dispatch.
+
+| Path | Half-credit | Lower 95% | Two-color | Lower 95% |
+|---|---:|---:|---:|---:|
+| 21 control | 0.512817 | 0.485773 | 0.484131 | 0.457087 |
+| 22 via QB15 | 0.491699 | 0.464655 | 0.462891 | 0.435847 |
+| 22 via QB8 | 0.520386 | 0.493342 | 0.490234 | 0.463190 |
+
+QB8 passed screening. No individual bound exceeded 0.5. This comparison cannot attribute the difference to the added CZ alone. The selected score may reflect favorable sampling. The ten separate QB8 definitions from `src.cluster22_matched.confirmation()` require 81,920 new shots. Scaling the pilot by shots gives about 42.8 seconds or 32.09 credits before variation in job overhead. Require new authorization, current calibration and duplicate checks before execution.
+
+### Fresh QB8 confirmation outcome
+
+[Ten fresh acquisitions](../../results/raw/cluster_confirmation/emerald22_qb8_c4624b70) · [Per-run and pooled statistics](../../results/raw/cluster_confirmation/emerald22_qb8_c4624b70/summary.json)
+
+The frozen QB8 series completed on Emerald calibration `c4624b70-b1e9-4087-b01e-8aee0dd59b8e`. All 10 distinct jobs used both settings at 4,096 shots each (81,920 shots). The matched pilot was excluded. No retries, mitigation, post-selection or outcome-based stopping occurred.
+
+| Score | Mean | Sample SD | Margin | Pooled lower 95% | Individual passes |
+|---|---:|---:|---:|---:|---:|
+| Half-credit | 0.50533447 | 0.00909987 | 0.58621 | 0.49678240 | 0/10 |
+| Two-color (descriptive) | 0.47531738 | 0.00988858 | −2.49607 | 0.46676531 | 0/10 |
+
+The primary mean missed the required 0.50855208 by 0.00321760 after accounting for the frozen Hoeffding penalty. This series did not certify 22-party GME. The secondary test was gated on primary success. No official result was added. Cluster-21 remains the largest confirmed target.
+
+The ten provider execution intervals sum to 35.010977 seconds. At 0.75 credits per second the implied debit is 26.26 credits. Run 01 reports just 0.048386 seconds despite two complete histograms. Treat the cost as approximate pending billing reconciliation. The original timing records are preserved.
+
+Reproduce offline with `from src.cluster21_runner import audit` and `audit(qb8=True)["statistics"]`. The independent recount in `tests/test_cluster22_matched.py` checks both scores against the individual bit strings.
