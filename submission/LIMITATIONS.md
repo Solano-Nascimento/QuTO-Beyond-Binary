@@ -18,6 +18,8 @@ conditional. The earlier fidelity witnesses also rely on trusted settings.
 
 ## Pilot inclusion
 
+**Multiple comparisons.** We explored several sizes, layouts and witnesses. We excluded the selection pilots from the fresh Cluster-14, Cluster-15 and Cluster-16 series on Garnet and the fresh Cluster-21 and Cluster-22 series on Emerald. Their pointwise limits do not assign 95% confidence to the largest result selected across all experiments. The eight [Cluster-12 targets](../docs/research/CLUSTER_FLEXIBILITY.md) use a separate simultaneous 95% Bonferroni bound and exclude their pilot.
+
 LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, include a pilot in the reported ten-run set. Protocol matching is not a substitute for documenting the decision to continue. GHZ-5's pilot-selection policy was not recorded prospectively; nine follow-ups alone average 0.72840712. Cluster-5's nine follow-ups alone average approximately 0.58523. The nine-run sensitivity results do not meet the ten-run reporting requirement. Review selection effects and disclose the actual policy before submission.
 
 ## Provenance

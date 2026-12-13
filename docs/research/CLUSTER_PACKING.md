@@ -1,5 +1,8 @@
 # Two-setting GME test for linear clusters
 
+**13 Dec 2026 | [Final data and decision rule](../../submission/final_review/README.md)** Emerald Cluster-22 confirmed with 960 fresh random stabilizer draws across ten jobs. Mean 0.620573, pointwise lower 0.541572. Eight Garnet targets and both Emerald grids confirmed. All acquisitions complete. Older queue instructions below are historical.
+
+
 We use the same two global measurements as the [two-color witness](../../src/cluster_two.py). The new score retains information about **which** stabilizers fail. It can certify genuine multipartite entanglement (GME) under trusted measurements. It does **not** lower-bound fidelity. The biseparable threshold is $1/2$.
 
 ## What to compute

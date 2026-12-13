@@ -1,0 +1,190 @@
+{
+  "mode": "dd",
+  "config": {
+    "proxy": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+    "tree": [
+      "QB36",
+      "QB35",
+      "QB44",
+      "QB43",
+      "QB50",
+      "QB34",
+      "QB26",
+      "QB18",
+      "QB37",
+      "QB49",
+      "QB29",
+      "QB30",
+      "QB33",
+      "QB25",
+      "QB53",
+      "QB22"
+    ],
+    "parents": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      5,
+      6,
+      0,
+      3,
+      8,
+      10,
+      5,
+      12,
+      9,
+      11
+    ],
+    "grids": [
+      [
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB8",
+        "QB16",
+        "QB24"
+      ],
+      [
+        "QB3",
+        "QB9",
+        "QB17",
+        "QB25",
+        "QB33",
+        "QB4",
+        "QB10",
+        "QB18",
+        "QB26",
+        "QB34"
+      ]
+    ]
+  },
+  "calibration": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+  "shots": 4096,
+  "batches": [
+    [
+      false,
+      0,
+      4
+    ],
+    [
+      true,
+      0,
+      4
+    ],
+    [
+      true,
+      0,
+      4
+    ],
+    [
+      false,
+      0,
+      4
+    ]
+  ],
+  "rows": [
+    {
+      "label": "ghz14_0",
+      "tag": "ghz14",
+      "path": [
+        "QB36",
+        "QB35",
+        "QB44",
+        "QB43",
+        "QB50",
+        "QB34",
+        "QB26",
+        "QB18",
+        "QB37",
+        "QB49",
+        "QB29",
+        "QB30",
+        "QB33",
+        "QB25"
+      ],
+      "cz": 13,
+      "depth": 11,
+      "prefix": "492d75a43b0c2caf",
+      "fingerprint": "42afbf9667a16e46"
+    },
+    {
+      "label": "ghz14_1",
+      "tag": "ghz14",
+      "path": [
+        "QB36",
+        "QB35",
+        "QB44",
+        "QB43",
+        "QB50",
+        "QB34",
+        "QB26",
+        "QB18",
+        "QB37",
+        "QB49",
+        "QB29",
+        "QB30",
+        "QB33",
+        "QB25"
+      ],
+      "cz": 13,
+      "depth": 12,
+      "prefix": "492d75a43b0c2caf",
+      "fingerprint": "1afaf1b75ddd3edf"
+    },
+    {
+      "label": "ghz15_0",
+      "tag": "ghz15",
+      "path": [
+        "QB36",
+        "QB35",
+        "QB44",
+        "QB43",
+        "QB50",
+        "QB34",
+        "QB26",
+        "QB18",
+        "QB37",
+        "QB49",
+        "QB29",
+        "QB30",
+        "QB33",
+        "QB25",
+        "QB53"
+      ],
+      "cz": 14,
+      "depth": 11,
+      "prefix": "ba5ca56f43b83b78",
+      "fingerprint": "a1388d9f8c77aadb"
+    },
+    {
+      "label": "ghz15_1",
+      "tag": "ghz15",
+      "path": [
+        "QB36",
+        "QB35",
+        "QB44",
+        "QB43",
+        "QB50",
+        "QB34",
+        "QB26",
+        "QB18",
+        "QB37",
+        "QB49",
+        "QB29",
+        "QB30",
+        "QB33",
+        "QB25",
+        "QB53"
+      ],
+      "cz": 14,
+      "depth": 12,
+      "prefix": "ba5ca56f43b83b78",
+      "fingerprint": "1711f557dbe48895"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Experiment,Score,Lower,Threshold,Test
+Mermin-6,0.779052734375,0.7474363487437129,0.7071067811865475,"Conditional, simultaneous"
+Mermin-7,0.7513427734375,0.728986612761008,0.7071067811865475,"Conditional, simultaneous"
+Mermin-8,0.7127685546875,0.6969603618718565,0.7071067811865475,"Conditional, simultaneous"
+Cluster-22 random,0.61962890625,0.5431368177912245,0.5,"Pointwise, one pilot"
