@@ -1,30 +1,36 @@
-# Reproducing the results offline
+# Reproduce the two submission notebooks offline
 
-The GHZ-13 mock can replay archived QPY for floating-point roundoff. It compares instructions, operands and angles, verifies the QPY hash and rechecks native fingerprints. Live checks retain the original strict comparison.
+Use a complete checkout of [feature/ghz](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz) with the original directory structure. Both notebooks import local modules from `src/` and read archived data from `results/` and `submission/`, including `submission/final_review/`. Downloading only the notebooks or CSVs is insufficient. Neither notebook needs credentials, provider access or a calibration download.
 
-> **13 December 2026** · [Public submission branch](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/tree/feature/ghz)
+## Environment
 
-Use a complete local clone, from the repository root, and the team Python 3.12 environment. Existing team documents report Qiskit 2.1.2, Aer 0.17.2, IQM adapter, NumPy, pandas and pytest; adapter versions differ across environments. Consult [environment notes](../docs/team/TEAM_HANDOFF.md) and [cluster setup](../docs/research/README_CLUSTER.md). A locked dependency file is not supplied in this proposal.
+The tested Python 3.12 environment used Qiskit 2.1.2, qiskit-aer 0.17.1, iqm-client 37.0.0 (including the IQM Qiskit adapter), NumPy 2.5.5, SciPy 1.18.1, pandas 3.1.2, Matplotlib 3.11.2, pylatexenc 2.11 and nbconvert 7.17.2. Jupyter needs an IPython kernel in the same environment. These are observed versions, not a dependency lock. Use pytest for the optional tests.
 
-Only run explicitly offline commands and analysis notebooks. Some historical notebooks or command-line scripts submit live hardware jobs; do not execute all cells indiscriminately. No credentials are needed to analyze archived counts. Never commit token files or .env.
+## Execution
 
-## LAGRANGE
-
-From the repository root:
+Activate the environment and run from the repository root. Use a fresh kernel for each notebook, with assertions enabled. The commands write copies to a temporary directory and leave the checked-in notebooks and tables unchanged.
 
 ```bash
-python -m src.cluster5_audit
-python -m pytest -q tests/test_cluster5_audit.py tests/test_cluster_two.py
+out=$(mktemp -d)
+python -m jupyter nbconvert --to notebook --execute \
+  --ExecutePreprocessor.kernel_name=python3 --ExecutePreprocessor.timeout=600 \
+  --output-dir="$out" notebooks/part1_lagrange.ipynb notebooks/part2_resonance.ipynb
+echo "$out"
 ```
 
-The audit regenerates the derived Part 1 and per-job cluster CSVs in the local working copy. To inspect without rewriting tracked outputs, use a disposable clone or read the archived CSVs. These commands do not submit QPU jobs.
+Alternatively select that environment in Jupyter and run each notebook from the first cell. Avoid batch execution of other notebooks, which include live acquisition code. The [table builder](../src/submission_tables.py) is imported directly because running it as a script rewrites CSVs.
 
-Evidence: [Official Part 1 CSV](PART_1.csv), [audit code](../src/cluster5_audit.py), [GHZ offline notebook (PR #5)](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb).
+| Notebook | Expected checks |
+|---|---|
+| [LAGRANGE](../notebooks/part1_lagrange.ipynb) | Five [official rows](PART_1.csv), 50 distinct jobs. Separate controls, tomography and matched witness comparison. GHZ drawings replay archived instructions. Cluster drawings reproduce depth, CZ count and wiring on a simulated star, but their gate hashes differ from the manifest. The scores use archived counts. |
+| [Resonance](../notebooks/part2_resonance.ipynb) | Ten [official rows](PART_2.csv), 90 distinct jobs. Four GHZ targets share ten jobs. The failed fixed-setting tests and the eleven [supplemental rows](final_review/confirmation_runs.csv) are audited separately. |
 
-## Resonance
+Inspect `series` in either notebook for job identifiers. See the [experiment index](../docs/EXPERIMENT_INDEX.md) for missing records, pilot inclusion and historical studies. The [tomography confirmation](../notebooks/ghz5_tomography_confirmation.ipynb) provides the detailed paired analysis.
 
-Use the [GHZ archive reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb) in a complete checkout of `feature/ghz`. Its GHZ-14 audit reads team archives locally or falls back to a pinned Git commit; a shallow clone or a ZIP lacking those archives can fail. The [combined Part 2 notebook](../notebooks/part2_resonance.ipynb) checks ten rows from 90 distinct jobs, including four targets that share ten jobs.
+## Optional offline checks
 
-Run `python -m src.submission_tables` to regenerate both CSVs from the original archives. Then run [Part 1](../notebooks/part1_lagrange.ipynb) and [Part 2](../notebooks/part2_resonance.ipynb) in fresh kernels. Each notebook compares every exported field and lists the job IDs. Use the complete repository with Python 3.12, Qiskit, Aer, iqm-client, NumPy, pandas, Matplotlib and Jupyter. The analysis uses no calibration download or provider credentials.
-
-Further references: [tomography protocol](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/results/processed/ghz/GHZ5_TOMOGRAPHY.md), [offline tomography notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz5_tomography.ipynb) (synthetic validation only), [GHZ workflow](../docs/research/README_GHZ.md), [cluster workflow](../docs/research/README_CLUSTER.md), and [Experiment index](../docs/EXPERIMENT_INDEX.md).
+```bash
+python -m pytest -q tests/test_submission_tables.py tests/test_cluster5_audit.py \
+  tests/test_ghz5_mermin.py tests/test_tomography_series.py tests/test_qb5.py
+python -m src.final_cluster_audit
+```

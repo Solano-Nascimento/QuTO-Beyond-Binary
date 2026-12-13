@@ -1,13 +1,11 @@
-# Team contributions and coordination
+# Team contributions
 
-> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
+The [experiment index](EXPERIMENT_INDEX.md) records outcomes. The [team tracker](team/TEAM_PROGRESS.md) and [handoff](team/TEAM_HANDOFF.md) document how work was shared.
 
-Based on the [team tracker](team/TEAM_PROGRESS.md) and [technical handoff](team/TEAM_HANDOFF.md); not an exclusive attribution of shared work. Review with all three members.
+| Member | Principal contributions |
+|---|---|
+| Bereke | GHZ circuits, witness validation and archive reconciliation. Completed the LAGRANGE tomography pilot and ten fresh repetitions, Mermin confirmation, error controls and QB5 timing study. Integrated the Garnet GHZ basis experiment and Emerald Cluster-21 and fixed-setting Cluster-22 series. |
+| Bekzhan | Hardware connectivity and edge benchmarking, layout and tree preparation, execution and statistics infrastructure. Ran routed LAGRANGE Cluster-5 and Garnet GHZ-14 and contributed hardware comparisons and readout studies. |
+| Solano | Modular GHZ estimator and derivation, cluster witnesses, Cluster-5 audit and Part 1 draft. Developed cluster scaling and confirmation studies, graph families and randomized stabilizer analysis. |
 
-| Member | Principal contributions | Remaining responsibility |
-|---|---|---|
-| Bereke | GHZ preparation and witness implementation, LAGRANGE GHZ-5 and Garnet GHZ analysis, modular-witness validation with Solano, GHZ evidence reconciliation, tomography implementation/preflight | Complete authorized tomography, document statistical limitations and assist final submission |
-| Bekzhan | Hardware connectivity and edge benchmarking, fixed-layout/tree preparation, runner and statistics infrastructure, GHZ-14 and routed LAGRANGE Cluster-5 hardware execution | Readout-aware GHZ-15, controlled hardware comparisons, coordinate resource usage and final hardware tables |
-| Solano | Modular GHZ estimator/derivation, cluster witnesses, Emerald cluster scaling/confirmation, Cluster-5 audit and Part 1 draft | Cluster notebook, error analysis, mathematical review and integration |
-
-Shared priorities: integrate approved work, preserve raw experimental evidence, finish organizer-format tables and notebooks, agree on final form answers. Avoid duplicate QPU submissions and keep credentials outside Git. This is a documentation-only proposal.
+The team combined raw-count audits, proofs, notebooks and submission tables. The [supplemental packet](../submission/final_review/README.md) records later evidence separately from the official CSVs.

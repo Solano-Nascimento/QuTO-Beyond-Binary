@@ -51,7 +51,7 @@ See the [submission checklist](submission/README.md), [experiment index](docs/EX
 
 Both notebooks reproduce the raw CSVs offline. [GHZ-5 tomography](notebooks/ghz5_tomography_confirmation.ipynb) uses ten fresh jobs and excludes its exploratory pilot. Review the [draft answers](submission/FORM_ANSWERS.md), confirm public access to the published files and verify the live form before submission.
 
-[Scale limits](submission/PART_2_RESONANCE.md#what-scales-and-where-it-stops) · Ten fresh runs each at Cluster-16 and Cluster-22 were inconclusive. The Cluster-14 confirmation archive is unavailable. These three cases stay outside the certified table.
+[Scale limits](submission/PART_2_RESONANCE.md#what-scales-and-where-it-stops) · The fixed-setting Cluster-16 and Cluster-22 tests were inconclusive. A [separate randomized Cluster-22 series](submission/final_review/README.md) passed outside the official CSV. The Cluster-14 confirmation archive is unavailable. These three cases stay outside the certified table.
 
 ## Team
 

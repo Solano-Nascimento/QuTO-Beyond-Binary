@@ -1,5 +1,9 @@
 ## Bereke's Update
 
+### Offline submission review
+
+Reproduced both official tables from archived counts and checked the eleven supplemental rows separately. Added Part 1 derivations, native circuit views, uncertainty plots and diagnostic contrasts. The reconstructed Cluster-5 diagrams match archived metrics but differ in hash. Clarified the two Cluster-22 protocols and missing Cluster-14 evidence. Both notebooks executed and 51 focused tests passed. No hardware activity or changes to the archive and official tables.
+
 ### P0.4 · Part 2 final evidence
 
 Merged approved PRs #21 and #22 and used 8cf57a0 as the integration base. Added the verified Cluster-15 result. The official table contains ten rows and 90 unique jobs. Cluster-14 lacks its raw archive. Cluster-16 and Cluster-22 missed their pooled thresholds. Both Part 2 notebooks reproduce the canonical CSV offline. No hardware activity. The proposed 30% scale and 10% flexibility split remains pending team approval.
