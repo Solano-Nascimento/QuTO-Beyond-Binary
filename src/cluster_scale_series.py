@@ -105,16 +105,16 @@ def validate(definition):
     return native
 
 
-def analyze(raw, plan, uid, *, calibration=CAL):
+def analyze(raw, plan, uid, *, calibration=CAL, n_qubits=21):
     counts = raw["counts"]
     if (not raw["success"] or raw["job_id"] != uid or raw["names"] != plan["circuits"]
             or raw["calibration_ids"] != [str(calibration)]*2 or len(counts) != 2
             or any(sum(c.values()) != SHOTS for c in counts)
-            or any(len(k) != 21 or set(k) - set("01") or type(n) is not int or n < 0
+            or any(len(k) != n_qubits or set(k) - set("01") or type(n) is not int or n < 0
                    for c in counts for k, n in c.items())):
         raise ValueError("Unexpected job metadata or shot counts")
-    rows = dict(half_credit=asdict(evaluate(*counts, 21, half_credit=True)),
-                two_color=asdict(estimate(*counts, 21)), packing=asdict(evaluate(*counts, 21)))
+    rows = dict(half_credit=asdict(evaluate(*counts, n_qubits, half_credit=True)),
+                two_color=asdict(estimate(*counts, n_qubits)), packing=asdict(evaluate(*counts, n_qubits)))
     return json.loads(json.dumps(rows))
 
 

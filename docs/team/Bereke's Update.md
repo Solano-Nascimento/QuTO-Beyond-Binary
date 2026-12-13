@@ -111,3 +111,7 @@ Froze the control and both QB16 extensions on c4624b70 with native payloads, cal
 ### Cluster-22 pilot outcome
 
 One authorized Emerald job returned all six histograms. QB8 passed screening at 0.520386, lower limit 0.493342. QB15 failed screening. No certification claim or CSV change. Prepared ten unsubmitted QB8 definitions excluding the pilot. Three focused tests passed. [Recorded outcomes](../research/CLUSTER_PACKING.md#matched-cluster-22-screening-on-emerald-c4624b70).
+
+### Fresh Cluster-22 QB8 series complete
+
+All ten fresh Emerald jobs returned 81,920 shots under the pinned calibration. The pilot was excluded. Half-credit mean 0.505334, lower bound 0.496782. Certification failed, so Cluster-21 remains the largest official result. All 18 focused tests passed, including independent recounts and submission checks. [Full outcome and billing caveat](../research/CLUSTER_PACKING.md#fresh-qb8-confirmation-outcome).

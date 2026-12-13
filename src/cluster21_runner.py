@@ -1,4 +1,4 @@
-"""Fresh Emerald v2 only. Imported functions, no submission on import or CLI."""
+"""Fresh Emerald 21 and QB8 22. Imported functions, no submission on import or CLI."""
 from dataclasses import asdict
 from hashlib import sha256
 import json
@@ -15,6 +15,9 @@ from src.cluster21_fresh import (MANIFEST, NATIVE, SERIES, SNAPSHOT, current,
 from src.cluster_scale_series import analyze, now, summarize
 
 PLAN_HASH = "207406d9d6937a9ff432f96b8f928142caad244e32cfab575a1010244c2a40c8"
+HASH22 = "b73ce7ec716c86a32ece185022b066f4807276e5daa7de480332f1a3056556ba"
+SERIES22 = SERIES.parent/"emerald22_qb8_c4624b70"
+APPROVAL22 = "EMERALD QB8 FRESH TEN"
 ALERT, RATE = 80, 0.75
 APPROVAL = "APPROVE EMERALD C4624B70 10 JOBS WITHIN BALANCE"
 
@@ -28,7 +31,17 @@ def record(path, data):
         os.fsync(stream.fileno())
 
 
-def frozen():
+def frozen(*, qb8=False):
+    if qb8:
+        from src.cluster22_matched import OUT, confirmation
+        content = (OUT/"confirmation.json").read_bytes()
+        jobs, plan = confirmation()
+        if sha256(content).hexdigest() != HASH22 or plan != json.loads(content) or plan["tip"] != "QB8":
+            raise ValueError("Frozen QB8 plan changed")
+        plan["layout"] = plan["experiment"]["layout"]
+        plan["metadata"] = job_metadata(jobs[0], [plan["layout"]])
+        verify(jobs[0], plan)
+        return plan, jobs[0]
     content = MANIFEST.read_bytes()
     if sha256(content).hexdigest() != PLAN_HASH:
         raise ValueError("Frozen plan changed")
@@ -43,13 +56,13 @@ def frozen():
 
 
 def verify(definition, plan):
-    if ([digest(asdict(c)) for c in definition.circuits] != NATIVE
+    if ([digest(asdict(c)) for c in definition.circuits] != plan["native_sha256"]
             or definition.calibration_set_id != SNAPSHOT or definition.qubit_mapping
             or job_metadata(definition, [plan["layout"]]) != plan["metadata"]):
         raise ValueError("Native payload mismatch")
 
 
-def collect(backend, folder, uid, tracker=None):
+def collect(backend, folder, uid, tracker=None, *, qb8=False):
     """Read an existing ID only. Never dispatch or cancel."""
     job = backend.retrieve_job(uid) if tracker is None else IQMJob(backend, tracker)
     if str(job.job_id()) != uid:
@@ -61,7 +74,7 @@ def collect(backend, folder, uid, tracker=None):
                calibration_ids=[str(r.calibration_set_id) for r in result.results],
                collected_utc=now()))
     tracker = job._job_tracker
-    verify(tracker.payload(), read(MANIFEST))
+    verify(tracker.payload(), frozen(qb8=qb8)[0])
     events = tracker.job_data.timeline
     starts = [e.timestamp for e in events if e.status == "execution_started"]
     ends = [e.timestamp for e in events if e.status == "execution_ended"]
@@ -71,30 +84,32 @@ def collect(backend, folder, uid, tracker=None):
            end=ends[0].isoformat(), seconds=(ends[0]-starts[0]).total_seconds()))
 
 
-def audit(*, recover_backend=None):
+def audit(*, recover_backend=None, qb8=False):
     """Offline by default. Optional recovery reads known jobs only."""
-    plan, _ = frozen()
+    plan, _ = frozen(qb8=qb8)
+    series = SERIES22 if qb8 else SERIES
+    manifest_hash = HASH22 if qb8 else PLAN_HASH
     rows, costs, ids = [], [], []
-    if SERIES.is_symlink():
+    if series.is_symlink():
         raise ValueError("Unexpected archive link")
-    for i, folder in enumerate(sorted(SERIES.glob("run_*")), 1):
+    for i, folder in enumerate(sorted(series.glob("run_*")), 1):
         if i > 10 or folder.is_symlink() or folder.name != f"run_{i:02}":
             raise ValueError("Unexpected series structure")
         if not (folder/"job.json").exists():
             raise RuntimeError("Ambiguous dispatch. Inspect provider history. Never resubmit")
         intent = read(folder/"intent.json")
-        if ((intent["index"], intent["manifest"], intent["shots"]) != (i, PLAN_HASH, 8192)
-                or intent["snapshot"] != str(SNAPSHOT) or intent["native_sha256"] != NATIVE):
+        if ((intent["index"], intent["manifest"], intent["shots"]) != (i, manifest_hash, 8192)
+                or intent["snapshot"] != str(SNAPSHOT) or intent["native_sha256"] != plan["native_sha256"]):
             raise ValueError("Wrong intent")
         uid = read(folder/"job.json")["job_id"]
-        if str(UUID(uid)) != uid or uid in ids:
+        if str(UUID(uid)) != uid or uid in ids or uid == plan.get("excluded_pilot"):
             raise ValueError("Invalid or repeated job ID")
         ids.append(uid)
         if not (folder/"usage.json").exists():
             if recover_backend is None:
                 raise RuntimeError("Known ID pending. Use collection only")
-            collect(recover_backend, folder, uid)
-        row = analyze(read(folder/"raw.json"), plan, uid, calibration=SNAPSHOT)
+            collect(recover_backend, folder, uid, qb8=qb8)
+        row = analyze(read(folder/"raw.json"), plan, uid, calibration=SNAPSHOT, n_qubits=22 if qb8 else 21)
         usage = read(folder/"usage.json")
         seconds = usage["seconds"]
         if usage["job_id"] != uid or not isfinite(seconds) or seconds <= 0:
@@ -123,33 +138,35 @@ def budget(costs, available):
         print("Above planning estimate, projected credits", projected, flush=True)
 
 
-def execute(backend, *, approval=None, dashboard_clear=False, completed=0, available=80):
+def execute(backend, *, approval=None, dashboard_clear=False, completed=0, available=80, qb8=False):
     """Explicit start or resume at reviewed index. Never retry interrupted dispatch."""
-    if approval != APPROVAL or dashboard_clear is not True:
+    if approval != (APPROVAL22 if qb8 else APPROVAL) or dashboard_clear is not True:
         raise PermissionError("Requires spending approval and dashboard duplicate check")
-    plan, definition = frozen()
-    state = audit()
-    if completed != len(state["rows"]) or (completed == 0 and SERIES.exists()):
+    plan, definition = frozen(qb8=qb8)
+    series = SERIES22 if qb8 else SERIES
+    manifest_hash = HASH22 if qb8 else PLAN_HASH
+    state = audit(qb8=qb8)
+    if completed != len(state["rows"]) or (completed == 0 and series.exists()):
         raise RuntimeError("Review archive before resuming")
     for i in range(completed+1, 11):
         budget(state["estimated_credits"], available)
         current(backend)
         verify(definition, plan)
         if i == 1:
-            SERIES.mkdir(exist_ok=False)
-        folder = SERIES/f"run_{i:02}"
+            series.mkdir(exist_ok=False)
+        folder = series/f"run_{i:02}"
         folder.mkdir(exist_ok=False)
-        record(folder/"intent.json", dict(index=i, manifest=PLAN_HASH, shots=8192,
-               created_utc=now(), snapshot=str(SNAPSHOT), native_sha256=NATIVE))
+        record(folder/"intent.json", dict(index=i, manifest=manifest_hash, shots=8192,
+               created_utc=now(), snapshot=str(SNAPSHOT), native_sha256=plan["native_sha256"]))
         tracker = backend.client.submit_circuit_job(definition)
         uid = str(tracker.job_id)
         record(folder/"job.json", dict(job_id=uid))
         print(i, uid, flush=True)
-        if uid in state["job_ids"]:
+        if uid in state["job_ids"] or uid == plan.get("excluded_pilot"):
             raise RuntimeError("Repeated job ID")
-        collect(backend, folder, uid, tracker)
-        state = audit()
+        collect(backend, folder, uid, tracker, qb8=qb8)
+        state = audit(qb8=qb8)
         print("Estimated cumulative credits", sum(state["estimated_credits"]), flush=True)
-    if not (SERIES/"summary.json").exists():
-        record(SERIES/"summary.json", state)
+    if not (series/"summary.json").exists():
+        record(series/"summary.json", state)
     return state

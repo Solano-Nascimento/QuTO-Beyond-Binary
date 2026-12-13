@@ -45,3 +45,27 @@ def test_archived_screen_and_fresh_plan():
     assert fresh["tip"] == "QB8" and len(jobs) == 10
     assert sum(job.shots*len(job.circuits) for job in jobs) == 81920
     assert all(job.calibration_set_id == m.SNAPSHOT for job in jobs)
+
+
+def test_fresh_qb8_archive():
+    from src.cluster21_runner import SERIES22, audit
+    state = audit(qb8=True)
+    assert state == m.read(SERIES22/"summary.json")
+    assert len(set(state["job_ids"])) == 10
+    assert not set(state["job_ids"]).intersection(
+        m.read(f)["job_id"] for f in (m.ROOT/"results/raw").glob("cluster*/**/job.json")
+        if SERIES22 not in f.parents)
+    for i, row in enumerate(state["rows"], 1):
+        raw = m.read(SERIES22/f"run_{i:02}/raw.json")
+        perfect = partial = 0
+        for color, hist in enumerate(raw["counts"]):
+            for key, count in hist.items():
+                bits = key[::-1]
+                failed = [j for j in range(color, 22, 2)
+                          if bits[max(0,j-1):j+2].count("1") % 2]
+                if not failed:
+                    perfect += count
+                elif failed[-1] - failed[0] >= 3:
+                    partial += count
+        assert row["half_credit"]["score"] == (perfect+partial/2)/4096-1
+        assert row["two_color"]["score"] == perfect/4096-1

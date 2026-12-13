@@ -216,3 +216,20 @@ Job `01a26e39-b399-750d-b30a-576791c92a12` returned all 24,576 shots on the froz
 | 22 via QB8 | 0.520386 | 0.493342 | 0.490234 | 0.463190 |
 
 QB8 passed screening. No individual bound exceeded 0.5. This comparison cannot attribute the difference to the added CZ alone. The selected score may reflect favorable sampling. The ten separate QB8 definitions from `src.cluster22_matched.confirmation()` require 81,920 new shots. Scaling the pilot by shots gives about 42.8 seconds or 32.09 credits before variation in job overhead. Require new authorization, current calibration and duplicate checks before execution.
+
+### Fresh QB8 confirmation outcome
+
+[Ten fresh acquisitions](../../results/raw/cluster_confirmation/emerald22_qb8_c4624b70) · [Per-run and pooled statistics](../../results/raw/cluster_confirmation/emerald22_qb8_c4624b70/summary.json)
+
+The frozen QB8 series completed on Emerald calibration `c4624b70-b1e9-4087-b01e-8aee0dd59b8e`. All 10 distinct jobs used both settings at 4,096 shots each (81,920 shots). The matched pilot was excluded. No retries, mitigation, post-selection or outcome-based stopping occurred.
+
+| Score | Mean | Sample SD | Margin | Pooled lower 95% | Individual passes |
+|---|---:|---:|---:|---:|---:|
+| Half-credit | 0.50533447 | 0.00909987 | 0.58621 | 0.49678240 | 0/10 |
+| Two-color (descriptive) | 0.47531738 | 0.00988858 | −2.49607 | 0.46676531 | 0/10 |
+
+The primary mean missed the required 0.50855208 by 0.00321760 after accounting for the frozen Hoeffding penalty. This series did not certify 22-party GME. The secondary test was gated on primary success. No official result was added. Cluster-21 remains the largest confirmed target.
+
+The ten provider execution intervals sum to 35.010977 seconds. At 0.75 credits per second the implied debit is 26.26 credits. Run 01 reports just 0.048386 seconds despite two complete histograms. Treat the cost as approximate pending billing reconciliation. The original timing records are preserved.
+
+Reproduce offline with `from src.cluster21_runner import audit` and `audit(qb8=True)["statistics"]`. The independent recount in `tests/test_cluster22_matched.py` checks both scores against the individual bit strings.

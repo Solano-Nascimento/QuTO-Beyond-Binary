@@ -1,0 +1,11 @@
+{
+  "index": 5,
+  "manifest": "b73ce7ec716c86a32ece185022b066f4807276e5daa7de480332f1a3056556ba",
+  "shots": 8192,
+  "created_utc": "2026-12-13T07:15:52.607269+00:00",
+  "snapshot": "c4624b70-b1e9-4087-b01e-8aee0dd59b8e",
+  "native_sha256": [
+    "7e0abfd6573f811baa4160e23c4a15e7441b774f4a1fe9565b1be4a24be9a215",
+    "8a49b9328e7f788be929d2b31a357c348bbe559e9b9797851867b7b175895022"
+  ]
+}
