@@ -8,6 +8,8 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 
 **LAGRANGE controls** · [Ten randomized blocks](../../submission/LAGRANGE_ERRORS.md) completed on 13 December. No further jobs authorized. Dominant cause unresolved.
 
+**13 December · [Mermin study](../../submission/MERMIN.md)** · Ten dedicated LAGRANGE jobs in addition to the seven fidelity series. The score clears 8√2, but the context screen flags QB5. Preserve this qualification for judging.
+
 ## Submission readiness
 
 | Deliverable | Evidence today | Next decision |

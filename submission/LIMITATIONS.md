@@ -6,6 +6,16 @@
 
 All reported raw series retain every shot, with no mitigation or post-selection. Fidelity witnesses assume trusted measurements, common preparation across settings and the stated shot-level sampling conditions. Readout errors, rotation errors, drift and correlations can bias inference; compilation fingerprints alone do not eliminate these effects. Pooled lower bounds concern the average prepared state under the declared assumptions. The bounds are one-sided 95% statements, not simultaneous coverage over every run and explored configuration.
 
+## Mermin locality caveat
+
+The [Mermin row](MERMIN.md) uses ten fresh jobs. The earlier tomography
+extraction is retrospective only. Six of 600 prospective comparisons of
+unchanged-subset correlators across settings flag QB5 after Holm adjustment.
+Neither randomized order nor matched circuit hashes exclude context-dependent
+readout, crosstalk or drift. A shared processor does not close locality or
+measurement-independence loopholes. The theoretical threshold comparison is
+conditional. The earlier fidelity witnesses also rely on trusted settings.
+
 ## Pilot inclusion
 
 LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, include a pilot in the reported ten-run set. Protocol matching is not a substitute for documenting the decision to continue. GHZ-5's pilot-selection policy was not recorded prospectively; nine follow-ups alone average 0.72840712. Cluster-5's nine follow-ups alone average approximately 0.58523. The nine-run sensitivity results do not meet the ten-run reporting requirement. Review selection effects and disclose the actual policy before submission.

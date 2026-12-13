@@ -9,14 +9,14 @@ from src.emerald_metrics import CAL, inspect_jobs, job_metadata, pulse_metadata,
 from src.submission_tables import ROOT, build, table
 
 
-@pytest.mark.parametrize("part,count,total_jobs", [(1, 3, 30), (2, 4, 60)])
+@pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 4, 60)])
 def test_submission_archive(part, count, total_jobs):
     series = build(part)
     assert len(series) == count
     assert sum(len(s["job_ids"]) for s in series) == total_jobs
     with (ROOT / f"submission/PART_{part}.csv").open(encoding="utf-8", newline="") as f:
         assert list(csv.reader(f)) == [list(map(str, row)) for row in table(part, series)]
-    assert all(len(s["scores"]) == 10 and s["lower95"] > .5 for s in series)
+    assert all(len(s["scores"]) == 10 and s["lower95"] > s["row"][3] for s in series)
     if part == 2:
         for s in series:
             assert (ROOT / "notebooks" / s["row"][-1].split("/")[-1]).is_file()

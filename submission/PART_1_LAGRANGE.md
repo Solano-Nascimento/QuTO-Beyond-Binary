@@ -10,11 +10,21 @@ Prepare at least two qualitatively distinct states entangled on all five qubits,
 |---|---|---:|---:|---:|---:|---|---|
 | GHZ-5 | Two-setting stabilizer witness | 0.72861328125 | 0.5 | 0.01203503 | 18.99566 | Raw | Central QB3 star, four native CZ gates |
 | GHZ-5 | Full Pauli tomography | 0.794297508 | 0.5 | 0.005146978 | 57.17870 | Raw | Frozen star prefix, 243 settings |
+| GHZ-5 | Mermin score | 12.106250 | 8√2 | 0.142669 | 5.55509 | Raw | Shuffled settings, QB5 context flags |
 | Cluster-5 | Two-color stabilizer witness | 0.58359375 | 0.5 | 0.01707790 | 4.89485 | Raw | Routed star, six native CZ gates, logical readout remapping |
 
 The two witness rows each have ten distinct collected jobs (pilot plus nine follow-ups per state). GHZ uses 20,480 shots; Cluster uses 40,960. Pooled one-sided 95% lower bounds are 0.701771 and 0.571499. GHZ and linear cluster are distinct state families; the cluster has a different bipartite Schmidt rank across an appropriate cut.
 
 **Evidence:** [Part 1 CSV](PART_1.csv) · [Cluster-5 per-run CSV](../results/processed/lagrange/cluster5_runs.csv) · [Offline cluster audit](../src/cluster5_audit.py) · [Cluster regression tests](../tests/test_cluster5_audit.py) · [GHZ certification](../docs/research/GHZ_CERTIFICATION.md) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb).
+
+## Dedicated Mermin entry
+
+The [five-party Mermin analysis](MERMIN.md) uses ten fresh jobs, separate
+from both tomography and the historical witness. Its pooled lower limit of
+11.969417 exceeds 8√2 numerically. Six Holm-adjusted context comparisons
+flag the QB5 X marginal. The local-measurement premise is therefore in doubt.
+This is a conditional bound comparison, not an unrestricted DI claim.
+The standardized margin uses 8√2. Do not compare M₅ directly to fidelity.
 
 ## Separate optimization evidence
 
@@ -30,7 +40,7 @@ was applied. These blocks are outside every confirmation statistic.
 |---|---|---|
 | 3 | Two distinct types certified; error bars and raw results | Recorded; review pilot inclusion and provenance |
 | 4 | Level 3 plus a difficult third state OR a tomography cross-check, reported as a table entry | Ten fresh tomography runs reported separately in the CSV. Grading remains with the organizers. |
-| 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | [Ten controlled blocks](LAGRANGE_ERRORS.md) completed. Dominant cause unresolved. |
+| 5 | Level 4 plus device-independent proof OR experimentally identify the main error source and report per entry under optimizations | [Mermin entry](MERMIN.md) exceeds 8√2 with context flags. [Error study](LAGRANGE_ERRORS.md) inconclusive on causation. Organizer review required. |
 
 ## GHZ-5 tomography confirmation
 
