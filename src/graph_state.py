@@ -40,6 +40,20 @@ def graph_state(n: int, edges: list[tuple[int, int]]) -> QuantumCircuit:
     return circuit
 
 
+def grid_edges(rows: int, columns: int) -> tuple[tuple[int, int], ...]:
+    if type(rows) is not int or type(columns) is not int or rows < 1 or columns < 1:
+        raise ValueError("Grid dimensions must be positive integers")
+    edges = []
+    for row in range(rows):
+        for column in range(columns):
+            vertex = row * columns + column
+            if column + 1 < columns:
+                edges.append((vertex, vertex + 1))
+            if row + 1 < rows:
+                edges.append((vertex, vertex + columns))
+    return tuple(edges)
+
+
 def bipartition(n: int, edges: list[tuple[int, int]]) -> tuple[tuple[int, ...], tuple[int, ...]]:
     _, adjacency = validate_edges(n, edges)
     color = [-1] * n
