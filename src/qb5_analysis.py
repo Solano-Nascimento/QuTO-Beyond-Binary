@@ -227,3 +227,55 @@ def paired_stats(data):
                    ('score_change',candidate.M-base.M)]:
         stat.append(dict(metric=name,**interval(x),one_sided_lower=x.mean()-t.ppf(.95,9)*x.std(ddof=1)/np.sqrt(10)))
     return df,pd.DataFrame(stat),diagnostics
+
+
+def paired_export():
+    import matplotlib.pyplot as plt
+    from statistics import mean, stdev
+    df,stats,checks=paired_stats(load_stage('paired'))
+    df.to_csv(OUT/'paired_jobs.csv',index=False,mode='x')
+    stats.to_csv(OUT/'paired_stats.csv',index=False,mode='x')
+    summary=[]
+    for arm,diag in checks.items():
+        check(len(diag)==2880,'context set')
+        diag.to_csv(OUT/f'contexts_{arm}.csv',index=False,mode='x')
+        sel=df[df.arm==arm]
+        scores=sel.M.tolist()
+        summary.append(dict(arm=arm,mean=mean(scores),sd=stdev(scores),
+                            margin=(mean(scores)-mer.BOUND)/stdev(scores),
+                            pooled_lower95=mean(scores)-mer.penalty(10),
+                            individual_passes=int(sum(sel.lower95>mer.BOUND)),
+                            holm_flags=int(sum(diag.holm<.05)),degenerate=int(diag.degenerate.sum())))
+    result=pd.DataFrame(summary)
+    result.to_csv(OUT/'paired_summary.csv',index=False,mode='x')
+    z=stats.set_index('metric')
+    ok=(z.loc['baseline','mean']>0 and z.loc['abs_reduction','one_sided_lower']>0
+        and z.loc['score_change','one_sided_lower']>-.5 and summary[1]['pooled_lower95']>mer.BOUND)
+    print(result.to_string(index=False),stats.to_string(index=False),ok,df.job_seconds.sum()/2)
+    fig,axes=plt.subplots(1,2,figsize=(10,4.5),layout='constrained')
+    for ax,col,title,reference in zip(axes,['delta','M'],['QB5 X contrast by QB4 basis','Five-party Mermin score'],[0,mer.BOUND]):
+        matrix=df.pivot(index='job_id',columns='arm',values=col)[['B','F']].to_numpy()
+        ax.plot([0,1],matrix.T,'o-',alpha=.5,color='#166071')
+        ax.plot([0,1],matrix.mean(axis=0),'o-',lw=3,color='#bd4d14',label='Mean')
+        ax.axhline(reference,color='gray',ls=':',label='Zero' if col=='delta' else 'Biseparable limit')
+        ax.set(xticks=[0,1],xticklabels=['Baseline','Fenced'],title=title,xlim=(-.25,1.25))
+        ax.legend(fontsize=8)
+    fig.savefig(OUT/'paired.png',dpi=150)
+    plt.close(fig)
+
+
+def reference_plot():
+    import matplotlib.pyplot as plt
+    df=pd.read_csv(OUT/'reference_intervals.csv').set_index('metric')
+    fig,axes=plt.subplots(1,2,figsize=(10,4),layout='constrained',sharey=True)
+    for root,ax in enumerate(axes):
+        for i,phase in enumerate(('p','m')):
+            y=df.loc[[f'{root}{slot}{phase}' for slot in 'OPS']]
+            ax.errorbar(np.arange(3)+.12*(i-.5),y['mean'],y['mean']-y.low,fmt='o',capsize=4,
+                        label=['Normal','Reversed'][i],color=['#006d77','#b4511c'][i])
+        ax.axhline(0,color='gray',ls=':')
+        ax.set(xticks=[0,1,2],xticklabels=['CZ overlap','Parallel','Sequential'],title=f'QB3 prepared {root}')
+        ax.legend(fontsize=8)
+    axes[0].set_ylabel('QB5 marginal, QB4 X minus Y')
+    fig.savefig(OUT/'reference.png',dpi=150)
+    plt.close(fig)
