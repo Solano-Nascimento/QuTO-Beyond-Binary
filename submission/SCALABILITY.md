@@ -15,6 +15,6 @@ The team's GHZ simulation reaches 50 qubits in a synthetic noise model, separate
 
 ## Bonus evidence status
 
-Scalable measurement settings, modular filtering and hardware-aware preparation are documented. Experimental identification of the dominant limiting error is not yet demonstrated; the team plans controlled comparisons, not causal conclusions from a single pilot. Failed GHZ-20 and Cluster-22/24 configurations do not establish a fundamental device ceiling.
+Scalable measurement settings, modular filtering and hardware-aware preparation are documented. Experimental identification of the dominant limiting error is not yet demonstrated; the [LAGRANGE controls](LAGRANGE_ERRORS.md) test only one edge and one additional duration. Failed GHZ-20 and Cluster-22/24 configurations do not establish a fundamental device ceiling.
 
 See [Hardware optimization](HARDWARE_OPTIMIZATION.md) and [Limitations](LIMITATIONS.md).

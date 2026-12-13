@@ -23,7 +23,13 @@ The archived naive/optimized hardware comparison measured Z endpoint population,
 
 Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/modular_witness_validation/handoff_report.md).
 
-## Planned controlled validation
+## Controlled validation
+
+The [LAGRANGE study](LAGRANGE_ERRORS.md) compared a 120 ns idle and two
+native CZ gates in ten randomized blocks. QB4 had the highest measured
+1 → 0 SPAM rate (4.23%). Neither primary paired contrast excluded zero.
+Prioritize assignment characterization before changing the preparation.
+The study does not demonstrate a dominant causal mechanism.
 
 Our [stabilizer diagnostics](../docs/research/CLUSTER_DIAGNOSTICS.md) and [readout checks](../docs/research/CLUSTER_READOUT.md) identified inconsistencies with independent readout. We have no controlled experimental attribution of a dominant error. Keep processed scenarios outside the raw tables.
 

@@ -4,11 +4,17 @@
 
 [Organizer challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Team challenge brief](../docs/HACKATHON_BRIEF.md) · [Official Google Form](https://docs.google.com/forms/d/e/1FAIpQLScv-GBCsWWsjfMqS17qo2vZuNP8gHMln1oqiMin1acDNKOKMw/viewform?usp=sharing&ouid=116245164692680856692)
 
+[Tomography confirmation](PART_1_LAGRANGE.md) uses ten fresh acquisitions. The exploratory pilot is excluded.
+
+The [Part 1](part1.ipynb) and [Part 2](part2.ipynb) independent checks reproduce the original six witness rows. Use the team tables for the form.
+
 | Deliverable | Status / next action |
 |---|---|
 | Part 1 — GHZ-5 and Cluster-5 | [Combined CSV](PART_1.csv) |
+| Level 5 Mermin entry | [Dedicated test](MERMIN.md) · [Notebook](../notebooks/ghz5_mermin.ipynb) · QB5 context flags limit interpretation |
+| Level 5 investigation | [Measured controls](LAGRANGE_ERRORS.md) · [Notebook](../notebooks/lagrange_error_study.ipynb) · Dominant cause unresolved |
 | Part 1 notebook | [Reproduce both five-qubit series](../notebooks/part1_lagrange.ipynb) |
-| Level 4 tomography cross-check | Prepared, not executed; [512-shot manifest](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz5_lagrange_tomography_512_manifest.json) |
+| Level 4 tomography cross-check | [Ten-job analysis](../notebooks/ghz5_tomography_confirmation.ipynb) · [Per-job values](../results/processed/ghz/ghz5_tomography_confirmation/runs.csv) |
 | Part 2 raw scaling results | Recorded; [Part 2](PART_2_RESONANCE.md) |
 | Combined Part 2 results | [CSV](PART_2.csv) · [Offline notebook](../notebooks/part2_resonance.ipynb) |
 | Criterion 1 | [Theory draft](THEORETICAL_CORRECTNESS.md) |

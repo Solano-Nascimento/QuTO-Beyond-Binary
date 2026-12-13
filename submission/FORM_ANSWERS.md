@@ -10,7 +10,9 @@ These drafts follow the [organizer's published prompts](https://github.com/Nik-S
 
 ## Part 1 · What did we demonstrate?
 
-On LAGRANGE we obtained raw five-qubit scores of 0.72861 for GHZ and 0.58359 for a linear cluster. Both exceed the 0.5 biseparable threshold, with individual pooled lower limits of 0.70177 and 0.57150. Each series includes a pilot and nine follow-ups. The pilot decision rules were not fully archived. GHZ uses the star center directly. For the cluster we moved the logical center during preparation, implemented the path with six native CZ gates and restored logical bit order at measurement. We claim no experimental tomography result in this version.
+On LAGRANGE we obtained raw five-qubit scores of 0.72861 for GHZ and 0.58359 for a linear cluster. Both exceed the 0.5 biseparable threshold, with individual pooled lower limits of 0.70177 and 0.57150. Each series includes a pilot and nine follow-ups. The pilot decision rules were not fully archived. GHZ uses the star center directly. For the cluster we moved the logical center during preparation, implemented the path with six native CZ gates and restored logical bit order at measurement. A separate ten-job GHZ-5 tomography series excluded the exploratory pilot. Its mean linear fidelity was 0.794298, sample SD 0.005147 and pooled lower bound 0.784736. The matched two-setting witness averaged 0.740039.
+
+Ten dedicated Mermin jobs gave 12.10625 ± 0.14267 (sample SD). The pooled 95% lower limit of 11.96942 exceeds the quantum biseparable threshold 8√2 under local measurements. Six adjusted context checks flag QB5. Locality is questionable on this shared device. We report the numerical violation without claiming unrestricted device independence, genuine multipartite nonlocality or a loophole-free Bell test.
 
 ## Part 2 · Criterion 1 · Why does the experiment certify entanglement?
 
@@ -27,6 +29,8 @@ We also tested the limitations of our optimization. A 22-site path selected for 
 ## Part 2 · Criteria 3 and 4 · Scale and flexibility
 
 Proposed weighting for team approval is 30% for scale and 10% for flexibility. Our largest confirmed target is Cluster-20. We also confirmed GHZ at 10, 13 and 14 qubits. The two families demonstrate different entanglement structures. Different register sizes do not establish mutual orthogonality at fixed dimension. We make no additional orthogonal-state claim.
+
+The LAGRANGE diagnostic used ten randomized blocks. The measured SPAM model predicts a witness loss of 0.2252 against an observed deficit of 0.2789. The 120 ns idle and matched CZ-pair contrasts both include zero at the adjusted level. A dominant cause remains unresolved.
 
 ## Bonus · Scaling and limiting errors
 

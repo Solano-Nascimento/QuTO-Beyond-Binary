@@ -64,3 +64,22 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 - Verified ten collected Cluster-5 jobs and complete returned counts in Bekzhan’s 5bb38a5. Last collection 00:21:31 Rome time. Provider status operational and live calibration unchanged.
 - Prepared a separate 512-shot manifest and switched the preflight and analysis to 512. All 243 fingerprints match the original. One planned job, 124,416 shots, estimated 51–53 execution seconds, direct one-sided 95% penalty 0.030236152814101167.
 - Hold for dashboard verification of project balance and concurrent shots. Project views returned HTTP 401 and the SDK did not provide an active project job list. No submission.
+
+## 13 December 2026 · Final completion
+- Used the existing final worktree at 866a4ba. Verified both combined offline notebooks against the six archived series and the organizer headers. Reviewed all 66 Emerald generator diagnostics and checked four ideal Garnet basis targets. Follow-up protocols remain offline.
+- Submitted exactly one authorized GHZ-5 tomography batch after live fingerprint and calibration checks. Job 01a26cef-eba6-713c-8082-cf9ce6353cbe is recorded for collection only. No retry.
+- Collected 243/243 settings and 124,416 shots from the one job. Execution 49.965088 s. Linear fidelity 0.79938422, lower 0.76914807, projected 0.77797467, matched witness 0.681640625. Documented the historical shortcut and conservative bound separately.
+- PR #10 landed during collection. Both independent CSV headers and all six numerical rows agree with its canonical tables, and all 66 generator failure rates match. Preserve the canonical team tables for the form.
+
+## 13 December 2026 · GHZ-5 tomography confirmation
+- Ten fresh jobs under the frozen 243 × 512 protocol, 1,244,160 shots and 501.096930 execution seconds. Verified all payloads and excluded the earlier pilot.
+- Linear mean 0.794297508, SD 0.005146978, standardized margin 57.178705, pooled lower 0.784735997, 10/10 individual certifications.
+- Added the canonical Part 1 tomography entry, reproducible notebook, matched witness comparison, plots and raw archives. No further submission authorized.
+
+## 13 December 2026 · LAGRANGE error study
+- Verified live-calibrated pulse timing and completed ten randomized blocks, 194,560 shots and 77.721118 QPU seconds. Preserved all job IDs and counts. No tomography or Garnet execution.
+- Recorded the conditional assignment matrix and paired time and driven contrasts. SPAM is the strongest lead, with no dominant mechanism established. Updated the Part 1 optimization notes without changing any certification score.
+
+## 13 December 2026 · Mermin
+- Reproduced the retrospective analysis separately and froze the dedicated protocol at 79f917b. Ten new jobs returned 81,920 shots in 33.508089 s. Mean 12.10625, pooled lower 11.96942.
+- Added the canonical row, notebook, plots, proof and marginal checks. Six QB5 flags after Holm correction limit local-model inference. No Garnet execution.

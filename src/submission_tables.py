@@ -45,6 +45,14 @@ def records(part):
         yield "GHZ-5", *zx(5)
         rows, bound = cluster5_audit.audit()
         yield "Cluster-5", [r[-2] for r in rows], bound.lower95, [r[2] for r in rows]
+        from src.tomography_series import audit
+        fresh, summary, _ = audit()
+        yield ("GHZ-5 tomography", [r["linear_F"] for r in fresh],
+               summary["pooled_lower95"], [r["job_id"] for r in fresh])
+        from src.ghz5_mermin import audit as mermin_audit
+        dedicated, result, _ = mermin_audit(False)
+        yield ("GHZ-5 Mermin", [r["score"] for r in dedicated],
+               result["pooled_lower95"], [r["job_id"] for r in dedicated])
     elif part == 2:
         yield "GHZ-10", *zx(10)
         for n, report in [(13, ghz13_modular_series.summarize()[0]), (14, ghz14_archive_audit.audit())]:
@@ -70,10 +78,18 @@ def build(part):
             raise ValueError(f"Missing or duplicate jobs in {name}")
         seen.update(jobs)
         avg, sd = mean(scores), stdev(scores)
-        if not (lower > .5 and sd > 0):
+        from src.ghz5_mermin import BOUND
+        threshold = BOUND if name == "GHZ-5 Mermin" else .5
+        if not (lower > threshold and sd > 0):
             raise ValueError(f"Review series {name}")
-        numbers = [avg, .5, sd, (avg-.5)/sd]
-        if name.startswith("GHZ"):
+        numbers = [avg, threshold, sd, (avg-threshold)/sd]
+        if name == "GHZ-5 Mermin":
+            method = "Five-party Mermin score (conditional local-measurement GME test)"
+            details = "16 shuffled XY settings, QB3 star. QB5 context flags limit DI inference (MERMIN.md)"
+        elif name == "GHZ-5 tomography":
+            method = "Full Pauli tomography (linear GHZ+ fidelity)"
+            details = "Fixed QB3 star, four CZ, 243 matched settings, 512 shots each"
+        elif name.startswith("GHZ"):
             original = reference[name]
             if not all(isclose(float(a), b, rel_tol=1e-10) for a, b in zip(original[2:6], numbers)):
                 raise ValueError(f"GHZ export mismatch for {name}")
@@ -81,6 +97,11 @@ def build(part):
         else:
             method = "Two-colour stabilizer witness"
             details = "Star routing with 6 CZ per setting and logical bit remapping"
+        if part == 1:
+            if name == "GHZ-5":
+                details += ". Matched controls: SPAM model loss 0.2252, dominant cause unresolved (LAGRANGE_ERRORS.md)"
+            elif name == "GHZ-5 tomography":
+                details += ". Separate Z/X controls only, no tomography-wide attribution (LAGRANGE_ERRORS.md)"
         if part == 2:
             details = BASE + "part2_resonance.ipynb"
             if name == "Cluster-20":
