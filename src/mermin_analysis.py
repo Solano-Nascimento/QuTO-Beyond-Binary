@@ -9,16 +9,16 @@ from src.ghz5_mermin import OUT, SIGNS, BOUND, SHOTS, audit
 from src.final_tomography import save
 
 
-def contexts(tables):
+def contexts(tables, settings=SIGNS):
     """Compare every accessible parity moment across pairs of remote settings."""
     parity = np.array([[(-1)**((i & mask).bit_count()) for i in range(32)]
                        for mask in range(32)])
     moments={}
-    for s in SIGNS:
+    for s in settings:
         counts=np.array([[h[s].get(format(i,'05b'),0) for i in range(32)] for h in tables])
         moments[s]=counts @ parity.T / SHOTS
     rows=[]
-    for a,b in combinations(SIGNS,2):
+    for a,b in combinations(settings,2):
         same=sum(1<<j for j in range(5) if a[j]==b[j])
         for mask in range(1,31):
             if mask & same != mask:
