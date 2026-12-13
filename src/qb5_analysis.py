@@ -146,10 +146,10 @@ def archived():
 
 def load_stage(stage):
     seen=set()
-    frozen=read(OUT/(stage+'.json'))
+    frozen=read(OUT/('references.json' if stage=='references' else 'paired_live.json'))
     data=[]
     for i,block in enumerate(frozen['blocks'],1):
-        uid,seconds,h=err.verify(RAW/stage/f'run_{i:02}',block,seen,settings=len(block['order']))
+        uid,seconds,h=err.verify(RAW/stage/f'run_{i:02}',block,seen,settings=len(block['order']),calibration=frozen['calibration'])
         data.append((uid,seconds,h))
     check(len(seen)==10,'incomplete')
     return data
@@ -185,3 +185,45 @@ def transfer(data,a):
             errors.append([abs(ideal@model-obs).sum()/2 for model in (np.eye(32),independent(a),a)])
         rows.append(dict(job_id=uid,**dict(zip(['raw','product','full'],np.mean(errors,axis=0)))))
     return pd.DataFrame(rows)
+
+
+def reference_detail(data):
+    rows=[]
+    for root,leaf in product('01',repeat=2):
+        for slot,axis,sign in [*product('OPS','XY','pm'),('N','Z','p')]:
+            k=f'R{root}{leaf}_{slot}{axis}{sign}'
+            rows.append(dict(context=k,**interval([q5(d[k]) for _,_,d in data])))
+    return pd.DataFrame(rows)
+
+
+def reference_export():
+    data=load_stage('references')
+    df,stats=ref_stats(data)
+    valid=transfer(data,matrices().mean(0))
+    for label,table in [('reference_jobs',df),('reference_intervals',stats),
+                        ('reference_detail',reference_detail(data)),('transfer',valid)]:
+        table.to_csv(OUT/(label+'.csv'),index=False,mode='x')
+    print(df.seconds.sum(),stats.round(5),valid.mean(numeric_only=True))
+
+
+def paired_stats(data):
+    from src.mermin_analysis import contexts
+    rows=[]
+    diagnostics={}
+    for arm in 'BF':
+        tables=[{k[1:]:h for k,h in d.items() if k.startswith(arm)} for _,_,d in data]
+        for (uid,cost,_),h in zip(data,tables):
+            value,_=mer.score({k:h[k] for k in mer.SIGNS})
+            def average(axis):
+                return np.mean([q5(v) for k,v in h.items() if k[3:]==axis+'X'])
+            rows.append(dict(arm=arm,job_id=uid,job_seconds=cost,delta=average('X')-average('Y'),
+                             M=value,lower95=value-mer.penalty(1)))
+        diagnostics[arm]=contexts(tables,settings=sorted(tables[0]))
+    df=pd.DataFrame(rows)
+    base,candidate=(df[df.arm==arm].reset_index(drop=True) for arm in 'BF')
+    stat=[]
+    for name,x in [('baseline',base.delta),('candidate',candidate.delta),
+                   ('abs_reduction',base.delta.abs()-candidate.delta.abs()),
+                   ('score_change',candidate.M-base.M)]:
+        stat.append(dict(metric=name,**interval(x),one_sided_lower=x.mean()-t.ppf(.95,9)*x.std(ddof=1)/np.sqrt(10)))
+    return df,pd.DataFrame(stat),diagnostics

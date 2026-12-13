@@ -16,6 +16,12 @@ from src.ghz_lagrange import lagrange_star_layout
 OUT = ROOT/'results/processed/lagrange/qb5'
 RAW = ROOT/'results/raw/qb5'
 SEED = 52061
+PAIRED_LOCK = 'c38d03c7-007e-4baa-af4d-61ed4df78fbc'
+
+
+def paired_guard(b):
+    check(str(b.client.get_dynamic_quantum_architecture(None).calibration_set_id)==PAIRED_LOCK,
+          'paired calibration changed')
 
 
 def references():
@@ -51,7 +57,7 @@ def block(b,batch,i,seed=SEED):
     names=sorted(batch)
     Random(seed+i).shuffle(names)
     job=b.create_circuit_job_definition([batch[k] for k in names],shots=SHOTS)
-    check(job.shots==512 and str(job.calibration_set_id)==LOCK and not job.qubit_mapping
+    check(job.shots==512 and str(job.calibration_set_id)==(LOCK if seed==SEED else PAIRED_LOCK) and not job.qubit_mapping
           and str(job.dd_mode)=='disabled' and str(job.heralding_mode)=='none','options')
     native=[asdict(c) for c in job.circuits]
     check([c['name'] for c in native]==names,'order')
@@ -82,7 +88,8 @@ def check_schedules(ev):
 
 
 def freeze(b,stage,batch,seed,rule,validator):
-    check_default(b)
+    guard=check_default if stage=="references" else paired_guard
+    guard(b)
     check(tuple(lagrange_star_layout(b))==LAYOUT and
           (b.max_circuits is None or b.max_circuits>=len(batch)), 'layout or limit')
     comp=b.client.get_standard_compiler()
@@ -92,6 +99,13 @@ def freeze(b,stage,batch,seed,rule,validator):
         j,entry=block(b,batch,i,seed)
         ev=timing(j,comp)
         validator(ev)
+        if stage=='paired':
+            native={c.name:asdict(c)['instructions'] for c in j.circuits}
+            for name in native:
+                if name.startswith('B'):
+                    updated=native['F'+name[1:]]
+                    check([op for op in updated if op['name']!='barrier']==list(native[name])
+                          and len(updated)==len(native[name])+1,'native equivalence')
         if i==1:
             schedules=ev
         check(ev==schedules,'schedule drift')
@@ -99,8 +113,8 @@ def freeze(b,stage,batch,seed,rule,validator):
             check([(op.locus[0],op.args['key']) for op in c.instructions if op.name=='measure']
                   ==[(f'QB{q+1}',f'c_5_0_{k}') for k,q in enumerate(LAYOUT)],'wiring')
         batches.append(entry)
-    check_default(b)
-    return dict(stage=stage,calibration=LOCK,seed=seed,shots=SHOTS,rule=rule,blocks=batches,
+    guard(b)
+    return dict(stage=stage,calibration=LOCK if stage=="references" else PAIRED_LOCK,seed=seed,shots=SHOTS,rule=rule,blocks=batches,
                 schedules=schedules,sample_rate=2000000000)
 
 
@@ -117,9 +131,10 @@ def reference_plan(b):
 def execute(b,stage,*,authorized,project_ok,fresh,available,queued):
     from src.lagrange_errors import verify
     check(stage in ('references','paired'),'unknown campaign')
-    cap=130 if stage=='references' else 300
+    cap=130 if stage=='references' else 160
     check(authorized and project_ok and fresh and available>=cap,'approval/resources')
-    frozen=read(OUT/(stage+'.json'))
+    guard=check_default if stage=='references' else paired_guard
+    frozen=read(OUT/('references.json' if stage=='references' else 'paired_live.json'))
     batch=references() if stage=='references' else paired()
     check(0<=queued<=2500000-512*len(batch),'queue')
     check((reference_plan(b) if stage=='references' else paired_plan(b))==frozen,'drift')
@@ -130,13 +145,61 @@ def execute(b,stage,*,authorized,project_ok,fresh,available,queued):
     seen=set()
     spent=0.
     for i,entry in enumerate(frozen['blocks'],1):
-        check_default(b)
+        guard(b)
         check(spent+cap/10<=cap,'budget')
         job,actual=block(b,batch,i,frozen['seed'])
         check(actual==entry and timing(job,comp)==frozen['schedules'],'block drift')
-        check_default(b)
+        guard(b)
         folder=path/f'run_{i:02}'
-        dispatch(b,job,folder,seen)
-        _,cost,_=verify(folder,entry,seen,settings=len(batch))
+        dispatch(b,job,folder,seen,guard=guard)
+        _,cost,_=verify(folder,entry,seen,settings=len(batch),calibration=frozen['calibration'])
         spent+=cost
         print('verified',i,spent,flush=True)
+
+
+def paired():
+    """Move only QB4's analyser to the QB5 analysis slot, after the last CZ."""
+    source=circuits()
+    batch={}
+    for letters in product('XY',repeat=5):
+        s=''.join(letters)
+        base=source[s].copy(name='B'+s)
+        candidate=base.copy(name='F'+s)
+        # q3 and q4 are the final two analysers in logical order.
+        del candidate.data[16:]
+        candidate.barrier(3,4)
+        for op in base.data[16:]:
+            candidate.append(op)
+        for qc in (base,candidate):
+            batch[qc.name]=qc
+    return batch
+
+
+def check_paired(ev):
+    for name in ev:
+        if name.startswith('B'):
+            old=ev[name]
+            new=ev['F'+name[1:]]
+            expected=[list(e) for e in old]
+            move=[e for e in expected if e[0].startswith('QB4') and e[2]==720424]
+            check(len(move)==1 and move[0][3]==32,'QB4 baseline')
+            move[0][2]=720544
+            check(expected==new and ['PL-1__readout','ReadoutTrigger',720576,2080] in new,'timing shift')
+
+
+def paired_plan(b):
+    batch=paired()
+    for name,qc in batch.items():
+        state=Statevector.from_instruction(qc.remove_final_measurements(inplace=False))
+        parity=[(-1)**i.bit_count() for i in range(32)]
+        y=name.count('Y')
+        expected=np.array([(1+(0 if y%2 else (-1)**(y//2))*v)/32 for v in parity])
+        np.testing.assert_allclose(state.probabilities(qargs=list(LAYOUT)),expected,atol=1e-12)
+    rule=('Compare within each fresh job. Delta = mean QB5 X given QB4 X minus given QB4 Y, '
+          'balanced over the other three axes. Require baseline Delta positive and paired '
+          'decrease in abs(Delta) with one-sided 95% t lower > 0. Require candidate pooled '
+          'Mermin lower > 8 sqrt(2) and paired score change one-sided t lower > -0.5 '
+          '(engineering tolerance, 3.125% algebraic range). All checks required. '
+          'All 32 contexts per arm. Full marginal screen by Holm within each arm at 5%. '
+          'No locality claim or adaptive replacement.')
+    return freeze(b,'paired',batch,SEED+100,rule,check_paired)

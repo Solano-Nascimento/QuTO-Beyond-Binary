@@ -1,0 +1,15 @@
+{
+  "calibration": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "requested_qubit_counts": [
+    1,
+    5
+  ],
+  "scheduled_acquisitions": [
+    5,
+    5
+  ],
+  "standard_compiler": true,
+  "playlist_method": true,
+  "pulse_execution_permission": "unverified",
+  "raw_iq_permission": "unverified"
+}
