@@ -83,3 +83,7 @@ Remaining work: PR review, shared cross-state CSV assembly and final submission.
 ## 13 December 2026 · Mermin
 - Reproduced the retrospective analysis separately and froze the dedicated protocol at 79f917b. Ten new jobs returned 81,920 shots in 33.508089 s. Mean 12.10625, pooled lower 11.96942.
 - Added the canonical row, notebook, plots, proof and marginal checks. Six QB5 flags after Holm correction limit local-model inference. No Garnet execution.
+
+### Emerald Cluster-21 replacement preflight
+
+Based on merged PR #17 (56b6930). Independently reproduced replacement run 01, isolated the original series and added explicit replacement selection and duplicate guards. The mocked continuation covered nine dispatches and blocked a repeat. All 24 focused tests passed. No hardware submissions or confirmation row. See [audit and pending checks](../research/CLUSTER_PACKING.md#emerald-21-replacement-confirmation-partial).

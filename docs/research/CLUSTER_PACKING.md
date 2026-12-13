@@ -131,3 +131,19 @@ python -m src.cluster_pilot $snapshot --qubits 22 --parallel --shots 4096 --exte
 ```
 
 For live verification alone omit `--submit-one`. Preserve the returned directory. It contains the usual two-color estimate and a separate `half_credit.json`. Check the 22-site half-credit lower limit against 0.5. If planning a fresh ten-job confirmation, the projected minimum mean is 0.5085521. A pilot only screens the candidate and stays outside any fresh series.
+
+### Emerald 21 replacement confirmation (partial)
+
+[Replacement plan](../../results/raw/cluster_confirmation/emerald21_v1_replacement_20261213/plan.json) · [run 01](../../results/raw/cluster_confirmation/emerald21_v1_replacement_20261213/run_01/raw.json)
+
+Job `01a26ded-61df-7208-bf7d-1ad2291de150` returned 4,096 shots per color on calibration `b578d9a8-71ee-43aa-84aa-603f88a4775f`. The two settings had 3,043 and 3,054 perfect outcomes and 227 additional outcomes with disjoint failures in total. Half credit gives (6097 + 227/2)/4096 − 1 = 0.5162353515625, with a one-sided 95% lower limit of 0.4891913143. Two-color gives 0.488525390625 with lower limit 0.4614813534. Neither individually passes.
+
+Run the following offline from the repository root. Adding only `--live` requests a hidden token and validates the current calibration and native payload without submitting.
+
+```sh
+python -m src.cluster_scale_series --series-dir results/raw/cluster_confirmation/emerald21_v1_replacement_20261213
+```
+
+The two fixed depth-5 circuits each use 20 CZ and zero swaps. The preparation SHA-256 is `da3b72fccd49e665b8ee65a3b46f2d8d2173180ac7129b64143d96deeb54300a`. Nine sequential jobs remain (73,728 shots). Verify operator handoff, replacement rationale, pending jobs, device limits, account and cost before requesting spending approval. The old archive contains a sixth ID without a local result. Its status cannot be inferred. Exclude all original jobs and the screening pilot. An outcome-dependent restart would compromise confirmatory interpretation.
+
+Keep all ten replacement runs. Test the half-credit mean minus sqrt(ln(20)/(4096 × 10)) strictly above 0.5, then test two-color under the same rule. Report sample SD, (mean − 0.5)/SD when defined, and individual lower-limit passes. No submission row at this stage. On interruption inspect the saved intent and provider history. Use collection only for known IDs. Never retry an uncertain dispatch.
