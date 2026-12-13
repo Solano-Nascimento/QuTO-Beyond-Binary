@@ -1,6 +1,6 @@
 # Limitations and reporting integrity
 
-> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 ## Statistical and physical assumptions
 
@@ -12,8 +12,8 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 
 ## Provenance
 
-- GHZ-5: original pilot hash absent in its raw sidecar; later read-only payload retrieval supports matching submitted circuits. [Hash audit](../results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md).
-- GHZ-14: archive manifests/dry run match preparation, wiring and circuit fingerprints. Per-job returned calibration and submitted QPY are absent. [Validation record](../results/processed/ghz/ghz14_garnet_modular_validation.json).
+- GHZ-5: original pilot hash absent in its raw sidecar; later read-only payload retrieval supports matching submitted circuits. [Hash audit](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md).
+- GHZ-14: archive manifests/dry run match preparation, wiring and circuit fingerprints. Per-job returned calibration and submitted QPY are absent. [Validation record](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz14_garnet_modular_validation.json).
 - Cluster-5: ten unique job records and matching manifest settings are archived, but the manifests cannot establish calibration stability or independently reconstruct submitted native circuits. [Cluster-5 audit notes](../docs/team/TEAM_PROGRESS.md).
 - Cluster-20: one of ten individual lower bounds is below 0.5; its counts were retained. [Confirmation summary](../results/raw/cluster_confirmation/emerald20_v1/summary.json).
 
@@ -28,4 +28,4 @@ LAGRANGE GHZ-5 and Cluster-5, and GHZ confirmation workflows where applicable, i
 
 Simulated mitigation feasibility is not a measured improvement. Tomography is planned only in this snapshot. No device-independent result, experimentally established dominant error source or confirmed orthogonal-state hardware series is claimed here. Neither a failed pilot nor a theoretical witness proves a maximum attainable hardware size.
 
-Review [GHZ reconciliation](../results/processed/ghz/RECONCILIATION_REPORT.md) before final export.
+Review [GHZ reconciliation](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/RECONCILIATION_REPORT.md) before final export.

@@ -1,6 +1,6 @@
 # Part 2 — IQM Resonance (70%)
 
-> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 ## Judging criteria
 
@@ -24,9 +24,9 @@ The last two weights are a team choice: each must receive at least 10%, with a c
 
 Largest reported confirmed size: **Cluster-20**, 81,920 shots and nine of ten individual lower limits above 0.5. All ten repetitions were retained.
 
-**Sources:** [GHZ-only Part 2 CSV](../results/processed/ghz/GHZ_PART2_SUBMISSION.csv) · [GHZ reproduction notebook](../notebooks/ghz_submission_reproduction.ipynb) · [Cluster-20 statistics](../results/raw/cluster_confirmation/emerald20_v1/summary.json) · [Cluster-20 raw archives](../results/raw/cluster_confirmation/emerald20_v1) · [Cluster confirmation and audit implementation](../src/cluster_confirm.py).
+**Sources:** [GHZ-only Part 2 CSV](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/GHZ_PART2_SUBMISSION.csv) · [GHZ reproduction notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) · [Cluster-20 statistics](../results/raw/cluster_confirmation/emerald20_v1/summary.json) · [Cluster-20 raw archives](../results/raw/cluster_confirmation/emerald20_v1) · [Cluster confirmation and audit implementation](../src/cluster_confirm.py).
 
-[Combined organizer CSV](part2.csv) · [Offline reproduction](part2.ipynb)
+[Combined organizer CSV](PART_2.csv) · [Offline notebook](../notebooks/part2_resonance.ipynb) · [Form answers](FORM_ANSWERS.md). The four CSV links target the integrated branch and require verification after publication.
 
 ## Flexibility
 

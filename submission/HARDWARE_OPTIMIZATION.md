@@ -1,6 +1,6 @@
 # Criterion 2 — Hardware-aware implementation
 
-> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 | Device / state | Recorded approach |
 |---|---|
@@ -21,8 +21,10 @@ The archived naive/optimized hardware comparison measured Z endpoint population,
 
 ## Measurement sophistication
 
-Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](../results/processed/ghz/modular_witness_validation/handoff_report.md).
+Full modular GHZ filtering isolates endpoint coherence while avoiding full tomography's exponential settings. Shot allocation between Z and equatorial settings, fixed preparation and wiring, and complete raw histograms support meaningful comparisons. See [offline validation report](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/modular_witness_validation/handoff_report.md).
 
 ## Planned controlled validation
 
-The [team roadmap](../docs/team/TEAM_PROGRESS.md) proposes generator-failure analysis on existing Emerald data, offline LAGRANGE leaf/schedule comparisons and interleaved baseline/candidate experiments at equal size and shot budget. Change one factor at a time; save calibration and submitted circuits, and account for reference shots. A correlation with calibration metrics is not experimental identification of a dominant causal error. Readout-aware GHZ-15 and mitigation remain conditional on resources and validation.
+Our [stabilizer diagnostics](../docs/research/CLUSTER_DIAGNOSTICS.md) and [readout checks](../docs/research/CLUSTER_READOUT.md) identified inconsistencies with independent readout. We have no controlled experimental attribution of a dominant error. Keep processed scenarios outside the raw tables.
+
+The [team roadmap](../docs/team/TEAM_PROGRESS.md) includes generator-failure analysis on existing Emerald data, offline LAGRANGE leaf/schedule comparisons and interleaved baseline/candidate experiments at equal size and shot budget. Change one factor at a time; save calibration and submitted circuits, and account for reference shots. A correlation with calibration metrics is not experimental identification of a dominant causal error. Readout-aware GHZ-15 and mitigation remain conditional on resources and validation.

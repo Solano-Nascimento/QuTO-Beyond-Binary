@@ -1,6 +1,6 @@
 # Scalability and bonus directions
 
-> **13 December 2026** · Integrated baseline `866a4ba` includes PRs #5, #8 and #9. Pending review and form submission.
+> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
 
 | Method | Number of settings |
 |---|---:|
