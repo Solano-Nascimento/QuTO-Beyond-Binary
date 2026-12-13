@@ -95,3 +95,7 @@ Added a read-only [VS Code notebook](../../emerald_cluster21.ipynb) for hidden a
 ### Cluster-21 fresh calibration
 
 Verified live Emerald calibration c4624b70, connectivity, both native hashes and wiring twice. Archived an independent zero-run [v2 protocol](../research/CLUSTER_PACKING.md#fresh-emerald-cluster-21-confirmation-on-c4624b70). All 17 focused tests passed. No jobs submitted. Balance, duplicate checks and authorization remain open.
+
+### Cluster-21 v2 execution readiness
+
+Added the frozen-payload runner with sequential dispatch, durable intent and ID records, collection-only recovery, calibration checks and a proposed 80-credit projection safeguard. SDK serialization and mocked failure paths passed within 23 focused tests. No live preflight repeat or submission. Dashboard duplicate clearance and explicit spending approval remain outstanding. See [recovery instructions](../research/CLUSTER_PACKING.md#v2-dispatch-and-recovery).

@@ -168,3 +168,20 @@ Ten fresh independent jobs each contain both colors at 4,096 shots each. Retain 
 Dashboard limits of 100 circuits, 20,000 shots per circuit and 2,000,000 total cover this 81,920-shot design. For planning only, the [earlier Emerald GHZ acquisition](../../results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) took 7.216939 QPU seconds for 8,192 shots across two jobs. Scaling by shots gives 72.17 seconds or 54.13 credits at 0.75 credits/s. Circuit, calibration, billing and job overhead differ. This is neither a quote nor an upper bound.
 
 No dispatch from this preflight. Require verified account balance, project job history and exclusive handoff, a spending limit and explicit authorization. Before each job revalidate the calibration and exact fingerprints. Persist intent before dispatch and ID immediately afterward. Stop on ambiguity, duplicate, resource or metadata mismatch without retrying.
+
+#### v2 dispatch and recovery
+
+[Runner](../../src/cluster21_runner.py) is inert on import. The earlier series CLI does not dispatch v2. Use only one operator and one working copy. Verify the dashboard for completed and pending v2 jobs and obtain explicit authorization before dispatch. The runner requires the approval phrase, dashboard clearance and the reviewed completed count (zero initially). Do not use the historical calibration notebook.
+
+The proposed 80-credit limit equals 106.67 billed seconds at the reported rate. Before each dispatch, estimated past spend plus the remaining job count times the larger of 8 credits or the highest observed job estimate must be at most 80. The first job thus has an 8-credit planning allowance. Timing comes from execution start and end events. Missing or inconsistent timing blocks continuation. Execution time may differ from billable time. A local projection cannot enforce a hard provider debit cap or stop an in-flight job. Require a provider limit if an absolute ceiling is necessary.
+
+Use these non-dispatch operations from the repository root.
+
+```python
+from src import cluster21_runner as runner
+state = runner.audit()  # offline
+# Only for interrupted collection with an archived provider ID:
+# state = runner.audit(recover_backend=emerald_v2)
+```
+
+Inspect the archive and dashboard again before explicitly resuming at the exact completed count. An intent without ID or a corrupt record requires manual reconciliation. Never remove an intent to repeat a dispatch. Retain every completed result regardless of score. Final statistics are available from the offline audit even if interrupted before the summary write.

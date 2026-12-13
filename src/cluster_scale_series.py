@@ -105,10 +105,10 @@ def validate(definition):
     return native
 
 
-def analyze(raw, plan, uid):
+def analyze(raw, plan, uid, *, calibration=CAL):
     counts = raw["counts"]
     if (not raw["success"] or raw["job_id"] != uid or raw["names"] != plan["circuits"]
-            or raw["calibration_ids"] != [str(CAL)]*2 or len(counts) != 2
+            or raw["calibration_ids"] != [str(calibration)]*2 or len(counts) != 2
             or any(sum(c.values()) != SHOTS for c in counts)
             or any(len(k) != 21 or set(k) - set("01") or type(n) is not int or n < 0
                    for c in counts for k, n in c.items())):
