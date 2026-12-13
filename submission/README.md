@@ -4,7 +4,11 @@
 
 [Organizer challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Team challenge brief](../docs/HACKATHON_BRIEF.md) · [Official Google Form](https://docs.google.com/forms/d/e/1FAIpQLScv-GBCsWWsjfMqS17qo2vZuNP8gHMln1oqiMin1acDNKOKMw/viewform?usp=sharing&ouid=116245164692680856692)
 
-| Deliverable | Status / next action |
+**Update after the checklist below** · [Tomography completed](PART_1_LAGRANGE.md) in one job. This supersedes the earlier “prepared” status. See [proposed experiments and Emerald diagnostics](FOLLOW_UP.md).
+
+The [Part 1](part1.ipynb) and [Part 2](part2.ipynb) independent checks reproduce the same six rows. Use the team tables for the form.
+
+| Earlier review snapshot | Status / next action |
 |---|---|
 | Part 1 — GHZ-5 and Cluster-5 | [Combined CSV](PART_1.csv) |
 | Part 1 notebook | [Reproduce both five-qubit series](../notebooks/part1_lagrange.ipynb) |

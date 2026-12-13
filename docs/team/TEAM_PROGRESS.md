@@ -1,5 +1,7 @@
 # QuTO Beyond Binary | Team progress
 
+ **Tomography update, 13 December** · The planning entry below is historical. One job completed, all 124,416 shots verified. [Results and controls](../../submission/PART_1_LAGRANGE.md). Do not resubmit.
+
 **13 December 2026** · Integration branch **feature/ghz** · [Challenge](https://github.com/Nik-SteinFraunh/PoliToHackathonEntanglement) · [Technical handoff](TEAM_HANDOFF.md) · [Cluster evidence](../research/README_CLUSTER.md)
 
 Update this page in each PR. Check a box only when the named deliverable exists. Add a link, backend, run count and date for new evidence. Distinguish pilots, simulations, processed estimates and raw confirmation series. Replace the next action when it changes.
@@ -8,7 +10,7 @@ Update this page in each PR. Check a box only when the named deliverable exists.
 
 | Deliverable | Evidence today | Next decision |
 |---|---|---|
-| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Coordinate GHZ tomography before spending credits |
+| Part 1 · LAGRANGE (30%) | GHZ-5 and Cluster-5, ten jobs each including one pilot per state | Review [two-state draft](../../results/processed/lagrange/part1_draft.csv), pilot inclusion and code links. Review single-job tomography separately |
 | Part 2 · Resonance (70%) | Garnet GHZ-14 reported and Emerald Cluster-20 confirmed, ten repetitions each | Reconcile GHZ evidence and retain both baselines while testing improvements offline |
 | Shared execution | Hardware runner and mock records available | Bekzhan coordinates new jobs. Agree on budget, protocol, job IDs and stop conditions before submitting |
 | Submission | [Both CSVs and notebooks](../../submission/README.md) reproduced offline | Verify judge access after publishing and approve [form answers](../../submission/FORM_ANSWERS.md) and weights |
@@ -86,7 +88,7 @@ Cluster-20 used 81,920 fresh shots without mitigation or postselection. Sample S
 
 ## Current responsibilities and next steps
 
-- **Bereke** — lead GHZ-5 tomography for the Part 1 Level 4 cross-check. Verify budget, queue and calibration before requesting authorization for one job. Compare the reconstruction with the original witness and document GHZ-5 pilot inclusion.
+- **Bereke** — [GHZ-5 tomography](../../submission/PART_1_LAGRANGE.md) completed once. Linear fidelity 0.799384, lower 0.769148. Review eligibility before form submission. No repeat authorized.
 - **Bekzhan** — calibrate Garnet readout, compare a readout-aware GHZ-15 layout against the previous layout and plan a raw pilot. Investigate the dominant hardware error experimentally. Document the decision to continue after the pilot and check tomography cost and queue with Bereke. Save submitted circuits in QPY and returned calibration IDs for future jobs.
 - **Solano** — finalize Cluster-5 and Cluster-20 certification notes, check the mathematical assumptions and review the two-state draft with the team. Compare Cluster-20 and Cluster-22 stabilizer failures from existing counts before proposing more Emerald jobs.
 
