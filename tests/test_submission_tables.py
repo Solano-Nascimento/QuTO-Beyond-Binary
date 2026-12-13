@@ -12,6 +12,13 @@ from src.submission_tables import ROOT, build, table
 @pytest.mark.parametrize("part,count,total_jobs", [(1, 4, 40), (2, 9, 80)])
 def test_submission_archive(part, count, total_jobs):
     series = build(part)
+    if part == 1:
+        # The paired timing study adds one independent arm to the four original rows.
+        optimized, = [s for s in series if s["state"] == "GHZ-5 Mermin timing"]
+        assert optimized["row"][2] == 11.875
+        assert optimized["lower95"] == pytest.approx(11.738166792372201)
+        count += 1
+        total_jobs += 10
     assert len(series) == count
     assert len({uid for s in series for uid in s["job_ids"]}) == total_jobs
     with (ROOT / f"submission/PART_{part}.csv").open(encoding="utf-8", newline="") as f:

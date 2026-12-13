@@ -14,6 +14,10 @@ On LAGRANGE we obtained raw five-qubit scores of 0.72861 for GHZ and 0.58359 for
 
 Ten dedicated Mermin jobs gave 12.10625 ± 0.14267 (sample SD). The pooled 95% lower limit of 11.96942 exceeds the quantum biseparable threshold 8√2 under local measurements. Six adjusted context checks flag QB5. Locality is questionable on this shared device. We report the numerical violation without claiming unrestricted device independence, genuine multipartite nonlocality or a loophole-free Bell test.
 
+A separate ten-job comparison delayed the QB4 analyser by 60 ns. The signed QB5 context contrast fell 55.42% and Holm flags fell from two to zero among 2,880 tests per arm. The optimized raw Mermin mean was 11.875, sample SD 0.147739, margin 3.799207 and pooled lower limit 11.738167. The targeted residual contrast remained positive. These data support a timing adjustment under the tested calibration. They cannot establish locality.
+
+The two state families and matched tomography row support Level 4. We submit the Mermin rows for Level 5 review under the local-measurement premise. The assignment model accounted for 80.74% of the GHZ witness deficit under a transfer assumption. The matched idle and CZ contrasts were inconclusive. The dominant causal error remains unresolved and no readout correction enters the table.
+
 ## Part 2 · Criterion 1 · Why does the experiment certify entanglement?
 
 For GHZ and connected graph states the largest squared Schmidt coefficient across every nontrivial cut is at most 1/2. Convexity therefore caps biseparable fidelity at 1/2. We bound cluster fidelity using two commuting color projectors. Their intersection is the target state, so the sum of their pass probabilities minus one lower-bounds fidelity. Each shot must pass every check of its color. On Emerald, ten new Cluster-20 jobs gave 0.54641 ± 0.01397 (sample SD), with a pooled one-sided 95% lower limit of 0.53786. All 81,920 shots were retained.

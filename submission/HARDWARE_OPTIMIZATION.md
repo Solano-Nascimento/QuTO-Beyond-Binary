@@ -1,6 +1,6 @@
 # Criterion 2 — Hardware-aware implementation
 
-> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · Part 1 evidence includes the completed paired timing experiment. The team has yet to confirm the final links and submit the Google Form.
 
 | Device / state | Recorded approach |
 |---|---|
@@ -30,6 +30,12 @@ native CZ gates in ten randomized blocks. QB4 had the highest measured
 1 → 0 SPAM rate (4.23%). Neither primary paired contrast excluded zero.
 Prioritize assignment characterization before changing the preparation.
 The study does not demonstrate a dominant causal mechanism.
+
+### LAGRANGE measurement timing
+
+The [120 ns controls](LAGRANGE_ERRORS.md) gave baseline minus idle 0.015430 (97.5% interval −0.003885 to 0.034745) and idle minus CZ pair −0.014258 (−0.037277 to 0.008761). The assignment-channel model predicts loss 0.225195 against baseline deficit 0.278906. This ratio describes GHZ witness sensitivity under transfer assumptions. It cannot be assigned to Cluster-5 or every tomography basis.
+
+[Separable controls](QB5_LOCALIZATION.md) probed QB4 timing and phase across 10 randomized jobs of 52 circuits. Neither primary contrast established the mechanism. In the [paired GHZ study](QB5_OPTIMIZATION.md) a barrier delayed the QB4 analyser by 60 ns to align it with QB5. The local schedules preserved the readout trigger, four CZ gates, ideal probabilities and measurement wiring. The resulting 55.42% decrease in signed context contrast passed the prespecified absolute-reduction and score-preservation checks. This adjustment targets measurement consistency. No assignment inversion or outcome filtering was used.
 
 Our [stabilizer diagnostics](../docs/research/CLUSTER_DIAGNOSTICS.md) and [readout checks](../docs/research/CLUSTER_READOUT.md) identified inconsistencies with independent readout. We have no controlled experimental attribution of a dominant error. Keep processed scenarios outside the raw tables.
 

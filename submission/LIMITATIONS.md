@@ -1,6 +1,6 @@
 # Limitations and reporting integrity
 
-> **13 December 2026** · Review copy based on the integrated archives at `e4d7b0b` (PRs #5 and #8). The team has yet to confirm the final links and submit the Google Form.
+> **13 December 2026** · Part 1 evidence includes the completed paired timing experiment. The team has yet to confirm the final links and submit the Google Form.
 
 ## Statistical and physical assumptions
 
@@ -15,6 +15,10 @@ Neither randomized order nor matched circuit hashes exclude context-dependent
 readout, crosstalk or drift. A shared processor does not close locality or
 measurement-independence loopholes. The theoretical threshold comparison is
 conditional. The earlier fidelity witnesses also rely on trusted settings.
+
+The [paired timing experiment](QB5_OPTIMIZATION.md) compared two arms in the same ten jobs. The 2 versus 0 flags use separate Holm corrections across 2,880 tests per arm. The six earlier flags came from another acquisition and a smaller comparison family. Failure to detect any adjusted difference cannot prove locality. The prespecified residual QB5 contrast was 0.019287 (95% interval 0.004553 to 0.034021). A 60 ns timing change cannot separate control leakage, multiplexed readout, drift or other shared-device effects. Neither Mermin row establishes a loophole-free test or genuine multipartite nonlocality.
+
+The [assignment analysis](QB5_LOCALIZATION.md) is exploratory. Conditioning and agreement on held-out computational inputs cannot establish transfer to entangled states or rotated measurements. The 80.74% model ratio is not a measured causal fraction. No validated readout mitigation is claimed, and no processed sensitivity estimate enters the official rows.
 
 ## Pilot inclusion
 
