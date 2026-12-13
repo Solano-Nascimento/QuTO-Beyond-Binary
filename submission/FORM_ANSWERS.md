@@ -28,7 +28,7 @@ We also tested the limitations of our optimization. A 22-site path selected for 
 
 ## Part 2 · Criteria 3 and 4 · Scale and flexibility
 
-Proposed weighting for team approval is 30% for scale and 10% for flexibility. Our largest confirmed target is Cluster-21. Its half-credit GME witness gave 0.52151 ± 0.01368 across ten fresh Emerald jobs, with pooled 95% lower limit 0.51296. The secondary two-color test failed. We also confirmed GHZ at 10, 13 and 14 qubits. The two families demonstrate different entanglement structures. Different register sizes do not establish mutual orthogonality at fixed dimension. We make no additional orthogonal-state claim.
+Proposed weighting for team approval is 30% for scale and 10% for flexibility. Our largest confirmed target is Cluster-21. Its half-credit GME witness gave 0.52151 ± 0.01368 across ten fresh Emerald jobs, with pooled 95% lower limit 0.51296. The secondary two-color test failed. We also confirmed GHZ at 10, 13 and 14 qubits. The two families demonstrate different entanglement structures. On a fixed ten-qubit Garnet register, four GHZ basis targets passed simultaneous 95% GME bounds (0.518962, 0.517888, 0.544450, 0.543962) across ten matched jobs. Their ideal Gram matrix is identity. Noisy-state orthogonality was not measured.
 
 The LAGRANGE diagnostic used ten randomized blocks. The measured SPAM model predicts a witness loss of 0.2252 against an observed deficit of 0.2789. The 120 ns idle and matched CZ-pair contrasts both include zero at the adjusted level. A dominant cause remains unresolved.
 

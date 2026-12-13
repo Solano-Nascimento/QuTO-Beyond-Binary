@@ -119,3 +119,7 @@ All ten fresh Emerald jobs returned 81,920 shots under the pinned calibration. T
 ### Cluster-22 reconciliation after PR #19
 
 PR #19 merged through da084ff. Prepared a separate integration PR carrying 130136a. Verified the ten tracked intent, job, raw and usage records against summary.json. The certified Cluster-21 archive and submission/PART_2.csv match the integrated branch byte for byte.
+
+### Garnet GHZ-10 orthogonal family
+
+Confirmed all four targets on ten matched eight-circuit jobs after an excluded pilot. All four simultaneous lower bounds exceeded 0.5. The ideal Gram matrix is identity. Noisy-state overlaps were not measured. Preserved all 90,112 shots including the screen. The timelines sum to 29.543370 seconds (estimated 14.77 credits). Independent parity and population recounts, 11 focused tests and offline notebook reproduction passed. [Scientific report](../../submission/PART_2_RESONANCE.md#four-ghz-targets-on-the-same-ten-garnet-qubits).

@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def compile_settings(n=10, backend=None):
-    edge_score = load_edge_benchmark()
+    edge_score = load_edge_benchmark(ROOT/"results/raw/edge_benchmark_garnet/counts.json")
     if backend is None:
         backend = mock_garnet(edge_score)
 

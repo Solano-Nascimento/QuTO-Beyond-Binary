@@ -156,3 +156,34 @@ def run(device,n,*,approved=False,confirm=False):
         times.append(seconds)
         rows.append(scores)
     record(base/"summary.json",dict(excluded_pilot=ids[0],job_ids=ids[1:],seconds=times[1:],stats=summarize(rows)))
+
+
+def audit():
+    """Rebuild the four scores from each job with disjoint pilot and confirmation IDs."""
+    base = ROOT_DIR/"ghz10"
+    plan = read(folder(10)/"plan.json")
+    native = read(folder(10)/"native.json")
+    if (digest(plan)!="8fe1390fbc93dd85487689bbb067afa8dcc3aef1bfa9700349ddaf670e31f7da"
+            or list(map(digest,native))!=plan["native_sha256"]):
+        raise ValueError("Frozen definition mismatch")
+    rows,ids,times = [],[],[]
+    for i in range(11):
+        path = base/("pilot" if not i else f"run_{i:02}")
+        uid = read(path/"job.json")["job_id"]
+        raw = read(path/"raw.json")
+        usage = read(path/"usage.json")
+        if (not uid or uid in ids or raw["job_id"]!=uid or usage["job_id"]!=uid
+                or read(path/"intent.json")["plan_sha256"]!=digest(plan)):
+            raise ValueError("Unmatched job")
+        scores = analyze(raw,plan)
+        if scores!=read(path/"scores.json"):
+            raise ValueError("Archived score mismatch")
+        if i==0 and min(x["score"] for x in scores.values())<=.5+penalty(10):
+            raise ValueError("Pilot failed screen")
+        rows.append(scores)
+        ids.append(uid)
+        times.append(usage["seconds"])
+    rebuilt = dict(excluded_pilot=ids[0],job_ids=ids[1:],seconds=times[1:],stats=summarize(rows[1:]))
+    if rebuilt!=read(base/"summary.json"):
+        raise ValueError("Archive summary mismatch")
+    return rebuilt

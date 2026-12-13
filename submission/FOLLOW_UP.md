@@ -31,34 +31,9 @@ coherent cancellation, drift, crosstalk or individual gate infidelity.
 82–85 execution seconds extrapolating historical throughput. Reprice
 after scheduling and require separate authorization.
 
-## Garnet GHZ basis · ideal targets only
+## Garnet GHZ basis · completed
 
-Run `python -m src.final_diagnostics` from the root to check the Gram
-matrix, ideal adapted witnesses and four physical CZ edges against the
-archived GHZ-13 pilot calibration. Logical q0..4 map to QB9, QB4, QB8,
-QB10, QB14. Apply a root Y rotation and four CZs sandwiched by opposite
-leaf Y rotations. Implement the minus sign by root X and Y π rotations,
-then optionally flip q0. Rotations use the corresponding PRX axes.
-Z/X depths including readout are 7/8, 8/9, 7/8 and 9/10 respectively
-for plus, minus, flipped plus and flipped minus. These are offline
-circuit depths. Verify live native serialization before any hardware run.
-
-Undo the q0 bit flip in Z and swap the accepted X parity for minus.
-The sum of these pass probabilities minus one bounds target fidelity
-by local unitary equivalence. Use ten randomized blocks, one independent
-job per target per block, two settings × 1,024 shots, 40 jobs and
-81,920 shots total. Report mean, sample SD and standardized margin per
-target. Require pooled two-setting Hoeffding lower > 0.5 at alpha 0.0125
-per target to control the family at 5%. An identity ideal Gram matrix
-does not establish orthogonal noisy outputs.
-
-Proposed hard budget **40 Resonance credits total**, at most one per job,
-zero authorized now. This is a spending ceiling, not a quoted tariff.
-At the archived GHZ-13 rate of 29.24 s per 81,920 shots allow roughly
-30 QPU seconds before overhead. Require a verified tariff and worst-case
-cost within both caps first. Stop for price, calibration, mapping, wiring
-or fingerprint drift, partial counts, failed jobs or ambiguous submission.
-Never retry automatically or report incomplete blocks as confirmation.
+The [GHZ-10 matched series](PART_2_RESONANCE.md#four-ghz-targets-on-the-same-ten-garnet-qubits) superseded the proposed GHZ-5 fallback. All four pooled GME bounds passed on ten fresh eight-circuit jobs. Ideal statevectors establish target orthogonality. Experimental output overlaps remain unknown.
 
 ## Emerald · measured generator diagnostics
 
