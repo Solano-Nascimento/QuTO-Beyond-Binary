@@ -68,6 +68,12 @@ def records(part):
         fresh = audit21()
         primary = fresh["statistics"]["half_credit"]
         yield "Cluster-21", primary["scores"], primary["pooled_lower95"], fresh["job_ids"]
+        from src.ghz_orthogonal_series import audit as orthogonal_audit
+        batch = orthogonal_audit()
+        for target, label in zip(("plus","minus","flipped_plus","flipped_minus"),
+                                 ("+","-","X0 +","X0 -")):
+            stat = batch["stats"][target]
+            yield "GHZ-10 basis " + label, stat["scores"], stat["lower95"], batch["job_ids"]
     else:
         raise ValueError("Unknown challenge part")
 
@@ -76,9 +82,14 @@ def build(part):
     with (GHZ / f"GHZ_PART{part}_SUBMISSION.csv").open(encoding="utf-8-sig", newline="") as f:
         reference = {row[0]: row for row in list(csv.reader(f))[1:]}
     results, seen = [], set()
+    basis_ids = None
     for name, scores, lower, jobs in records(part):
         size = 20 if name in ("GHZ-13", "GHZ-14") else 10
-        if len(scores) != 10 or len(jobs) != size or len(set(jobs)) != size or seen.intersection(jobs) or not all(jobs):
+        basis = name.startswith("GHZ-10 basis ")
+        shared = basis and basis_ids is not None and jobs == basis_ids
+        if basis and basis_ids is None:
+            basis_ids = jobs
+        if len(scores) != 10 or len(jobs) != size or len(set(jobs)) != size or (seen.intersection(jobs) and not shared) or not all(jobs):
             raise ValueError(f"Missing or duplicate jobs in {name}")
         seen.update(jobs)
         avg, sd = mean(scores), stdev(scores)
@@ -93,6 +104,8 @@ def build(part):
         elif name == "GHZ-5 tomography":
             method = "Full Pauli tomography (linear GHZ+ fidelity)"
             details = "Fixed QB3 star, four CZ, 243 matched settings, 512 shots each"
+        elif basis:
+            method = "Target-specific Z/X GHZ witness (IQM Garnet, four-target family)"
         elif name.startswith("GHZ"):
             original = reference[name]
             if not all(isclose(float(a), b, rel_tol=1e-10) for a, b in zip(original[2:6], numbers)):

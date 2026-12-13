@@ -1,0 +1,220 @@
+{
+  "gram": [
+    [
+      1.0,
+      -0.0,
+      0.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      1.0,
+      -0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      0.0,
+      -0.0,
+      1.0
+    ]
+  ],
+  "prefix_sha256": [
+    "24afafeffbe3022b73802ef47ec8dc7a23680c31da275d0eabe11cf7fdc6c339",
+    "24afafeffbe3022b73802ef47ec8dc7a23680c31da275d0eabe11cf7fdc6c339",
+    "a343b1d166f3c60ae1679e6c8fd6e36d512a5a5c06e63e646159f2b59ff8ca95",
+    "a343b1d166f3c60ae1679e6c8fd6e36d512a5a5c06e63e646159f2b59ff8ca95",
+    "258eb689a46dd9b8363ccbebac511490d99b966f10174cc63f9353b6309e3940",
+    "258eb689a46dd9b8363ccbebac511490d99b966f10174cc63f9353b6309e3940",
+    "47a3c28e4584017e7818e6d06799f6e66806e1e13732290cf277f3e382413303",
+    "47a3c28e4584017e7818e6d06799f6e66806e1e13732290cf277f3e382413303"
+  ],
+  "depths": [
+    10,
+    11,
+    10,
+    11,
+    10,
+    11,
+    10,
+    11
+  ],
+  "backend": "garnet",
+  "n": 10,
+  "targets": [
+    "plus",
+    "minus",
+    "flipped_plus",
+    "flipped_minus"
+  ],
+  "layout": [
+    8,
+    3,
+    7,
+    4,
+    0,
+    2,
+    12,
+    9,
+    5,
+    1
+  ],
+  "circuits": 8,
+  "shots_per_setting": 1024,
+  "jobs": 10,
+  "total_shots": 81920,
+  "prep_hashes": 4,
+  "same_preparation_prefix": true,
+  "routing_cz": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "submission": "disabled",
+  "snapshot": "07812df3-2b4e-485c-869d-c38f5e4afb33",
+  "quality_id": "c55210be-d918-4a56-b04a-8213df27d0ad",
+  "path": [
+    "QB9",
+    "QB4",
+    "QB8",
+    "QB5",
+    "QB1",
+    "QB3",
+    "QB13",
+    "QB10",
+    "QB6",
+    "QB2"
+  ],
+  "names": [
+    "GHZ10_plus_Z",
+    "GHZ10_plus_X",
+    "GHZ10_minus_Z",
+    "GHZ10_minus_X",
+    "GHZ10_flipped_plus_Z",
+    "GHZ10_flipped_plus_X",
+    "GHZ10_flipped_minus_Z",
+    "GHZ10_flipped_minus_X"
+  ],
+  "native_sha256": [
+    "9e91a0b8702ef8fa325af0e13114c8b5fdf5eea1b54429c343107412af68d2be",
+    "c2456d20e96fd3761bf513604105b08526ffa415924a3f59d60b297dcf99211c",
+    "ed39798b8a703a4e695305b19a9475d7cff3db2939984b070b434e5fa9a81c20",
+    "fe601b0e9a10b6992c27d563db947626b331698c9ef2825ebfb3be4c3bf48aea",
+    "a265668facd8e724e6b099ab2a341b5986df8520d50d4af63ad18a0be2464f8d",
+    "005e95953df063750e504d406b232d6973435bb591945ea6bd6b5e4f9dfa31f6",
+    "36e9804d0decd2a498ebfa53267ee94a3089f336e9a1075620aa21b6bf74cb68",
+    "cf69ac8a77629f32e5f461e4926dcca2810011ce33286e6cbc91b34e9e300faa"
+  ],
+  "native_prefixes": [
+    "8412cd62c06c1d0e95b5b3d468d3f28f195b4da2c3aa793d0c8facde3f6af014",
+    "8412cd62c06c1d0e95b5b3d468d3f28f195b4da2c3aa793d0c8facde3f6af014",
+    "6ceac7ac2741a8500a1ac5bc2fa8436f87beddf3652dd9145bf948eab9899cea",
+    "6ceac7ac2741a8500a1ac5bc2fa8436f87beddf3652dd9145bf948eab9899cea",
+    "3c75edf63966c2e5841f3f161f76efc193e6a0fe5993e9f69b4d1de43de97f71",
+    "3c75edf63966c2e5841f3f161f76efc193e6a0fe5993e9f69b4d1de43de97f71",
+    "3a75ded50efe0715eeecaba74b54667f1e98e63b8ac965591650fc4b9cd8be22",
+    "3a75ded50efe0715eeecaba74b54667f1e98e63b8ac965591650fc4b9cd8be22"
+  ],
+  "wiring": {
+    "shots": 1024,
+    "heralding": "none",
+    "requested_calibration": "07812df3-2b4e-485c-869d-c38f5e4afb33",
+    "circuits": [
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      },
+      {
+        "n": 10,
+        "operations": [
+          "measure"
+        ],
+        "implementations": [
+          "default"
+        ],
+        "wiring_matches": true
+      }
+    ]
+  },
+  "alpha": 0.0125,
+  "penalty": 0.020686524322427177,
+  "screen": "All four pilot scores strictly above 0.5 + confirmation penalty. Otherwise consider GHZ-5 separately. Exclude pilot from all confirmation.",
+  "confirm": "All four pooled lower bounds strictly above 0.5. No postselection."
+}
