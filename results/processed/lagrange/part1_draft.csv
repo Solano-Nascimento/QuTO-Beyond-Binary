@@ -1,0 +1,3 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),Error bar (of different runs for your result),Margin,Raw / processed,optimizations
+GHZ-5,Two-setting stabilizer witness,0.72861328125,0.5,0.01203502953463441,18.995656021623933,Raw,Star-topology-aware mapping
+Cluster-5,Two-colour stabilizer witness,0.58359375,0.5,0.01707790381515302,4.89484839034099,Raw,Star routing with 6 CZ per setting and logical bit remapping
