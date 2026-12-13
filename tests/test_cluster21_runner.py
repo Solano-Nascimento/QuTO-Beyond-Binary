@@ -15,6 +15,7 @@ def device(tmp_path, monkeypatch):
     b.name = "emerald"
     b.client.get_dynamic_quantum_architecture.return_value.calibration_set_id = r.SNAPSHOT
     b.seconds = 7
+    b.bits = 21
     jobs = {}
 
     def submit(definition):
@@ -23,7 +24,7 @@ def device(tmp_path, monkeypatch):
         events = [NS(status="execution_started", timestamp=start),
                   NS(status="execution_ended", timestamp=start+timedelta(seconds=b.seconds))]
         tracker = NS(job_id=uid, payload=lambda: definition, job_data=NS(timeline=events))
-        result = NS(job_id=uid, success=True, get_counts=lambda: [{"1"*21:4096}]*2,
+        result = NS(job_id=uid, success=True, get_counts=lambda: [{"1"*getattr(b, "bits", 21):4096}]*2,
                     results=[NS(header={"name":c.name}, calibration_set_id=r.SNAPSHOT)
                              for c in definition.circuits])
         jobs[uid] = NS(job_id=lambda:uid, result=Mock(return_value=result), _job_tracker=tracker)
@@ -100,4 +101,16 @@ def test_authorized_above_estimate(device):
     device.seconds = 12
     state = r.execute(device, approval=r.APPROVAL, dashboard_clear=True, available=120)
     assert sum(state["estimated_credits"]) == 90
+    assert device.client.submit_circuit_job.call_count == 10
+
+
+def test_qb8(device, monkeypatch, tmp_path):
+    monkeypatch.setattr(r, "SERIES22", tmp_path/"qb8")
+    device.bits = 22
+    state = r.execute(device, approval=r.APPROVAL22, dashboard_clear=True, qb8=True)
+    assert len(state["job_ids"]) == 10
+    assert not r.SERIES.exists()
+    assert state == r.audit(qb8=True)
+    with pytest.raises(RuntimeError):
+        r.execute(device, approval=r.APPROVAL22, dashboard_clear=True, qb8=True)
     assert device.client.submit_circuit_job.call_count == 10
