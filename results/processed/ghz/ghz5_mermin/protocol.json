@@ -1,0 +1,252 @@
+{
+  "blocks": [
+    {
+      "order": [
+        "T_YYXYY",
+        "T_YYYYX",
+        "T_XXXXX",
+        "T_XXYXY",
+        "T_XYYXX",
+        "T_XYYYY",
+        "T_YXXXY",
+        "T_XYXXY",
+        "T_YYXXX",
+        "T_YXXYX",
+        "T_XXYYX",
+        "T_YXYXX",
+        "T_XXXYY",
+        "T_YYYXY",
+        "T_XYXYX",
+        "T_YXYYY"
+      ],
+      "sha256": "eb1e55abd5c4b01e30d5e6109906e21aa3d7fa7b62a57bdf53489b8a62c03faf"
+    },
+    {
+      "order": [
+        "T_YXYXX",
+        "T_XYXXY",
+        "T_YXXXY",
+        "T_XXXYY",
+        "T_XXXXX",
+        "T_YYXYY",
+        "T_XYYYY",
+        "T_YXXYX",
+        "T_XXYXY",
+        "T_XYXYX",
+        "T_YYYXY",
+        "T_XXYYX",
+        "T_YXYYY",
+        "T_XYYXX",
+        "T_YYYYX",
+        "T_YYXXX"
+      ],
+      "sha256": "af9910c0a54542c9db6d1c4b35d90718acce8d94e9e46878c42a4bcc25e385e6"
+    },
+    {
+      "order": [
+        "T_YXYXX",
+        "T_YXYYY",
+        "T_XYYYY",
+        "T_YYYXY",
+        "T_YYYYX",
+        "T_XYXYX",
+        "T_XXYXY",
+        "T_YXXXY",
+        "T_YXXYX",
+        "T_XXXXX",
+        "T_XXYYX",
+        "T_XXXYY",
+        "T_YYXXX",
+        "T_XYXXY",
+        "T_XYYXX",
+        "T_YYXYY"
+      ],
+      "sha256": "80faa4c5262589b06a7d7b31b8cea487dbe3d20e906b284d334ed72744a8ae49"
+    },
+    {
+      "order": [
+        "T_XXXXX",
+        "T_YXXXY",
+        "T_XYYXX",
+        "T_YXYXX",
+        "T_XXYYX",
+        "T_XXYXY",
+        "T_YYXXX",
+        "T_YYYXY",
+        "T_XYXYX",
+        "T_XYXXY",
+        "T_YXXYX",
+        "T_YYXYY",
+        "T_YXYYY",
+        "T_XYYYY",
+        "T_XXXYY",
+        "T_YYYYX"
+      ],
+      "sha256": "db0313b6bd4e9d86ef71afb745ad0ef67cffc7f74509abe1785b8998199ced8d"
+    },
+    {
+      "order": [
+        "T_YXYYY",
+        "T_XYXXY",
+        "T_XXYXY",
+        "T_YXYXX",
+        "T_YXXXY",
+        "T_XYXYX",
+        "T_XXXYY",
+        "T_XYYYY",
+        "T_YYYYX",
+        "T_XXXXX",
+        "T_YYXXX",
+        "T_YYXYY",
+        "T_YXXYX",
+        "T_XXYYX",
+        "T_YYYXY",
+        "T_XYYXX"
+      ],
+      "sha256": "a0720891ab9c21b1921bebf33c924c0ff928f10a249e1b0021167fd2952b3675"
+    },
+    {
+      "order": [
+        "T_XYYXX",
+        "T_YXXXY",
+        "T_YYYXY",
+        "T_XYXYX",
+        "T_XXXYY",
+        "T_YXYYY",
+        "T_YXYXX",
+        "T_XXYYX",
+        "T_YYYYX",
+        "T_YYXYY",
+        "T_XYYYY",
+        "T_YYXXX",
+        "T_XXYXY",
+        "T_XYXXY",
+        "T_YXXYX",
+        "T_XXXXX"
+      ],
+      "sha256": "1c49e08edbbb48af844698c528ef1657270f31d245759200ac5f8218de2fe988"
+    },
+    {
+      "order": [
+        "T_YXXXY",
+        "T_XXXYY",
+        "T_YXYYY",
+        "T_XYXXY",
+        "T_YYYYX",
+        "T_YYYXY",
+        "T_YYXYY",
+        "T_XXXXX",
+        "T_YYXXX",
+        "T_XYXYX",
+        "T_XYYXX",
+        "T_XXYXY",
+        "T_XYYYY",
+        "T_YXYXX",
+        "T_XXYYX",
+        "T_YXXYX"
+      ],
+      "sha256": "1fe19543d38287be33890bde494f9f98eaae6c92c38210e582b115bcc0cc6ed8"
+    },
+    {
+      "order": [
+        "T_XYXXY",
+        "T_YYYXY",
+        "T_XXYXY",
+        "T_YXXXY",
+        "T_XYXYX",
+        "T_YYYYX",
+        "T_XXXXX",
+        "T_YXYYY",
+        "T_XYYYY",
+        "T_XYYXX",
+        "T_YXXYX",
+        "T_YYXXX",
+        "T_XXXYY",
+        "T_XXYYX",
+        "T_YXYXX",
+        "T_YYXYY"
+      ],
+      "sha256": "65f33e3d61646b1893950b5edb5846fc7f144679a434c81c421261e67bc3b283"
+    },
+    {
+      "order": [
+        "T_YXXYX",
+        "T_YYYYX",
+        "T_XXXXX",
+        "T_XXXYY",
+        "T_YYYXY",
+        "T_YYXXX",
+        "T_YXYXX",
+        "T_YXXXY",
+        "T_YXYYY",
+        "T_XYXYX",
+        "T_YYXYY",
+        "T_XYYYY",
+        "T_XXYYX",
+        "T_XYYXX",
+        "T_XXYXY",
+        "T_XYXXY"
+      ],
+      "sha256": "ea8bbdb0c073a4a5c7a4436b3999da07d27f5b6bf979178a66237d0aaea4ef60"
+    },
+    {
+      "order": [
+        "T_YYXYY",
+        "T_XYYYY",
+        "T_XXXXX",
+        "T_YXYXX",
+        "T_YXYYY",
+        "T_XXYYX",
+        "T_YYXXX",
+        "T_YYYXY",
+        "T_XYXXY",
+        "T_YXXYX",
+        "T_YXXXY",
+        "T_XYYXX",
+        "T_XXXYY",
+        "T_XYXYX",
+        "T_YYYYX",
+        "T_XXYXY"
+      ],
+      "sha256": "07b891cacda27ffc7d65ebbf7296b3e036f830e0fee2fbebb9fae77bbf9d1614"
+    }
+  ],
+  "signs": {
+    "XXXXX": 1,
+    "XXXYY": -1,
+    "XXYXY": -1,
+    "XXYYX": -1,
+    "XYXXY": -1,
+    "XYXYX": -1,
+    "XYYXX": -1,
+    "XYYYY": 1,
+    "YXXXY": -1,
+    "YXXYX": -1,
+    "YXYXX": -1,
+    "YXYYY": 1,
+    "YYXXX": -1,
+    "YYXYY": 1,
+    "YYYXY": 1,
+    "YYYYX": 1
+  },
+  "calibration": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+  "seed": 516512,
+  "logical_to_physical": [
+    3,
+    1,
+    2,
+    4,
+    5
+  ],
+  "setting_order": "q0 first",
+  "outcome_order": "c4 first",
+  "shots_per_setting": 512,
+  "maximum_seconds_estimated": 60,
+  "alpha": 0.05,
+  "threshold": 11.313708498984761,
+  "individual_penalty": 0.43270459565057134,
+  "pooled_penalty": 0.13683320762779935,
+  "acceptance": "Ten fresh valid jobs. Mean minus pooled penalty strictly above 8 sqrt(2), conditional on local quantum measurements and independent shots.",
+  "diagnostics": "All observable proper-subset correlators with identical local inputs across remote contexts. Paired t tests across jobs, Holm 5% within each dataset. Flag local-model concerns separately.",
+  "exclusions": "No postselection, mitigation, retrospective pooling, outcome-based stopping, retries or replacements."
+}

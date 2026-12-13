@@ -131,7 +131,7 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def verify(folder, block, seen):
+def verify(folder, block, seen, *, settings=38):
     from datetime import datetime
     uid = read(folder/'job.json')['job_id']
     raw = read(folder/'raw.json')
@@ -148,7 +148,7 @@ def verify(folder, block, seen):
               all(len(k)==5 and set(k)<=set('01') and type(v)==int and v>=0
                   for k,v in hist.items()),'histogram')
         hists[r['name']] = hist
-    check(len(hists)==38,'settings')
+    check(len(hists)==settings,'settings')
     def stamp(status):
         value, = [e['timestamp'] for e in read(folder/'timeline.json') if e['status']==status]
         return datetime.fromisoformat(value)
@@ -159,9 +159,6 @@ def verify(folder, block, seen):
 
 
 def execute(b, *, authorized, seconds, active_shots, project_checked, fresh):
-    from src.final_tomography import save
-    from qiskit.providers import JobStatus
-    import time
     check(authorized and project_checked and fresh and seconds>=100
           and 0<=active_shots<=2500000-38*512, 'authorization or resources')
     frozen = read(OUT/'preflight.json')
@@ -180,32 +177,41 @@ def execute(b, *, authorized, seconds, active_shots, project_checked, fresh):
         check(digest(submitted)==block['sha256'] and timing(job,comp)==frozen['pulses'],'drift')
         check_default(b)
         folder = RAW/f'block_{i:02}'
-        folder.mkdir(exist_ok=False)
-        save(folder/'submitted.json',submitted)
-        tracker = b.client.submit_circuit_job(job)
-        uid = str(tracker.job_id)
-        save(folder/'job.json',dict(job_id=uid))
-        print(i,uid,flush=True)
-        check(uid not in seen,'duplicate')
-        handle = b.retrieve_job(uid)
-        while True:
-            check_default(b)
-            status = handle.status()
-            if status==JobStatus.DONE:
-                break
-            check(status not in (JobStatus.CANCELLED,JobStatus.ERROR),'job failure')
-            time.sleep(6)
-        result = handle.result()
-        records = [dict(name=r['header']['name'],calibration=str(r.get('calibration_set_id')),
-                        shots=r['shots'],counts=dict(result.get_counts(k)))
-                   for k,r in enumerate(result.to_dict()['results'])]
-        save(folder/'raw.json',dict(job_id=result.job_id,records=records))
-        payload = handle._job_tracker.payload()
-        save(folder/'returned.json',dict(shots=payload.shots,calibration=str(payload.calibration_set_id),
-             circuits=[asdict(c) for c in payload.circuits]))
-        save(folder/'timeline.json',[dict(status=e.status,timestamp=e.timestamp.isoformat())
-                                    for e in handle._job_tracker.job_data.timeline])
-        check_default(b)
+        dispatch(b, job, folder, seen)
         _, cost, _ = verify(folder,block,seen)
         spent += cost
         print('validated',i,spent,flush=True)
+
+
+def dispatch(b, job, folder, seen):
+    """Submit once to an exclusive directory and collect, without retry."""
+    from src.final_tomography import save
+    from qiskit.providers import JobStatus
+    import time
+    submitted = [asdict(c) for c in job.circuits]
+    folder.mkdir(exist_ok=False)
+    save(folder/'submitted.json',submitted)
+    tracker = b.client.submit_circuit_job(job)
+    uid = str(tracker.job_id)
+    save(folder/'job.json',dict(job_id=uid))
+    print(folder.name,uid,flush=True)
+    check(uid not in seen,'duplicate')
+    handle = b.retrieve_job(uid)
+    while True:
+        check_default(b)
+        status = handle.status()
+        if status==JobStatus.DONE:
+            break
+        check(status not in (JobStatus.CANCELLED,JobStatus.ERROR),'job failure')
+        time.sleep(6)
+    result = handle.result()
+    records = [dict(name=r['header']['name'],calibration=str(r.get('calibration_set_id')),
+                    shots=r['shots'],counts=dict(result.get_counts(k)))
+               for k,r in enumerate(result.to_dict()['results'])]
+    save(folder/'raw.json',dict(job_id=result.job_id,records=records))
+    payload = handle._job_tracker.payload()
+    save(folder/'returned.json',dict(shots=payload.shots,calibration=str(payload.calibration_set_id),
+         circuits=[asdict(c) for c in payload.circuits]))
+    save(folder/'timeline.json',[dict(status=e.status,timestamp=e.timestamp.isoformat())
+                                for e in handle._job_tracker.job_data.timeline])
+    check_default(b)
