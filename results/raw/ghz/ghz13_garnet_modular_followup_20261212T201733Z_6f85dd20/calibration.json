@@ -1,0 +1,1856 @@
+{
+  "backend": "garnet",
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "created_timestamp": "2026-12-12 02:40:03.465115+00:00",
+  "end_timestamp": "2026-12-12 02:40:03.667557+00:00",
+  "calibration_observations": 2588,
+  "quality_observations": 592,
+  "selected_quality_metrics": [
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.fidelity",
+      "value": 0.9391,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.fidelity",
+      "value": 0.9795,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.error_0_to_1",
+      "value": 0.0064,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.error_1_to_0",
+      "value": 0.0238,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.fidelity",
+      "value": 0.9762,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.error_0_to_1",
+      "value": 0.007,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.fidelity",
+      "value": 0.9841,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.error_0_to_1",
+      "value": 0.0062,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.fidelity",
+      "value": 0.9912,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.fidelity",
+      "value": 0.9257,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.error_1_to_0",
+      "value": 0.134,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.error_1_to_0",
+      "value": 0.0156,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.error_1_to_0",
+      "value": 0.0112,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.error_0_to_1",
+      "value": 0.0088,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.fidelity",
+      "value": 0.9836,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.error_0_to_1",
+      "value": 0.0086,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.error_1_to_0",
+      "value": 0.0298,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.error_0_to_1",
+      "value": 0.0054,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.fidelity",
+      "value": 0.9786,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.fidelity",
+      "value": 0.9816,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.fidelity",
+      "value": 0.9855,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.fidelity",
+      "value": 0.9858,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.error_0_to_1",
+      "value": 0.0146,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.error_0_to_1",
+      "value": 0.0094,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.error_0_to_1",
+      "value": 0.022,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.error_1_to_0",
+      "value": 0.0342,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.error_0_to_1",
+      "value": 0.0086,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.error_0_to_1",
+      "value": 0.0238,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.error_0_to_1",
+      "value": 0.0162,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.assignment_error",
+      "value": 0.01419999999999999,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.error_1_to_0",
+      "value": 0.0234,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.error_1_to_0",
+      "value": 0.019,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.error_1_to_0",
+      "value": 0.023,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.error_1_to_0",
+      "value": 0.0204,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.error_0_to_1",
+      "value": 0.0352,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.fidelity",
+      "value": 0.9884,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.assignment_error",
+      "value": 0.07430000000000003,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.error_1_to_0",
+      "value": 0.02,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.fidelity",
+      "value": 0.9869,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.error_1_to_0",
+      "value": 0.0866,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.error_1_to_0",
+      "value": 0.0144,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.assignment_error",
+      "value": 0.060899999999999954,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.assignment_error",
+      "value": 0.014499999999999957,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.assignment_error",
+      "value": 0.01639999999999997,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.assignment_error",
+      "value": 0.00880000000000003,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.assignment_error",
+      "value": 0.015900000000000025,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.assignment_error",
+      "value": 0.0131,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.assignment_error",
+      "value": 0.021399999999999975,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.assignment_error",
+      "value": 0.011600000000000055,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.assignment_error",
+      "value": 0.023800000000000043,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.assignment_error",
+      "value": 0.020499999999999963,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.assignment_error",
+      "value": 0.018399999999999972,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.error_0_to_1",
+      "value": 0.0086,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.error_1_to_0",
+      "value": 0.0078,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.error_0_to_1",
+      "value": 0.0192,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.fidelity",
+      "value": 0.9761,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.error_1_to_0",
+      "value": 0.0418,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.error_1_to_0",
+      "value": 0.024,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.error_0_to_1",
+      "value": 0.007,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.assignment_error",
+      "value": 0.011600000000000055,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.fidelity",
+      "value": 0.9786,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.error_0_to_1",
+      "value": 0.0074,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.assignment_error",
+      "value": 0.023399999999999976,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.fidelity",
+      "value": 0.9902,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.fidelity",
+      "value": 0.99,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.error_0_to_1",
+      "value": 0.0118,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.assignment_error",
+      "value": 0.007800000000000029,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.error_0_to_1",
+      "value": 0.023,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.fidelity",
+      "value": 0.9784,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.error_1_to_0",
+      "value": 0.0398,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.error_1_to_0",
+      "value": 0.0124,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.assignment_error",
+      "value": 0.03269999999999995,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.error_0_to_1",
+      "value": 0.0076,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.fidelity",
+      "value": 0.9639,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.error_0_to_1",
+      "value": 0.0254,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.fidelity",
+      "value": 0.9673,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.fidelity",
+      "value": 0.9728,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.error_1_to_0",
+      "value": 0.0182,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.error_1_to_0",
+      "value": 0.0648,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.fidelity",
+      "value": 0.9766,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.assignment_error",
+      "value": 0.009800000000000031,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.assignment_error",
+      "value": 0.010000000000000009,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.error_1_to_0",
+      "value": 0.029,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.error_0_to_1",
+      "value": 0.0076,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.error_1_to_0",
+      "value": 0.0134,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.assignment_error",
+      "value": 0.023900000000000032,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.error_1_to_0",
+      "value": 0.0104,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.assignment_error",
+      "value": 0.011299999999999977,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.fidelity",
+      "value": 0.9884,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.error_1_to_0",
+      "value": 0.0198,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.fidelity",
+      "value": 0.9851,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.fidelity",
+      "value": 0.9887,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.assignment_error",
+      "value": 0.021599999999999953,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.fidelity",
+      "value": 0.9922,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.error_0_to_1",
+      "value": 0.0116,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.assignment_error",
+      "value": 0.021399999999999975,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.assignment_error",
+      "value": 0.03610000000000002,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.assignment_error",
+      "value": 0.014900000000000024,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.error_0_to_1",
+      "value": 0.0098,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.error_0_to_1",
+      "value": 0.0052,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.error_1_to_0",
+      "value": 0.014,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.error_0_to_1",
+      "value": 0.006,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.error_1_to_0",
+      "value": 0.0578,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.assignment_error",
+      "value": 0.027200000000000002,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.fidelity:herald=measure.constant",
+      "value": 0.9899000204039992,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.assignment_error:herald=measure.constant",
+      "value": 0.010099979596000841,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.error_0_to_1:herald=measure.constant",
+      "value": 0.001224239951030402,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB2.error_1_to_0:herald=measure.constant",
+      "value": 0.01897571924097123,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB2.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.006033371014277478,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.fidelity:herald=measure.constant",
+      "value": 0.9890481064483112,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.assignment_error:herald=measure.constant",
+      "value": 0.010951893551688796,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.error_0_to_1:herald=measure.constant",
+      "value": 0.006345957011258956,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB3.error_1_to_0:herald=measure.constant",
+      "value": 0.015557830092118731,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB3.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.006229078444492275,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.fidelity:herald=measure.constant",
+      "value": 0.994955609362389,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.assignment_error:herald=measure.constant",
+      "value": 0.005044390637610974,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.error_0_to_1:herald=measure.constant",
+      "value": 0.002623083131557708,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB4.error_1_to_0:herald=measure.constant",
+      "value": 0.007465698143664245,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB4.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.0014484804211680746,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.fidelity:herald=measure.constant",
+      "value": 0.9356404958677687,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.assignment_error:herald=measure.constant",
+      "value": 0.06435950413223135,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.error_0_to_1:herald=measure.constant",
+      "value": 0.007851239669421488,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB5.error_1_to_0:herald=measure.constant",
+      "value": 0.12086776859504132,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB5.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.004406059065187651,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.fidelity:herald=measure.constant",
+      "value": 0.9900908340214699,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.assignment_error:herald=measure.constant",
+      "value": 0.009909165978530088,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.error_0_to_1:herald=measure.constant",
+      "value": 0.00763831544178365,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB6.error_1_to_0:herald=measure.constant",
+      "value": 0.01218001651527663,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB6.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.008051654007134035,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.fidelity:herald=measure.constant",
+      "value": 0.99026369168357,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.assignment_error:herald=measure.constant",
+      "value": 0.00973630831643002,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.error_0_to_1:herald=measure.constant",
+      "value": 0.0012170385395537525,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB7.error_1_to_0:herald=measure.constant",
+      "value": 0.018255578093306288,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB7.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.005543355110782411,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.fidelity:herald=measure.constant",
+      "value": 0.9925523349436393,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.assignment_error:herald=measure.constant",
+      "value": 0.007447665056360742,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.error_0_to_1:herald=measure.constant",
+      "value": 0.00040257648953301127,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB8.error_1_to_0:herald=measure.constant",
+      "value": 0.014492753623188406,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB8.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.0008944202367118237,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.fidelity:herald=measure.constant",
+      "value": 0.9799429851354103,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.assignment_error:herald=measure.constant",
+      "value": 0.020057014864589662,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.error_0_to_1:herald=measure.constant",
+      "value": 0.006312360008144981,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB9.error_1_to_0:herald=measure.constant",
+      "value": 0.03380166972103441,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB9.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.0028247639681910908,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.fidelity:herald=measure.constant",
+      "value": 0.9924582144313085,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.assignment_error:herald=measure.constant",
+      "value": 0.00754178556869145,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.error_0_to_1:herald=measure.constant",
+      "value": 0.0026498165511618424,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB10.error_1_to_0:herald=measure.constant",
+      "value": 0.012433754586220954,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB10.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.0040929288087026006,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.fidelity:herald=measure.constant",
+      "value": 0.9884526558891455,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.assignment_error:herald=measure.constant",
+      "value": 0.011547344110854452,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.error_0_to_1:herald=measure.constant",
+      "value": 0.008398068444257821,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB13.error_1_to_0:herald=measure.constant",
+      "value": 0.014696619777451186,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB13.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.02257806604041257,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.fidelity:herald=measure.constant",
+      "value": 0.9931282051282051,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.assignment_error:herald=measure.constant",
+      "value": 0.006871794871794901,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.error_0_to_1:herald=measure.constant",
+      "value": 0.001641025641025641,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB14.error_1_to_0:herald=measure.constant",
+      "value": 0.012102564102564103,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB14.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.00842969014409578,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.fidelity:herald=measure.constant",
+      "value": 0.9846169519152405,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.assignment_error:herald=measure.constant",
+      "value": 0.015383048084759543,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.error_0_to_1:herald=measure.constant",
+      "value": 0.0024449877750611247,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB15.error_1_to_0:herald=measure.constant",
+      "value": 0.028321108394458026,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB15.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.0063055662285750325,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.fidelity:herald=measure.constant",
+      "value": 0.939103255011856,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.assignment_error:herald=measure.constant",
+      "value": 0.060896744988144014,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.error_0_to_1:herald=measure.constant",
+      "value": 0.027807717180426815,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure.constant.QB19.error_1_to_0:herald=measure.constant",
+      "value": 0.09398577279586118,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB19.init_error:herald=measure.constant:measure=measure.constant",
+      "value": 0.012108583350985636,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.fidelity:herald=measure.constant",
+      "value": 0.9943604204050244,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.assignment_error:herald=measure.constant",
+      "value": 0.00563957959497563,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.error_0_to_1:herald=measure.constant",
+      "value": 0.002050756216354781,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB2.error_1_to_0:herald=measure.constant",
+      "value": 0.009228402973596514,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB2.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.010118092183820093,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.fidelity:herald=measure.constant",
+      "value": 0.9838677152651745,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.assignment_error:herald=measure.constant",
+      "value": 0.01613228473482553,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.error_0_to_1:herald=measure.constant",
+      "value": 0.008872756604154063,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB3.error_1_to_0:herald=measure.constant",
+      "value": 0.023391812865497075,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.fidelity:herald=measure.constant",
+      "value": 0.9929378531073446,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.assignment_error:herald=measure.constant",
+      "value": 0.007062146892655385,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.error_0_to_1:herald=measure.constant",
+      "value": 0.005649717514124294,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB4.error_1_to_0:herald=measure.constant",
+      "value": 0.00847457627118644,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB4.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.002683718967845139,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.fidelity:herald=measure.constant",
+      "value": 0.9647806004618937,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.assignment_error:herald=measure.constant",
+      "value": 0.035219399538106266,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.error_0_to_1:herald=measure.constant",
+      "value": 0.016166281755196306,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB5.error_1_to_0:herald=measure.constant",
+      "value": 0.054272517321016164,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.fidelity:herald=measure.constant",
+      "value": 0.9985261606484893,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.assignment_error:herald=measure.constant",
+      "value": 0.0014738393515106862,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.error_0_to_1:herald=measure.constant",
+      "value": 0.00024563989191844754,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB6.error_1_to_0:herald=measure.constant",
+      "value": 0.002702038811102923,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB6.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.001590733416706569,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.fidelity:herald=measure.constant",
+      "value": 0.9692400482509047,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.assignment_error:herald=measure.constant",
+      "value": 0.030759951749095293,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.error_0_to_1:herald=measure.constant",
+      "value": 0.009047044632086852,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB7.error_1_to_0:herald=measure.constant",
+      "value": 0.05247285886610374,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.fidelity:herald=measure.constant",
+      "value": 0.987143849895761,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.assignment_error:herald=measure.constant",
+      "value": 0.012856150104239017,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.error_0_to_1:herald=measure.constant",
+      "value": 0.009728978457261988,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB8.error_1_to_0:herald=measure.constant",
+      "value": 0.015983321751216122,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.fidelity:herald=measure.constant",
+      "value": 0.9780517137702947,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.assignment_error:herald=measure.constant",
+      "value": 0.02194828622970535,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.error_0_to_1:herald=measure.constant",
+      "value": 0.004810583283223091,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB9.error_1_to_0:herald=measure.constant",
+      "value": 0.039085989176187615,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.fidelity:herald=measure.constant",
+      "value": 0.9945010183299389,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.assignment_error:herald=measure.constant",
+      "value": 0.005498981670061132,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.error_0_to_1:herald=measure.constant",
+      "value": 0.0028513238289205704,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB10.error_1_to_0:herald=measure.constant",
+      "value": 0.008146639511201629,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB10.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.006577201052771264,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.fidelity:herald=measure.constant",
+      "value": 0.9926918392204629,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.assignment_error:herald=measure.constant",
+      "value": 0.0073081607795371095,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.error_0_to_1:herald=measure.constant",
+      "value": 0.0054811205846528625,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB13.error_1_to_0:herald=measure.constant",
+      "value": 0.009135200974421437,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB13.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.012921568376047965,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.fidelity:herald=measure.constant",
+      "value": 0.9914495114006515,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.assignment_error:herald=measure.constant",
+      "value": 0.008550488599348482,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.error_0_to_1:herald=measure.constant",
+      "value": 0.0028501628664495114,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB14.error_1_to_0:herald=measure.constant",
+      "value": 0.014250814332247556,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB14.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.006176504386924853,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.fidelity:herald=measure.constant",
+      "value": 0.9696785930867192,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.assignment_error:herald=measure.constant",
+      "value": 0.03032140691328078,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.error_0_to_1:herald=measure.constant",
+      "value": 0.0018192844147968466,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB15.error_1_to_0:herald=measure.constant",
+      "value": 0.058823529411764705,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB15.init_error:herald=measure.constant:measure=measure_fidelity.constant",
+      "value": 0.0041354501706467595,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.fidelity:herald=measure.constant",
+      "value": 0.977582065652522,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.assignment_error:herald=measure.constant",
+      "value": 0.022417934347477964,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.error_0_to_1:herald=measure.constant",
+      "value": 0.022017614091273018,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.ssro.measure_fidelity.constant.QB19.error_1_to_0:herald=measure.constant",
+      "value": 0.022818254603682947,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB2.qndness",
+      "value": 0.9699621612788445,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB2.leakage",
+      "value": 0.008641055437096205,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB2.seepage",
+      "value": 0.07336566748370137,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB2.local_correlation_steady_state",
+      "value": 0.9276121693056992,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB3.qndness",
+      "value": 0.9782573724000643,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB3.leakage",
+      "value": 0.0010704554807468678,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB3.seepage",
+      "value": 0.028303549239790112,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB3.local_correlation_steady_state",
+      "value": 0.9548003139200684,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB4.qndness",
+      "value": 0.9499733237271364,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB4.leakage",
+      "value": 0.027875821979337273,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB4.seepage",
+      "value": 0.19017716385118352,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB4.local_correlation_steady_state",
+      "value": 0.9155498987453986,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB5.qndness",
+      "value": 0.7206982269030732,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB5.leakage",
+      "value": 0.28989034704214994,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB5.seepage",
+      "value": 0.8540630731759498,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB5.local_correlation_steady_state",
+      "value": 0.8732945144799291,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB6.qndness",
+      "value": 0.7961644474823579,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB6.leakage",
+      "value": 0.25238369230551055,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB6.seepage",
+      "value": 0.4835989108995806,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB6.local_correlation_steady_state",
+      "value": 0.8285396344924333,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB7.qndness",
+      "value": 0.9646834333572518,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB7.leakage",
+      "value": 0.013162500756403347,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB7.seepage",
+      "value": 0.09805738524618725,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB7.local_correlation_steady_state",
+      "value": 0.9241038955166218,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB8.qndness",
+      "value": 0.9678525699207523,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB8.leakage",
+      "value": 0.0050909104254478555,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB8.seepage",
+      "value": 0.1486960211491387,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB8.local_correlation_steady_state",
+      "value": 0.5000000000047091,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB9.qndness",
+      "value": 0.9503608273954002,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB9.leakage",
+      "value": 0.011700804217065467,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB9.seepage",
+      "value": 0.363826834190306,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB9.local_correlation_steady_state",
+      "value": 0.5000003873646716,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB10.qndness",
+      "value": 0.9768259365948532,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB10.leakage",
+      "value": 0.0015697066340660318,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB10.seepage",
+      "value": 0.03205252265020075,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB10.local_correlation_steady_state",
+      "value": 0.9508695369688154,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB13.qndness",
+      "value": 0.9778260056063544,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB13.leakage",
+      "value": 0.0003087685025235441,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB13.seepage",
+      "value": 0.014344619686654498,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB13.local_correlation_steady_state",
+      "value": 0.9588841916919534,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB14.qndness",
+      "value": 0.9562265770441959,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB14.leakage",
+      "value": 0.00018372283516090206,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB14.seepage",
+      "value": 0.008959887476683862,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB14.local_correlation_steady_state",
+      "value": 0.9382582338345556,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB15.qndness",
+      "value": 0.9673552011152114,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB15.leakage",
+      "value": 0.0005542662657783303,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB15.seepage",
+      "value": 0.022627089094941596,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB15.local_correlation_steady_state",
+      "value": 0.954793866402245,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB19.qndness",
+      "value": 0.9026919671946583,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB19.leakage",
+      "value": 0.005472755822167484,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB19.seepage",
+      "value": 0.06391015836450067,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rrc.measure.constant.QB19.local_correlation_steady_state",
+      "value": 0.8375842337862414,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB2__QB5.fidelity:par=d2",
+      "value": 0.9926666456456652,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB2__QB5.fidelity:par=d2",
+      "value": 0.9968774522783909,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB9__QB14.fidelity:par=d2",
+      "value": 0.9943324030389948,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB14__QB9.fidelity:par=d2",
+      "value": 0.998150296899185,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB4__QB9.fidelity:par=d2",
+      "value": 0.993457666460634,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB4__QB9.fidelity:par=d2",
+      "value": 0.9978681103774447,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB15__QB19.fidelity:par=d2",
+      "value": 0.993886917234935,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB19__QB15.fidelity:par=d2",
+      "value": 0.9990100787155045,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB5__QB6.fidelity:par=d2",
+      "value": 0.9908400877008068,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB6__QB5.fidelity:par=d2",
+      "value": 0.9952353311507065,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB8__QB9.fidelity:par=d2",
+      "value": 0.9908119076214674,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB8__QB9.fidelity:par=d2",
+      "value": 0.996726654810542,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB8__QB13.fidelity:par=d2",
+      "value": 0.9933980396950812,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB8__QB13.fidelity:par=d2",
+      "value": 0.9972765864962004,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB10__QB15.fidelity:par=d2",
+      "value": 0.9864036080027871,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB10__QB15.fidelity:par=d2",
+      "value": 0.9921603144292249,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB3__QB8.fidelity:par=d2",
+      "value": 0.9891044169203262,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB8__QB3.fidelity:par=d2",
+      "value": 0.9951580308532781,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB6__QB7.fidelity:par=d2",
+      "value": 0.9866454248093245,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB6__QB7.fidelity:par=d2",
+      "value": 0.9928849655432317,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB9__QB10.fidelity:par=d2",
+      "value": 0.9925562047374181,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB10__QB9.fidelity:par=d2",
+      "value": 0.9968768843756015,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB2.fidelity:par=d2",
+      "value": 0.9985201039736922,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB2.fidelity:par=d2",
+      "value": 0.999316971064781,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB4.fidelity:par=d2",
+      "value": 0.998980232467833,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB4.fidelity:par=d2",
+      "value": 0.9995293380620768,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB6.fidelity:par=d2",
+      "value": 0.9994116489963785,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB6.fidelity:par=d2",
+      "value": 0.9997284533829439,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB8.fidelity:par=d2",
+      "value": 0.9987458648363294,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB8.fidelity:par=d2",
+      "value": 0.9994211683859981,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB10.fidelity:par=d2",
+      "value": 0.9993115426690269,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB10.fidelity:par=d2",
+      "value": 0.9996822504626278,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB14.fidelity:par=d2",
+      "value": 0.9991717026871343,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB14.fidelity:par=d2",
+      "value": 0.9996177089325236,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB19.fidelity:par=d2",
+      "value": 0.9960902568690637,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB19.fidelity:par=d2",
+      "value": 0.9981955031703371,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB3.fidelity:par=d2",
+      "value": 0.9990858056739876,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB3.fidelity:par=d2",
+      "value": 0.999578064157225,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB5.fidelity:par=d2",
+      "value": 0.9989334393192075,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB5.fidelity:par=d2",
+      "value": 0.9995077412242497,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB7.fidelity:par=d2",
+      "value": 0.9952283202199171,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB7.fidelity:par=d2",
+      "value": 0.9977976862553464,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB9.fidelity:par=d2",
+      "value": 0.9987318606654791,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB9.fidelity:par=d2",
+      "value": 0.9994147049225288,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB13.fidelity:par=d2",
+      "value": 0.9991864208017855,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB13.fidelity:par=d2",
+      "value": 0.9996245019085164,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.xy_sx.QB15.fidelity:par=d2",
+      "value": 0.9993250993501535,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.prx.drag_crf_sx.QB15.fidelity:par=d2",
+      "value": 0.9996885073923785,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.rb.clifford.uz_cz.QB4__QB5.fidelity:par=d2",
+      "value": 0.9938514190489186,
+      "unit": ""
+    },
+    {
+      "metric": "metrics.irb.cz.slepian_crf.QB4__QB5.fidelity:par=d2",
+      "value": 0.997726379284444,
+      "unit": ""
+    },
+    {
+      "metric": "characterization.model.QB3.t1_time",
+      "value": 3.4616452349373605e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB13.t1_time",
+      "value": 5.924388135719292e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB5.t1_time",
+      "value": 5.2003418377352304e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB9.t1_time",
+      "value": 2.971120391264486e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB15.t1_time",
+      "value": 3.740279219108178e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB7.t1_time",
+      "value": 4.188587696195109e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB13.t2_echo_time",
+      "value": 3.9106986210935184e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB9.t2_echo_time",
+      "value": 2.347081629256411e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB15.t2_echo_time",
+      "value": 2.516346647194026e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB7.t2_echo_time",
+      "value": 2.984134561415235e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB5.t2_echo_time",
+      "value": 2.1812155279802926e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB3.t2_echo_time",
+      "value": 2.6035674172990556e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB19.t2_echo_time",
+      "value": 2.6453071306586506e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB2.t2_echo_time",
+      "value": 1.9352289837938728e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB4.t2_echo_time",
+      "value": 1.8754571530424065e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB6.t2_echo_time",
+      "value": 2.3342601847236362e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB10.t2_echo_time",
+      "value": 2.6764971761927538e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB14.t2_echo_time",
+      "value": 2.0320809061575235e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB8.t2_echo_time",
+      "value": 1.5909656422430412e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB3.t2_time",
+      "value": 1.5168029563729079e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB15.t2_time",
+      "value": 1.3400069064581731e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB7.t2_time",
+      "value": 1.6103004978951938e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB9.t2_time",
+      "value": 1.0454394994268396e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB5.t2_time",
+      "value": 8.816730251781411e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB13.t2_time",
+      "value": 1.9976756317978253e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB10.t1_time",
+      "value": 3.981735504686799e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB4.t1_time",
+      "value": 2.583389898616113e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB19.t1_time",
+      "value": 5.2679938851005214e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB6.t1_time",
+      "value": 6.238914480142411e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB2.t1_time",
+      "value": 3.082367685292484e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB8.t1_time",
+      "value": 1.822622876903062e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB14.t1_time",
+      "value": 5.5333285529715364e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB2.t2_time",
+      "value": 8.367629357366331e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB6.t2_time",
+      "value": 9.608703282628216e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB19.t2_time",
+      "value": 9.586513544217106e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB8.t2_time",
+      "value": 8.489517485242462e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB4.t2_time",
+      "value": 9.822747069020085e-06,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB10.t2_time",
+      "value": 1.0815688024139139e-05,
+      "unit": "s"
+    },
+    {
+      "metric": "characterization.model.QB14.t2_time",
+      "value": 8.012785486155225e-06,
+      "unit": "s"
+    }
+  ],
+  "captured_at_utc": "2026-12-12T20:17:33.780497+00:00"
+}

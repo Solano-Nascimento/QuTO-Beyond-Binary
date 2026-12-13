@@ -1,0 +1,66 @@
+## Bereke's Update
+
+Committed and pushed the verified GHZ deliverables to `feature/bereke-ghz` as **`930deac`**. I verified the remote branch points to that commit. No branches were merged or rebased, and no QPU jobs were submitted.
+
+The 56-file commit adds the GHZ-10 ten-run raw archive and separate Star baseline, the LAGRANGE [pilot hash audit](./results/processed/ghz/lagrange_pilot_hash_audit/FINDINGS.md), updated [GHZ documentation](./GHZ_CERTIFICATION.md), the [reconciliation report](./results/processed/ghz/RECONCILIATION_REPORT.md), and a prepared [PR description](./results/processed/ghz/INTEGRATION_PR_DESCRIPTION.md).
+
+The [offline submission notebook](./notebooks/ghz_submission_reproduction.ipynb) executed all 5 code cells with zero errors and reproduced the official values from archived counts. The [Part 1](./results/processed/ghz/GHZ_PART1_SUBMISSION.csv) and [Part 2](./results/processed/ghz/GHZ_PART2_SUBMISSION.csv) GHZ-only CSVs use the respective official headers and contain only ten-run confirmations. **11 focused modular tests and 4 Z/X witness tests passed.** The normal pytest invocation remains affected by the existing environment mismatch; no dependencies were changed.
+
+Bekzhan’s archived GHZ-15 pilot independently recomputed to score `0.509848545792909` and direct 95% lower bound `0.4895655166631207`. It is documented as an **uncertified single pilot**, alongside GHZ-20, and excluded from the submission rows.
+
+The remaining integration work is team review of the prepared PR, shared cross-state CSV assembly, and resolution of pre-existing local edits to `notebooks/ghz_resonance.ipynb` and `src/ghz_experiments.py`. The LAGRANGE pilot-selection caveat remains in the documentation.
+
+
+-----
+
+GHZ reconciliation and submission preparation are complete.
+
+Branch: feature/bereke-ghz
+Commit: 930deac
+
+Delivered:
+- Verified raw experimental archives and statistical results.
+- Mathematical GHZ proof and experimental limitations.
+- Recovered LAGRANGE pilot circuit fingerprint.
+- Offline reproducible submission notebook (5/5 cells executed successfully).
+- Official Part 1 and Part 2 GHZ submission CSVs.
+- Reconciliation report and integration PR description.
+- All 15 focused witness tests passed.
+
+Bekzhan's GHZ-15 pilot was independently verified: score 0.5098485, lower bound 0.4895655. It remains an uncertified pilot and is excluded from the confirmation tables.
+
+The GHZ deliverables are ready for team review and integration into feature/ghz.
+
+Remaining work: PR review, shared cross-state CSV assembly and final submission.
+## 12 December 2026 — Progress log setup
+
+- Renamed this file to `Bereke's Update.md` to match the requested name and retained the prior GHZ reconciliation notes.
+- Adopted this file as Bereke's per-request progress log on `feature/bereke-ghz`. Future completed requests will add a concise entry and be committed and pushed on that branch.
+- This step changed documentation only; no QPU jobs, simulations, or shared team files were changed.
+
+## 12 December 2026 — GHZ integration PR
+
+- Created [PR #5](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/pull/5) from `feature/bereke-ghz` into `feature/ghz` using the prepared integration description. The GHZ reconciliation commit `930deac` is included.
+- Refreshed the read-only base reference to `6388f2c`. Reviewed all 360 PR paths through GitHub's paginated file API: no unrelated paths. GitHub reports the PR as `MERGEABLE` / `CLEAN`.
+- Preserved existing local edits. No merge, rebase, QPU job, or experimental-record change was made.
+
+## 12 December 2026 — GHZ-14 Garnet confirmation audit
+
+- Fetched `origin/feature/ghz` at `83529ee` and read Bekzhan's existing GHZ-14 pilot and nine follow-up archives without copying or modifying raw data.
+- Recomputed ten complete `k=14` modular runs: 20 unique job IDs, 81,920 shots, mean score `0.5687620468843017`, sample SD `0.011780408900433657`, standardized margin `5.836983033905589`, pooled direct 95% lower `0.5623479898945342`; all ten runs certify. Nine-follow-up-only values are retained in the derived validation JSON.
+- Checked fixed layout, direct wiring, 13 CZ gates, depth 11/12, common preparation and circuit hashes, and matching manifest calibration. Per-job result calibration and submitted QPY are absent from this archive; this limitation is documented.
+- Updated the GHZ-only Part 2 CSV, offline submission notebook, proof, README, reconciliation report and prepared PR #5 description. The notebook executed six code cells without errors; focused archive/CSV/syntax checks passed.
+- No QPU jobs, optimizer changes, raw-data edits, merge or rebase.
+
+## 2026-12-13 · LAGRANGE GHZ-5 tomography
+- Prepared a 243-setting offline cross-check from the verified native star prefix. Documented the root phase frame, fresh-count requirement, reconstruction, uncertainty and resource estimates in `results/processed/ghz/GHZ5_TOMOGRAPHY.md`.
+- Both focused tests and all three notebook code cells passed. Ideal, white-noise and separable results are synthetic. No QPU use or changes to certified records.
+
+## 2026-12-13 · LAGRANGE live tomography preflight
+- Authenticated read-only. Validated one local 243-circuit IQM definition against the archived star preparation and wiring. Frozen manifest and calibration guards in ghz5_lagrange_tomography_manifest.json and src/ghz5_live_preflight.py. Rebuild with prepare(backend) and check_default(backend) at each poll. Compare only a complete matched return via compare(counts, returned_calibration).
+- Provider policy limits concurrent shots to 2.5 million. No 20-circuit cap found. Plan 248,832 shots, about 102–105 execution seconds. Hold for Cluster-5, queue and budget. No jobs submitted.
+
+## 2026-12-13 · LAGRANGE 512-shot readiness
+- Verified ten collected Cluster-5 jobs and complete returned counts in Bekzhan’s 5bb38a5. Last collection 00:21:31 Rome time. Provider status operational and live calibration unchanged.
+- Prepared a separate 512-shot manifest and switched the preflight and analysis to 512. All 243 fingerprints match the original. One planned job, 124,416 shots, estimated 51–53 execution seconds, direct one-sided 95% penalty 0.030236152814101167.
+- Hold for dashboard verification of project balance and concurrent shots. Project views returned HTTP 401 and the SDK did not provide an active project job list. No submission.

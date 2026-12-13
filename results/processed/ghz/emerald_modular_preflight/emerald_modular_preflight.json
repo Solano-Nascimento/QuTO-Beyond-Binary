@@ -1,0 +1,1419 @@
+{
+  "data_origin": "live_read_only_emerald_preflight",
+  "qpu_jobs_submitted": 0,
+  "backend": "emerald",
+  "active_qubits": 53,
+  "available_qubits": [
+    "QB1",
+    "QB2",
+    "QB3",
+    "QB4",
+    "QB6",
+    "QB7",
+    "QB8",
+    "QB9",
+    "QB10",
+    "QB11",
+    "QB12",
+    "QB13",
+    "QB14",
+    "QB15",
+    "QB16",
+    "QB17",
+    "QB18",
+    "QB19",
+    "QB20",
+    "QB21",
+    "QB22",
+    "QB23",
+    "QB24",
+    "QB25",
+    "QB26",
+    "QB27",
+    "QB28",
+    "QB29",
+    "QB30",
+    "QB31",
+    "QB32",
+    "QB33",
+    "QB34",
+    "QB35",
+    "QB36",
+    "QB37",
+    "QB38",
+    "QB39",
+    "QB40",
+    "QB41",
+    "QB42",
+    "QB43",
+    "QB44",
+    "QB45",
+    "QB46",
+    "QB47",
+    "QB48",
+    "QB49",
+    "QB50",
+    "QB51",
+    "QB52",
+    "QB53",
+    "QB54"
+  ],
+  "available_couplings": 83,
+  "calibration_set_id": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "calibration_created_timestamp": "2026-12-12 05:15:42.060875+00:00",
+  "calibration_end_timestamp": "2026-12-12 05:15:43.183342+00:00",
+  "calibration_observations": 8408,
+  "quality_observations": 1802,
+  "source_pr": 2,
+  "source_commit": "87ce017044c8baa8054c88691f0f397a7a7ca92f",
+  "selection_input": "current calibrated IRB CZ fidelity; heuristic, not Emerald Bell-pair benchmark",
+  "optimization_level": 3,
+  "seed_transpiler": 2026,
+  "sizes": {
+    "20": {
+      "available": true,
+      "physical_mapping_logical_order": [
+        "QB3",
+        "QB4",
+        "QB7",
+        "QB8",
+        "QB9",
+        "QB10",
+        "QB12",
+        "QB13",
+        "QB16",
+        "QB17",
+        "QB18",
+        "QB19",
+        "QB20",
+        "QB21",
+        "QB24",
+        "QB25",
+        "QB26",
+        "QB33",
+        "QB34",
+        "QB42"
+      ],
+      "tree_edges_physical": [
+        [
+          "QB20",
+          "QB21"
+        ],
+        [
+          "QB13",
+          "QB21"
+        ],
+        [
+          "QB7",
+          "QB13"
+        ],
+        [
+          "QB12",
+          "QB13"
+        ],
+        [
+          "QB19",
+          "QB20"
+        ],
+        [
+          "QB18",
+          "QB19"
+        ],
+        [
+          "QB10",
+          "QB18"
+        ],
+        [
+          "QB18",
+          "QB26"
+        ],
+        [
+          "QB26",
+          "QB34"
+        ],
+        [
+          "QB33",
+          "QB34"
+        ],
+        [
+          "QB25",
+          "QB33"
+        ],
+        [
+          "QB17",
+          "QB25"
+        ],
+        [
+          "QB24",
+          "QB25"
+        ],
+        [
+          "QB9",
+          "QB17"
+        ],
+        [
+          "QB3",
+          "QB9"
+        ],
+        [
+          "QB16",
+          "QB17"
+        ],
+        [
+          "QB4",
+          "QB10"
+        ],
+        [
+          "QB8",
+          "QB9"
+        ],
+        [
+          "QB34",
+          "QB42"
+        ]
+      ],
+      "root_physical": "QB26",
+      "tree_height": 6,
+      "native_cz_per_setting": 19,
+      "z_depth": 16,
+      "equatorial_depth_range": [
+        17,
+        17
+      ],
+      "zero_routing_overhead": true,
+      "common_native_prefix_sha256": "af844d7601fb8784bc0dbaff279c1dd3a321f8aaa751db7d1909b1ef9e3cb421",
+      "calibration_quality": {
+        "selected_irb_cz_fidelity_min_mean": [
+          0.9971254425793088,
+          0.9979020855593725
+        ],
+        "selected_rb_cz_fidelity_min_mean": [
+          0.9887413712687478,
+          0.9940898405445787
+        ],
+        "selected_readout_fidelity_min_mean": [
+          0.974,
+          0.98523
+        ],
+        "selected_t1_seconds_min_mean": [
+          2.303921424716982e-05,
+          5.203604457941391e-05
+        ],
+        "selected_t2_seconds_min_mean": [
+          7.068082226242094e-06,
+          1.9766013529895798e-05
+        ]
+      },
+      "shot_allocation": {
+        "total_shots": 8192,
+        "z_shots": 2732,
+        "shots_per_equatorial_setting": 273,
+        "equatorial_settings": 20,
+        "expected_jobs_for_scalar_shots": 2,
+        "one_sided_95pct_penalty": 0.020283029129788226,
+        "minimum_score_to_certify_exclusive": 0.5202830291297882
+      },
+      "settings": [
+        {
+          "name": "Z",
+          "sign": 1,
+          "depth": 16,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "7adc0ed8a3e52934a294c9ae07c431e8ad5de6b344031e101fdee38e21f3046a"
+        },
+        {
+          "name": "E0",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "39df4f2e962f2d904f2f6dfff7cba75c8bebede2b7deba2cda6ad604e7501b3f"
+        },
+        {
+          "name": "E1",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "b0c0ec17e1d1411a94210cc19fab96c915f0869d96e6807c15367eb205826e72"
+        },
+        {
+          "name": "E2",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "1544dd805c51c49dba4b74836249bc5d202460f007a9f860afd8874dceb9df14"
+        },
+        {
+          "name": "E3",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "649a39065fb73a8580bd396deeaf17ee4f034a0cdae7a99e6bd7cab27a94a86b"
+        },
+        {
+          "name": "E4",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "8de87bcd9653815ba62bd4e0da0713f0637396b079961570dbe1733a093480a0"
+        },
+        {
+          "name": "E5",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "3e3318486f26ea22d44a77bd20cc147c60d3e8df7d6f69b73ea916b3b7fd3014"
+        },
+        {
+          "name": "E6",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "52a24738156a9e9d5d20f3d15e97958ee28d3f7cb5721f4c0020be7948926e9d"
+        },
+        {
+          "name": "E7",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "cf59f136f3fe78b348c46dbddf1f5a9eda4b7bae689eec4f2a0099012e18b5af"
+        },
+        {
+          "name": "E8",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "df523ad1bb3dffe7111de54fd674e5ca177bcbe6232799dca5ab0d9a3522f4f6"
+        },
+        {
+          "name": "E9",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "e90250100bf486e60da280582e679f81cf552940f7ac446b4c8dccc54943c887"
+        },
+        {
+          "name": "E10",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "163c2daa2601a9e46bf7b700171c7984c0d1517339327d366c8272345c9be0a6"
+        },
+        {
+          "name": "E11",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "848d7a37aa1e302a2eef6135e2832e97e82ca2f258f44edb58a4ba966b424e9c"
+        },
+        {
+          "name": "E12",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "642bc4e21efb02166defc91415cb29e99adfc6bcef31ad98f0facf53f89cf5f0"
+        },
+        {
+          "name": "E13",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "de495eca89f4acb44b374effb1b7c9272278fe93cfaafc47eb9d9f7bc28ef270"
+        },
+        {
+          "name": "E14",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "7130e1b6a23d56160e4a84fc4733905936d59e8756f05bab24daf4b6548e4827"
+        },
+        {
+          "name": "E15",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "2e4ca3aaf07b7ad81f0100d3bf3e144ac129a09c37048156154e0177bcb4ce2b"
+        },
+        {
+          "name": "E16",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "e94ac1757b39c053d1009e47ad1c5057ccebe81dbf8995071051f6b3bbf6d29f"
+        },
+        {
+          "name": "E17",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "025dbcae5325e9b95093b41fc14a11a2cfa1c5b8e7aaae98b5b8e8c803612d35"
+        },
+        {
+          "name": "E18",
+          "sign": 1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "12c40ec94992d37033c6d7b5958f241855978a6fc00c428febba0f2dfdfdce4a"
+        },
+        {
+          "name": "E19",
+          "sign": -1,
+          "depth": 17,
+          "native_cz": 19,
+          "swaps": 0,
+          "fingerprint_sha256": "1ca6e68ae4c249a03843e2b34e8504c6e3fbef0a138844bcaa5bcb948c81b213"
+        }
+      ],
+      "cz_applications_at_requested_shots": 155648,
+      "qpy_file": "ghz20_emerald.qpy",
+      "qpy_sha256": "fde4829022c22135c4715ef4bcb8e66adb66cbebbfc2016bc18edbef627c04cc"
+    },
+    "30": {
+      "available": true,
+      "physical_mapping_logical_order": [
+        "QB3",
+        "QB4",
+        "QB7",
+        "QB8",
+        "QB9",
+        "QB10",
+        "QB12",
+        "QB13",
+        "QB15",
+        "QB16",
+        "QB17",
+        "QB18",
+        "QB19",
+        "QB20",
+        "QB21",
+        "QB24",
+        "QB25",
+        "QB26",
+        "QB28",
+        "QB29",
+        "QB33",
+        "QB34",
+        "QB41",
+        "QB42",
+        "QB47",
+        "QB48",
+        "QB49",
+        "QB52",
+        "QB53",
+        "QB54"
+      ],
+      "tree_edges_physical": [
+        [
+          "QB20",
+          "QB21"
+        ],
+        [
+          "QB13",
+          "QB21"
+        ],
+        [
+          "QB7",
+          "QB13"
+        ],
+        [
+          "QB12",
+          "QB13"
+        ],
+        [
+          "QB19",
+          "QB20"
+        ],
+        [
+          "QB18",
+          "QB19"
+        ],
+        [
+          "QB10",
+          "QB18"
+        ],
+        [
+          "QB18",
+          "QB26"
+        ],
+        [
+          "QB26",
+          "QB34"
+        ],
+        [
+          "QB33",
+          "QB34"
+        ],
+        [
+          "QB25",
+          "QB33"
+        ],
+        [
+          "QB17",
+          "QB25"
+        ],
+        [
+          "QB24",
+          "QB25"
+        ],
+        [
+          "QB9",
+          "QB17"
+        ],
+        [
+          "QB3",
+          "QB9"
+        ],
+        [
+          "QB16",
+          "QB17"
+        ],
+        [
+          "QB4",
+          "QB10"
+        ],
+        [
+          "QB8",
+          "QB9"
+        ],
+        [
+          "QB34",
+          "QB42"
+        ],
+        [
+          "QB42",
+          "QB48"
+        ],
+        [
+          "QB47",
+          "QB48"
+        ],
+        [
+          "QB48",
+          "QB49"
+        ],
+        [
+          "QB41",
+          "QB47"
+        ],
+        [
+          "QB49",
+          "QB53"
+        ],
+        [
+          "QB52",
+          "QB53"
+        ],
+        [
+          "QB53",
+          "QB54"
+        ],
+        [
+          "QB15",
+          "QB16"
+        ],
+        [
+          "QB20",
+          "QB28"
+        ],
+        [
+          "QB28",
+          "QB29"
+        ]
+      ],
+      "root_physical": "QB26",
+      "tree_height": 6,
+      "native_cz_per_setting": 29,
+      "z_depth": 18,
+      "equatorial_depth_range": [
+        19,
+        19
+      ],
+      "zero_routing_overhead": true,
+      "common_native_prefix_sha256": "ff12828cadbbd3773e639d3764fd531c9413e80d7f7d95d7ba434b0d86ff231d",
+      "calibration_quality": {
+        "selected_irb_cz_fidelity_min_mean": [
+          0.9969763999032568,
+          0.9978800112639356
+        ],
+        "selected_rb_cz_fidelity_min_mean": [
+          0.9887413712687478,
+          0.9939051030527082
+        ],
+        "selected_readout_fidelity_min_mean": [
+          0.9678,
+          0.9839433333333333
+        ],
+        "selected_t1_seconds_min_mean": [
+          2.303921424716982e-05,
+          5.247842347063121e-05
+        ],
+        "selected_t2_seconds_min_mean": [
+          1.6681903022970584e-06,
+          1.8614594836068736e-05
+        ]
+      },
+      "shot_allocation": {
+        "total_shots": 8192,
+        "z_shots": 2732,
+        "shots_per_equatorial_setting": 182,
+        "equatorial_settings": 30,
+        "expected_jobs_for_scalar_shots": 2,
+        "one_sided_95pct_penalty": 0.020283029129788226,
+        "minimum_score_to_certify_exclusive": 0.5202830291297882
+      },
+      "settings": [
+        {
+          "name": "Z",
+          "sign": 1,
+          "depth": 18,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "d7210124f3b5819db5fb61e92bd5516219fc7a8b83909015d676204a4bc319f6"
+        },
+        {
+          "name": "E0",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "901664dd9cf2c35c919df1185e816a212ac102563dec99e193c6b5c1fec1190e"
+        },
+        {
+          "name": "E1",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "dcfbb6d75cd93f6c1427db08ca3942cda037f9ce21c96fe62bcf3a1417d92e89"
+        },
+        {
+          "name": "E2",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "935c44c3f28d5a992b6c1a97385aaf5b45483dfc39143ba04fd03813508d8a64"
+        },
+        {
+          "name": "E3",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "f807d0cd9d29483c96fbf4fce81f165d02b901ec277129434d1175a3def54d18"
+        },
+        {
+          "name": "E4",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "97d5898904b1838dca285480fc1aa182edfa10f9eaef5456823ab4caece39106"
+        },
+        {
+          "name": "E5",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "6a756a12309baf7dc4328e0eff4387af0bda66b000c2c70c300815907e37239b"
+        },
+        {
+          "name": "E6",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "62bbdfeaddae2b28415f34a2d7e60be7f64bdb8ec2e5a0e34e89cc4a19354a06"
+        },
+        {
+          "name": "E7",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "98e1a1b9b7ba88e995ec48643154bc34bbb5482f0082fc18db06619068da5743"
+        },
+        {
+          "name": "E8",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "be8f15f1e5ad5d5c859af6d3ea8404672dfe997de65acf84fd36143727b8cd12"
+        },
+        {
+          "name": "E9",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "a63ffa183744155c091f2ec312712702e12340b513cd6cd2a9a17243d9c057e8"
+        },
+        {
+          "name": "E10",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "9025374210b399370e5d0a4d8a57ed179e66941607826dcc1a6c7fef061ef302"
+        },
+        {
+          "name": "E11",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "303605f8aa7556e5e1c88db6d95015bd8d3b0c03d3413ffa2f59600403dc1672"
+        },
+        {
+          "name": "E12",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "8c1e177c07ad7239cd9f817be1b44fa2912090a9877ccf0311cfe4a349200839"
+        },
+        {
+          "name": "E13",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "d57397781594c7f5ca697f821e90a403947c2d02f3b8457c855c57432733bbcd"
+        },
+        {
+          "name": "E14",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "5e994c8a0b518d706a93df26ad7e633825b0c8185883dd1ea537f2625dd1b0f7"
+        },
+        {
+          "name": "E15",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "7054344cc84eaae89625c7e6a17f857dc913062134bcfef9502ac98c10ebcdf5"
+        },
+        {
+          "name": "E16",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "2f6cd118dab99706f0d4c7bd07ef52f5cd72e4982da8af6ef68d34bdd7927301"
+        },
+        {
+          "name": "E17",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "336a32c365c9d6fe10b2507befa681e7bf6f69c07d97848c43d638d31038f9d3"
+        },
+        {
+          "name": "E18",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "63284af0a1b5377aac329f6e6fac6318f88560e7885d02d1800f002ac4c1f99c"
+        },
+        {
+          "name": "E19",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "ee512295b28c9da049b139314779721a18750ef8bf3cf4e62839f5a52695e73f"
+        },
+        {
+          "name": "E20",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "c7818d9e8439cde3e720c3c9f706eaa38c64273c210bc13d806feab75792ce2c"
+        },
+        {
+          "name": "E21",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "020a317bc3f26957501b627de586678b54cda6da57ba10d5a19fa24a0c1cc43b"
+        },
+        {
+          "name": "E22",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "b6c46eb26bb42cac4de3c7734866e6fce67f107ca449c6f2eeb3d47fa4fa6a30"
+        },
+        {
+          "name": "E23",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "ecbc31cda328c8c0872f92f613473bef24199bebb8fef2623c6fb90cbf45881f"
+        },
+        {
+          "name": "E24",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "af8f4c837d78f5e262d6729901f5dd4ba02eacd5bf568303e5e63f0fadfe0fa0"
+        },
+        {
+          "name": "E25",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "6eea9ed17f663d1f76f95da4a399559fb8351080aa189783ebf8199dc44f7aac"
+        },
+        {
+          "name": "E26",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "fdb121fbac2ad830f05afa5d5165e044322f85e64b2b44c7f283cfff69f5ed94"
+        },
+        {
+          "name": "E27",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "063fb4c9bc5efe893ca6355bcde29febcbce4157fcef62703934a2d1ff581d9e"
+        },
+        {
+          "name": "E28",
+          "sign": 1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "571b7ea16b887b7989cc80af6decf91187aa2a077536e78d5b218eecebb3eaec"
+        },
+        {
+          "name": "E29",
+          "sign": -1,
+          "depth": 19,
+          "native_cz": 29,
+          "swaps": 0,
+          "fingerprint_sha256": "90dfddf68ff634a3c89c1d5613c8ea87d70537a2785d505312ba60a6e97cd077"
+        }
+      ],
+      "cz_applications_at_requested_shots": 237568,
+      "qpy_file": "ghz30_emerald.qpy",
+      "qpy_sha256": "5e720797294fd20440d845a5e31b34400d8a42272f7fb0d22adf7e10f0c8112c"
+    },
+    "40": {
+      "available": true,
+      "physical_mapping_logical_order": [
+        "QB3",
+        "QB4",
+        "QB7",
+        "QB8",
+        "QB9",
+        "QB10",
+        "QB12",
+        "QB13",
+        "QB15",
+        "QB16",
+        "QB17",
+        "QB18",
+        "QB19",
+        "QB20",
+        "QB21",
+        "QB22",
+        "QB24",
+        "QB25",
+        "QB26",
+        "QB28",
+        "QB29",
+        "QB30",
+        "QB31",
+        "QB33",
+        "QB34",
+        "QB38",
+        "QB39",
+        "QB41",
+        "QB42",
+        "QB44",
+        "QB45",
+        "QB46",
+        "QB47",
+        "QB48",
+        "QB49",
+        "QB50",
+        "QB51",
+        "QB52",
+        "QB53",
+        "QB54"
+      ],
+      "tree_edges_physical": [
+        [
+          "QB20",
+          "QB21"
+        ],
+        [
+          "QB13",
+          "QB21"
+        ],
+        [
+          "QB7",
+          "QB13"
+        ],
+        [
+          "QB12",
+          "QB13"
+        ],
+        [
+          "QB19",
+          "QB20"
+        ],
+        [
+          "QB18",
+          "QB19"
+        ],
+        [
+          "QB10",
+          "QB18"
+        ],
+        [
+          "QB18",
+          "QB26"
+        ],
+        [
+          "QB26",
+          "QB34"
+        ],
+        [
+          "QB33",
+          "QB34"
+        ],
+        [
+          "QB25",
+          "QB33"
+        ],
+        [
+          "QB17",
+          "QB25"
+        ],
+        [
+          "QB24",
+          "QB25"
+        ],
+        [
+          "QB9",
+          "QB17"
+        ],
+        [
+          "QB3",
+          "QB9"
+        ],
+        [
+          "QB16",
+          "QB17"
+        ],
+        [
+          "QB4",
+          "QB10"
+        ],
+        [
+          "QB8",
+          "QB9"
+        ],
+        [
+          "QB34",
+          "QB42"
+        ],
+        [
+          "QB42",
+          "QB48"
+        ],
+        [
+          "QB47",
+          "QB48"
+        ],
+        [
+          "QB48",
+          "QB49"
+        ],
+        [
+          "QB41",
+          "QB47"
+        ],
+        [
+          "QB49",
+          "QB53"
+        ],
+        [
+          "QB52",
+          "QB53"
+        ],
+        [
+          "QB53",
+          "QB54"
+        ],
+        [
+          "QB15",
+          "QB16"
+        ],
+        [
+          "QB20",
+          "QB28"
+        ],
+        [
+          "QB28",
+          "QB29"
+        ],
+        [
+          "QB21",
+          "QB22"
+        ],
+        [
+          "QB22",
+          "QB30"
+        ],
+        [
+          "QB30",
+          "QB31"
+        ],
+        [
+          "QB31",
+          "QB39"
+        ],
+        [
+          "QB38",
+          "QB39"
+        ],
+        [
+          "QB38",
+          "QB46"
+        ],
+        [
+          "QB45",
+          "QB46"
+        ],
+        [
+          "QB44",
+          "QB45"
+        ],
+        [
+          "QB44",
+          "QB50"
+        ],
+        [
+          "QB50",
+          "QB51"
+        ]
+      ],
+      "root_physical": "QB21",
+      "tree_height": 10,
+      "native_cz_per_setting": 39,
+      "z_depth": 26,
+      "equatorial_depth_range": [
+        27,
+        27
+      ],
+      "zero_routing_overhead": true,
+      "common_native_prefix_sha256": "d36345c4a82153409f17ccd94575a35ababb09048ca85becd2180c11f48270d7",
+      "calibration_quality": {
+        "selected_irb_cz_fidelity_min_mean": [
+          0.9969675598494753,
+          0.9979402941169755
+        ],
+        "selected_rb_cz_fidelity_min_mean": [
+          0.9887413712687478,
+          0.9942473546145091
+        ],
+        "selected_readout_fidelity_min_mean": [
+          0.9467,
+          0.9839225
+        ],
+        "selected_t1_seconds_min_mean": [
+          2.303921424716982e-05,
+          5.440391214490113e-05
+        ],
+        "selected_t2_seconds_min_mean": [
+          1.6681903022970584e-06,
+          2.099282799256451e-05
+        ]
+      },
+      "shot_allocation": {
+        "total_shots": 8192,
+        "z_shots": 2752,
+        "shots_per_equatorial_setting": 136,
+        "equatorial_settings": 40,
+        "expected_jobs_for_scalar_shots": 2,
+        "one_sided_95pct_penalty": 0.020283336218335512,
+        "minimum_score_to_certify_exclusive": 0.5202833362183356
+      },
+      "settings": [
+        {
+          "name": "Z",
+          "sign": 1,
+          "depth": 26,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "84ffe7ce54a21574df42780d3957477ec8b45c256eedb22b90d9934bff6a9d0a"
+        },
+        {
+          "name": "E0",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "e5d4dc81022470d9fa9999e68742256d50a3052eb9921cf05cae7aac832dc78c"
+        },
+        {
+          "name": "E1",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "5949364791aa418b006238504e897f59a082ef023da3422ed5fc9598a7fba128"
+        },
+        {
+          "name": "E2",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "4b769cda90f63bee9e72755618a6b681bc3a831097b1b39888b30c523677df1d"
+        },
+        {
+          "name": "E3",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "68c269590043e6714bd7a3ecbf3bd10fb1ec9df9e927c921e4b5957754017734"
+        },
+        {
+          "name": "E4",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "143dafe6288d9f7d1c163bd76d137101dd37f2d5e724d37d2b777762a981629d"
+        },
+        {
+          "name": "E5",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "7853d8f34537c547a8f118f72f85c758e16d9bd8449a1863d6288aeefaf65575"
+        },
+        {
+          "name": "E6",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "bddfc6e8cd1c2d3e018bcace599c492716a0e061a1eb20cf738ae821a0814632"
+        },
+        {
+          "name": "E7",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "7a72666071248727ffc05caea7e808ab50acdf856d9b724c452d845fa833a486"
+        },
+        {
+          "name": "E8",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "46c0df3ed94f5f568da55bceb33343966a90d64a6c02f4ad649537c56805f8cd"
+        },
+        {
+          "name": "E9",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "31bc01b755803175fd5750a5d0b94428907db82c9125bc041a5977da33765261"
+        },
+        {
+          "name": "E10",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "29c54ec8f546d5af65eba361df8271b46383bdfe8c9026ed61827ac92405c344"
+        },
+        {
+          "name": "E11",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "45bab12320d0cfebcab6928639b50c74617668d0ef77f8c803d3b6388bb7be5a"
+        },
+        {
+          "name": "E12",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "06e7a83dc2286041e50d671cb51cdbbb1f5f1675227e0a0e4fedee2b1325d0f4"
+        },
+        {
+          "name": "E13",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "30ecd2e01cde58702a8139aa7db0a6b4d6792506953899da1e5d3d9ac2f758a7"
+        },
+        {
+          "name": "E14",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "c514dc96713458e9b5398b75590248944160870d8431abcacd7d03e48a9780b0"
+        },
+        {
+          "name": "E15",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "72299f98e941bdad4bf6b32c85f93765628887b31055e4068f4e82acbe9e57bc"
+        },
+        {
+          "name": "E16",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "4e2fc14c931b4cd685f30fcaffbe8742dc0813b9b33a26009fb61b9ce021e7d7"
+        },
+        {
+          "name": "E17",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "12a2dc3cd71b2381d11a82ff712f9db66f82abb9b3c49843ae9d79abb838582f"
+        },
+        {
+          "name": "E18",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "194318af0e1215c08f8e6e576c26a2c633e4f8f2694452f142786072762d32e7"
+        },
+        {
+          "name": "E19",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "ff25541b1aa9c8fddfa24034de443a5ea801cd2baffc99910c713c1d63ee19b5"
+        },
+        {
+          "name": "E20",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "4f720a2c86e786d31b2c6b47342cbba6da9b9dd8047ba1900d19010f1cfe515d"
+        },
+        {
+          "name": "E21",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "d8ce91abf04249d7c4229987bf3cab08aeb39f93e3228c7eacebaabc86cc1900"
+        },
+        {
+          "name": "E22",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "4ff85026b80c5c09a08c8f73ef27b2418a769d221db4af7727fd6fc3eaf9614e"
+        },
+        {
+          "name": "E23",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "a6a1bc15265112ae2e7c06cbe2de03bb836708d9e8d00bc79247d68120b949ee"
+        },
+        {
+          "name": "E24",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "c63b82de889d5bc191d3642d44d8ef0be5bf0eda4dc1d4db08243aef6a9e092f"
+        },
+        {
+          "name": "E25",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "9bba9685ad926bc0a32ed4ef7aaded4101474cfde56d24dd58b8d67a4965a458"
+        },
+        {
+          "name": "E26",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "ce2efac873060e44104535d7bf3af013203a0d87ee43b53628e87a8b6527f720"
+        },
+        {
+          "name": "E27",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "f9ec0face624f768b03a9c561861ece6ace2d4d11eeb26e7c0d797de895d53d8"
+        },
+        {
+          "name": "E28",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "3608db63d03eeee665c202408428ffa9cebcba6d5bd6f0ea68649eb3fbc911b5"
+        },
+        {
+          "name": "E29",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "36ecfb26051272feb51119b278ada68a9e27b783b05b9a628e2d9e569841e083"
+        },
+        {
+          "name": "E30",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "13f7d9a662b17385abc7910b03e1c1762ffa460672c2bf2e13d6603abf5d7c51"
+        },
+        {
+          "name": "E31",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "b87b251afce6fea635ee645ccc4a77fe7b6172f90c06fc219f50172badfe090d"
+        },
+        {
+          "name": "E32",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "40bd7ce3356c967b04ea596cc9f0c2b83b911464f7579a405d8ea83e23603eb7"
+        },
+        {
+          "name": "E33",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "55005986ca430ee99d8d162da7af2cd2cce4c4d39242ed31a3894da0a9dbec48"
+        },
+        {
+          "name": "E34",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "078350a7f24b84ab86505f7bc293c271d8e92803dd454d5420198cdb0dbc4301"
+        },
+        {
+          "name": "E35",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "1cb7f9d61755b4dbf223ed7e48c65905c6ad4d07c6628f4084f1e0b8aa51bc83"
+        },
+        {
+          "name": "E36",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "25e6381e3526c439bec5541d6dba7c61b26b592df403d12511e24c4879e5dcf9"
+        },
+        {
+          "name": "E37",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "c6e58a88045927c6d305d9ea04111e7142dd17cb24469ad1cd5161fb40b08cc3"
+        },
+        {
+          "name": "E38",
+          "sign": 1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "a9470429866845384c2aec4930d91ffd58a196f9b82a0af199dc1d7bcecef3b6"
+        },
+        {
+          "name": "E39",
+          "sign": -1,
+          "depth": 27,
+          "native_cz": 39,
+          "swaps": 0,
+          "fingerprint_sha256": "e7848b674fa40ac45fb73d279763d4296a31c3626a6a2fd8f3d7552e55a04733"
+        }
+      ],
+      "cz_applications_at_requested_shots": 319488,
+      "qpy_file": "ghz40_emerald.qpy",
+      "qpy_sha256": "bd5ddc5c449ce0d1a1f6564ea9cfeebe1893fba0df47418ff2d0caea236e8e3a"
+    },
+    "54": {
+      "available": false,
+      "reason": "53 active physical qubits"
+    }
+  }
+}

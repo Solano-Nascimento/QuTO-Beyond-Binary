@@ -1,0 +1,49 @@
+{
+  "experiment_id": "ghz10_garnet_tree_pilot_20261212T164842Z_94cdc2b3",
+  "job_id": "01a26b28-26a2-7630-9afc-228dc0dbed4f",
+  "requested_topology": "tree",
+  "actual_submitted_topology": "star",
+  "star_native_circuit_match": true,
+  "tree_native_circuit_match": false,
+  "source_cause": "run_ghz_experiment calls transpile_ghz_measurements without topology; its default is star",
+  "requested_initial_mapping": [
+    "QB9",
+    "QB4",
+    "QB8",
+    "QB5",
+    "QB1",
+    "QB3",
+    "QB13",
+    "QB10",
+    "QB6",
+    "QB2"
+  ],
+  "submitted_initial_mapping": [
+    "QB9",
+    "QB4",
+    "QB8",
+    "QB5",
+    "QB1",
+    "QB3",
+    "QB13",
+    "QB10",
+    "QB6",
+    "QB2"
+  ],
+  "submitted_depth_per_basis": 28,
+  "submitted_native_cz_per_basis": 21,
+  "one_job_only": true,
+  "submitted_final_mapping": [
+    "QB5",
+    "QB14",
+    "QB8",
+    "QB4",
+    "QB1",
+    "QB3",
+    "QB9",
+    "QB10",
+    "QB6",
+    "QB2"
+  ],
+  "classification": "star_baseline"
+}

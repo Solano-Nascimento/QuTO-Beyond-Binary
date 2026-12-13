@@ -1,0 +1,89 @@
+{
+  "experiment_id": "ghz10_garnet_tree_pilot_20261212T164842Z_94cdc2b3",
+  "run_id": 1,
+  "job_id": "01a26b28-26a2-7630-9afc-228dc0dbed4f",
+  "backend": "garnet",
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "result_calibration_set_ids": [
+    "a013d180-1e85-4d9b-a2ff-815de30795a4",
+    "a013d180-1e85-4d9b-a2ff-815de30795a4"
+  ],
+  "calibration_invalid_at_preflight": false,
+  "native_circuit_sha256": "9fa60aa764e3a800421f93dbc30273df83468805bb77c1c0a8107851112a4cf5",
+  "qpu_execution_seconds": 0.777421,
+  "job_parameters": {
+    "max_circuit_duration_over_t2": null,
+    "heralding_mode": "none",
+    "move_gate_validation": "strict",
+    "move_gate_frame_tracking": "full",
+    "active_reset_cycles": null,
+    "dd_mode": "disabled",
+    "dd_strategy": null,
+    "shots": 1024,
+    "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+    "qubit_mapping": null
+  },
+  "timeline": [
+    {
+      "source": "iqm-server",
+      "status": "created",
+      "timestamp": "2026-12-12T16:48:43.170207Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "received",
+      "timestamp": "2026-12-12T16:48:43.249906Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_started",
+      "timestamp": "2026-12-12T16:48:43.274173Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "validation_ended",
+      "timestamp": "2026-12-12T16:48:43.278601Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_started",
+      "timestamp": "2026-12-12T16:48:43.300442Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "compilation_ended",
+      "timestamp": "2026-12-12T16:48:43.374488Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_started",
+      "timestamp": "2026-12-12T16:48:43.438793Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "execution_ended",
+      "timestamp": "2026-12-12T16:48:44.216214Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_started",
+      "timestamp": "2026-12-12T16:48:44.219575Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "post_processing_ended",
+      "timestamp": "2026-12-12T16:48:44.237358Z"
+    },
+    {
+      "source": "iqm-station-control",
+      "status": "ready",
+      "timestamp": "2026-12-12T16:48:44.239205Z"
+    },
+    {
+      "source": "iqm-server",
+      "status": "completed",
+      "timestamp": "2026-12-12T16:48:44.514620Z"
+    }
+  ],
+  "preflight_metadata": "results/processed/ghz/resonance_preflight/garnet_a013d180-1e85-4d9b-a2ff-815de30795a4_metadata.json"
+}

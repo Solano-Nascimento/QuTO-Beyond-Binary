@@ -1,0 +1,115 @@
+{
+  "job_id": "01a26bf1-d502-75c1-a7d3-23d430807106",
+  "status": "completed",
+  "settings": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19"
+  ],
+  "requested_shots_per_circuit": 273,
+  "returned_shots": {
+    "E0": 273,
+    "E1": 273,
+    "E2": 273,
+    "E3": 273,
+    "E4": 273,
+    "E5": 273,
+    "E6": 273,
+    "E7": 273,
+    "E8": 273,
+    "E9": 273,
+    "E10": 273,
+    "E11": 273,
+    "E12": 273,
+    "E13": 273,
+    "E14": 273,
+    "E15": 273,
+    "E16": 273,
+    "E17": 273,
+    "E18": 273,
+    "E19": 273
+  },
+  "result_calibration_set_id": "b578d9a8-71ee-43aa-84aa-603f88a4775f",
+  "heralding_mode": "none",
+  "qpu_execution_seconds": 2.628237,
+  "credits_if_available": {},
+  "timeline": [
+    {
+      "status": "created",
+      "source": "iqm-server",
+      "timestamp": "2026-12-12 20:29:00.546248+00:00"
+    },
+    {
+      "status": "received",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:00.786191+00:00"
+    },
+    {
+      "status": "validation_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:00.882447+00:00"
+    },
+    {
+      "status": "validation_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:00.910786+00:00"
+    },
+    {
+      "status": "compilation_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:00.969914+00:00"
+    },
+    {
+      "status": "compilation_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:01.530568+00:00"
+    },
+    {
+      "status": "execution_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:01.857763+00:00"
+    },
+    {
+      "status": "execution_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:04.486000+00:00"
+    },
+    {
+      "status": "post_processing_started",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:04.487930+00:00"
+    },
+    {
+      "status": "post_processing_ended",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:04.546054+00:00"
+    },
+    {
+      "status": "ready",
+      "source": "iqm-station-control",
+      "timestamp": "2026-12-12 20:29:04.547538+00:00"
+    },
+    {
+      "status": "completed",
+      "source": "iqm-server",
+      "timestamp": "2026-12-12 20:29:04.886063+00:00"
+    }
+  ]
+}

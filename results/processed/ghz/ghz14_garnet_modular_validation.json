@@ -1,0 +1,270 @@
+{
+  "data_origin": "archived_hardware_counts_only",
+  "source_commit": "83529eeeb8feeb7d10d8eb6f7cbca38855caba4c",
+  "n_qubits": 14,
+  "k": 14,
+  "ordered_settings": [
+    "Z",
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13"
+  ],
+  "physical_layout_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    18
+  ],
+  "calibration_set_id": "a013d180-1e85-4d9b-a2ff-815de30795a4",
+  "preparation_fingerprint": "e90c206364f7ad37",
+  "circuit_fingerprints": {
+    "Z": "a6b4292d7b556b31",
+    "E0": "e6d138fa8f639b52",
+    "E1": "172fd7a7698f5afa",
+    "E2": "fffae7102f1a796a",
+    "E3": "45449ff55e7df478",
+    "E4": "1e2e768561ea92ee",
+    "E5": "fdcca0ef1438a3bd",
+    "E6": "553d708df003125d",
+    "E7": "e428dbd78cb8e241",
+    "E8": "aaebd745d49d7dcf",
+    "E9": "e5556b888c6ac94c",
+    "E10": "e3151c4f2a1fb6db",
+    "E11": "f0e32c0bfdbfb93e",
+    "E12": "ad139aa8b6f45ae1",
+    "E13": "560ab6d163c696dc"
+  },
+  "per_job_result_calibration_available": false,
+  "fingerprint_scope": "manifest and dry-run consistency; no raw QPY or provider payload archived",
+  "job_ids": [
+    "01a26c38-bc9d-73c4-a7de-f903c0718a71",
+    "01a26c38-bdf5-70f0-a112-1db18821e18f",
+    "01a26c48-0b3f-72cd-8d5d-d8c166a17be2",
+    "01a26c48-0c67-748a-b33c-3e4825c9ae50",
+    "01a26c48-0f80-73ca-8df5-247999a99d4e",
+    "01a26c48-106b-700a-90ee-8e786c679b3b",
+    "01a26c48-11f2-7701-8180-a873ef101c79",
+    "01a26c48-12dd-71c8-92c0-8e7f640881a1",
+    "01a26c48-13fe-758c-b02e-250992a11de1",
+    "01a26c48-14b4-750f-b0f3-254c160e8bf6",
+    "01a26c48-15bb-7402-b0d1-68cbc810a680",
+    "01a26c48-1680-7700-8699-3166ab64c0d3",
+    "01a26c48-17cf-72ef-b362-649983121225",
+    "01a26c48-188a-72d2-9dae-0ba055680aae",
+    "01a26c48-19ab-712b-add3-28eca49cfc67",
+    "01a26c48-1afd-743d-b66a-ca03b7a0f73b",
+    "01a26c48-1c00-7083-8238-b1999f0df120",
+    "01a26c48-1cc1-73fb-9f11-5a9674c80bd9",
+    "01a26c48-1dfe-7410-a711-9df070737a58",
+    "01a26c48-1eaf-7541-9a89-938547acba21"
+  ],
+  "ten_runs": {
+    "runs": 10,
+    "shots": 81920,
+    "mean_score": 0.5687620468843017,
+    "sample_sd_score": 0.011780408900433657,
+    "absolute_margin_above_half": 0.06876204688430165,
+    "standardized_margin": 5.836983033905589,
+    "pooled_p_z": 0.6296120058565153,
+    "pooled_score": 0.5687620468843015,
+    "pooled_direct_95pct_penalty": 0.0064140569897673805,
+    "pooled_direct_95pct_lower": 0.5623479898945342,
+    "certified_runs": 10
+  },
+  "nine_followups_only": {
+    "runs": 9,
+    "shots": 73728,
+    "mean_score": 0.5687763946914752,
+    "sample_sd_score": 0.012494917853828546,
+    "absolute_margin_above_half": 0.06877639469147523,
+    "standardized_margin": 5.504349488012166,
+    "pooled_p_z": 0.6293313811615422,
+    "pooled_score": 0.5687763946914752,
+    "pooled_direct_95pct_penalty": 0.0067610097099294105,
+    "pooled_direct_95pct_lower": 0.5620153849815458,
+    "certified_runs": 9
+  },
+  "runs": [
+    {
+      "sequence": 1,
+      "source_archive": "results/raw/ghz14_garnet_modular_pilot_20261213-024606",
+      "source_rep": 0,
+      "job_ids": [
+        "01a26c38-bc9d-73c4-a7de-f903c0718a71",
+        "01a26c38-bdf5-70f0-a112-1db18821e18f"
+      ],
+      "p_z": 0.6321376281112738,
+      "coherence_filter": 0.5051282051282051,
+      "residue_correction_d": 0.0,
+      "score": 0.5686329166197395,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5483498874899513,
+      "certified": true
+    },
+    {
+      "sequence": 2,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 0,
+      "job_ids": [
+        "01a26c48-0b3f-72cd-8d5d-d8c166a17be2",
+        "01a26c48-0c67-748a-b33c-3e4825c9ae50"
+      ],
+      "p_z": 0.6467789165446559,
+      "coherence_filter": 0.5267399267399268,
+      "residue_correction_d": 0.0,
+      "score": 0.5867594216422913,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5664763925125031,
+      "certified": true
+    },
+    {
+      "sequence": 3,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 1,
+      "job_ids": [
+        "01a26c48-0f80-73ca-8df5-247999a99d4e",
+        "01a26c48-106b-700a-90ee-8e786c679b3b"
+      ],
+      "p_z": 0.6383601756954612,
+      "coherence_filter": 0.5131868131868131,
+      "residue_correction_d": 0.0,
+      "score": 0.5757734944411372,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.555490465311349,
+      "certified": true
+    },
+    {
+      "sequence": 4,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 2,
+      "job_ids": [
+        "01a26c48-11f2-7701-8180-a873ef101c79",
+        "01a26c48-12dd-71c8-92c0-8e7f640881a1"
+      ],
+      "p_z": 0.6255490483162518,
+      "coherence_filter": 0.5139194139194139,
+      "residue_correction_d": 0.0,
+      "score": 0.5697342311178328,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5494512019880446,
+      "certified": true
+    },
+    {
+      "sequence": 5,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 3,
+      "job_ids": [
+        "01a26c48-13fe-758c-b02e-250992a11de1",
+        "01a26c48-14b4-750f-b0f3-254c160e8bf6"
+      ],
+      "p_z": 0.637628111273792,
+      "coherence_filter": 0.4864468864468864,
+      "residue_correction_d": 0.0,
+      "score": 0.5620374988603392,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.541754469730551,
+      "certified": true
+    },
+    {
+      "sequence": 6,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 4,
+      "job_ids": [
+        "01a26c48-15bb-7402-b0d1-68cbc810a680",
+        "01a26c48-1680-7700-8699-3166ab64c0d3"
+      ],
+      "p_z": 0.6372620790629575,
+      "coherence_filter": 0.5157509157509157,
+      "residue_correction_d": 0.0,
+      "score": 0.5765064974069366,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5562234682771484,
+      "certified": true
+    },
+    {
+      "sequence": 7,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 5,
+      "job_ids": [
+        "01a26c48-17cf-72ef-b362-649983121225",
+        "01a26c48-188a-72d2-9dae-0ba055680aae"
+      ],
+      "p_z": 0.612371888726208,
+      "coherence_filter": 0.5164835164835164,
+      "residue_correction_d": 0.0,
+      "score": 0.5644277026048622,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.544144673475074,
+      "certified": true
+    },
+    {
+      "sequence": 8,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 6,
+      "job_ids": [
+        "01a26c48-19ab-712b-add3-28eca49cfc67",
+        "01a26c48-1afd-743d-b66a-ca03b7a0f73b"
+      ],
+      "p_z": 0.609809663250366,
+      "coherence_filter": 0.49084249084249076,
+      "residue_correction_d": 0.0,
+      "score": 0.5503260770464284,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5300430479166403,
+      "certified": true
+    },
+    {
+      "sequence": 9,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 7,
+      "job_ids": [
+        "01a26c48-1c00-7083-8238-b1999f0df120",
+        "01a26c48-1cc1-73fb-9f11-5a9674c80bd9"
+      ],
+      "p_z": 0.6160322108345534,
+      "coherence_filter": 0.48901098901098894,
+      "residue_correction_d": 0.0,
+      "score": 0.5525215999227712,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.532238570792983,
+      "certified": true
+    },
+    {
+      "sequence": 10,
+      "source_archive": "results/raw/ghz14_garnet_modular_9reps_20261213-030301",
+      "source_rep": 8,
+      "job_ids": [
+        "01a26c48-1dfe-7410-a711-9df070737a58",
+        "01a26c48-1eaf-7541-9a89-938547acba21"
+      ],
+      "p_z": 0.640190336749634,
+      "coherence_filter": 0.5216117216117215,
+      "residue_correction_d": 0.0,
+      "score": 0.5809010291806778,
+      "direct_95pct_penalty": 0.02028302912978823,
+      "direct_95pct_lower": 0.5606180000508896,
+      "certified": true
+    }
+  ]
+}
