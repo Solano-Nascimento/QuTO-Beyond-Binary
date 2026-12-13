@@ -1,15 +1,16 @@
 # Experiment index
 
-**13 Dec 2026 | [Current cluster handoff](research/GARNET_CLUSTER.md#resume-here)** | Garnet Cluster-15 passed (half-credit lower 0.518218). Cluster-16 completed, inconclusive (0.481597). Both used ten fresh jobs. Do not rerun confirm16. Next review the proof and screen alternative 16-site paths offline.
+[Official Part 2 table](../submission/PART_2.csv) · [Offline reproduction](../notebooks/part2_resonance.ipynb) · [Methods and limitations](../submission/PART_2_RESONANCE.md)
 
-> **13 December 2026** · Integrated evidence through `be12ede` (PR #15). See the [experiment review and next steps](team/EXPERIMENT_PLAN.md) for pilot decisions and proposed shot budgets.
+Ten Part 2 rows use 90 distinct jobs. Emerald Cluster-21 is the largest certified register. The four-target Garnet series shares ten jobs across the four basis rows.
 
 ## Confirmation series
 
 | State / device | Repetitions / shots | Evidence |
 |---|---|---|
 | Cluster-15 Garnet | 10 / 81,920 | [Half-credit confirmation](../results/raw/garnet_confirm15_20261213-051104/scores.json) |
-| Cluster-14 Garnet | 10 / 81,920 | [New confirmation](research/GARNET_CLUSTER.md#hardware-findings) · pilot excluded · both scores pass · outside current submission CSV |
+| Cluster-21 Emerald | 10 / 81,920 | [Fresh QB16 series](../results/raw/cluster_confirmation/emerald21_v2_c4624b70) · half-credit lower 0.512957 · prior series excluded |
+| GHZ-10 basis Garnet | 10 / 81,920 total | [Four targets](../results/raw/ghz/orthogonal_garnet_07812df3/ghz10) · shared jobs · simultaneous limits · pilot excluded |
 | GHZ-5 LAGRANGE | 10 / 20,480 | [result row](../results/processed/ghz/ghz5_lagrange_10runs_20261212T143834Z_ad2d80a0_part1.csv); [offline GHZ notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) |
 | GHZ-5 tomography LAGRANGE | 10 / 1,244,160 | [Fresh jobs](../results/raw/ghz/ghz5_tomography_confirmation) · [Paired analysis](../notebooks/ghz5_tomography_confirmation.ipynb) · Pilot excluded |
 | Cluster-5 LAGRANGE | 10 / 40,960 | [pilot](../results/raw/cluster5_lagrange_pilot_20261213-041730); [follow-ups](../results/raw/cluster5_lagrange_9reps_20261213-041920); [per-run statistics](../results/processed/lagrange/cluster5_runs.csv) |
@@ -25,7 +26,13 @@
 | GHZ-5 Mermin | 10 / 81,920 | [Dedicated test](../submission/MERMIN.md) · [Notebook](../notebooks/ghz5_mermin.ipynb) · Six QB5 context flags limit interpretation |
 | GHZ-5 error controls | 10 / 194,560 | [Matched controls](../submission/LAGRANGE_ERRORS.md) · [Notebook](../notebooks/lagrange_error_study.ipynb) · Dominant cause unresolved |
 
+## Excluded from the official table
+
+**Cluster-14 Garnet.** The [team report](research/GARNET_CLUSTER.md#hardware-findings) lists a positive ten-job result, but `results/raw/garnet_confirm14_20261213-044811/` is absent from the integrated repository. Keep this result unverified pending raw records.
+
 ## Inconclusive confirmation series
+
+[Cluster-22 Emerald](../results/raw/cluster_confirmation/emerald22_qb8_c4624b70/summary.json) · QB8 extension, ten fresh jobs, 81,920 shots. Half-credit mean 0.505334 and pooled lower 0.496782. The [matched QB15/QB8 screen](../results/raw/cluster_batches/cluster22_matched_c4624b70) was excluded.
 
 [Cluster-16 Garnet](../results/raw/garnet_confirm16_20261213-051420/scores.json) | 13 Dec, ten jobs, 81,920 shots. Original lower 0.445598, half credit 0.481597. Exclude from certified rows.
 
@@ -34,9 +41,9 @@
 ### Garnet cluster comparison · 13 December 2026
 
 
-[Follow-up log and reproduction commands](research/GARNET_CLUSTER.md) · 15 additional jobs covering confirmation, layouts, CZ layers and sampled stabilizers. The following table covers only the initial pilot.
+[Matched 15/16/17 screen](../results/raw/garnet_scale15_16_17_20261213-053253) · one job, 24,576 shots. The 15-site control passed, while both larger candidates were inconclusive. The 16-site candidate used a different path from the completed ten-job series.
 
-[One job](../results/raw/cluster_garnet_20261213-042712) · [Scores](../results/raw/cluster_garnet_20261213-042712/scores.json) · 24,576 shots. The three scores reuse the same two fixed bases per size. Each cell gives score / pointwise one-sided 95% lower limit.
+The earlier 14/17/19 pilot below is transcribed from the [team report](research/GARNET_CLUSTER.md). The source folder is absent. Each cell gives score / pointwise one-sided 95% lower limit.
 
 | Sites | Original | Packing | Half credit |
 |---|---:|---:|---:|
@@ -44,7 +51,7 @@
 | 17 | 0.35449 / 0.32745 | 0.38825 / 0.36120 | 0.40381 / 0.37676 |
 | 19 (primary) | 0.26147 / 0.23443 | 0.30890 / 0.28185 | 0.33081 / 0.30377 |
 
-The primary target was inconclusive. The 14-site secondary result motivates independent replication. At 17 and 19 sites the three most frequently failed checks are centered on QB7, QB12 and QB11 (9.28–10.91%). Each check also measures neighbors. This cannot identify an individual faulty qubit. Compare alternative 17-site paths at fixed depth before adding gates.
+The primary target was inconclusive. The subsequent 14-site report awaits raw archive verification. At 17 and 19 sites the three most frequently failed checks are centered on QB7, QB12 and QB11 (9.28–10.91%). Each check also measures neighbors. This cannot identify an individual faulty qubit. Compare alternative 17-site paths at fixed depth before adding gates.
 
 The [half-credit proof](research/CLUSTER_PACKING.md) applies to these fixed settings. [Random stabilizer sampling](research/CLUSTER_SCALING.md) and [redundancy and scheduling comparisons](research/CLUSTER_TRADEOFF.md) remain simulation studies. Evaluate sampled stabilizers separately at equal shot budget. Compare both fixed-setting scores on every scheduling variant. Validate any redundant readout on known patterns before interpreting decoded data.
 

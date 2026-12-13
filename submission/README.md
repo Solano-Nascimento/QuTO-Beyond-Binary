@@ -6,7 +6,7 @@
 
 [Tomography confirmation](PART_1_LAGRANGE.md) uses ten fresh acquisitions. The exploratory pilot is excluded.
 
-The [Part 1](part1.ipynb) and [Part 2](part2.ipynb) independent checks reproduce the original six witness rows. Use the team tables for the form.
+Use the uppercase CSVs for the form. The [compact Part 2 check](part2.ipynb) and [full notebook](../notebooks/part2_resonance.ipynb) reproduce ten rows from 90 distinct jobs. Lowercase CSVs are historical.
 
 | Deliverable | Status / next action |
 |---|---|

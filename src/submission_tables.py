@@ -65,6 +65,9 @@ def records(part):
             runs = report["runs"]
             yield (f"GHZ-{n}", [r["score"] for r in runs], report["ten_runs"]["pooled_direct_95pct_lower"],
                    [job for r in runs for job in r["job_ids"]])
+        from src.garnet_cluster_audit import audit as garnet_audit
+        ids, stats = garnet_audit(15)
+        yield "Cluster-15", stats["scores"], stats["pooled_lower95"], ids
         dest = cluster_confirm.DEST
         scores = cluster_confirm.audit(dest, cluster_confirm.protocol())
         summary = cluster_confirm.summarize(scores)
@@ -131,7 +134,9 @@ def build(part):
                 details += ". Separate Z/X controls only, no tomography-wide attribution (LAGRANGE_ERRORS.md)"
         if part == 2:
             details = BASE + "part2_resonance.ipynb"
-            if name == "Cluster-21":
+            if name == "Cluster-15":
+                method = "Half-credit stabilizer witness (parallel CZ, IQM Garnet)"
+            elif name == "Cluster-21":
                 method = "Half-credit stabilizer witness (parallel CZ, IQM Emerald)"
             elif name == "Cluster-20":
                 method += " (parallel CZ, IQM Emerald)"
