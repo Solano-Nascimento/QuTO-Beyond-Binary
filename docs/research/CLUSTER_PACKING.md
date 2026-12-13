@@ -147,3 +147,24 @@ python -m src.cluster_scale_series --series-dir results/raw/cluster_confirmation
 The two fixed depth-5 circuits each use 20 CZ and zero swaps. The preparation SHA-256 is `da3b72fccd49e665b8ee65a3b46f2d8d2173180ac7129b64143d96deeb54300a`. Nine sequential jobs remain (73,728 shots). Verify operator handoff, replacement rationale, pending jobs, device limits, account and cost before requesting spending approval. The old archive contains a sixth ID without a local result. Its status cannot be inferred. Exclude all original jobs and the screening pilot. An outcome-dependent restart would compromise confirmatory interpretation.
 
 Keep all ten replacement runs. Test the half-credit mean minus sqrt(ln(20)/(4096 × 10)) strictly above 0.5, then test two-color under the same rule. Report sample SD, (mean − 0.5)/SD when defined, and individual lower-limit passes. No submission row at this stage. On interruption inspect the saved intent and provider history. Use collection only for known IDs. Never retry an uncertain dispatch.
+
+### Fresh Emerald Cluster-21 confirmation on c4624b70
+
+The old calibration expired. Both earlier series stay separate, including the unresolved original job 06. Neither contributes observations to this new series. Their replacement rationale remains unknown. Preserve this history when interpreting any future confirmation.
+
+[Live preflight manifest](../../results/processed/emerald21_v2_c4624b70.json) · [Native instructions](../../results/processed/emerald21_v2_c4624b70.native.json)
+
+Two live checks agreed on the fixed 21-site path, 20 CZ edges, depth 5, no swaps and the two 21-bit measurement maps. The only instruction difference from the previous design was PRX angle rounding by 2⁻⁵² radians. The fresh hashes are pinned exactly. No extra screening pilot is planned. Calibration changes can still change physical performance.
+
+Use the v2 notebook in a clean LAGRANGE kernel, then verify the saved protocol before any spending decision.
+
+```python
+from src import cluster21_fresh as f
+assert f.preflight(emerald_v2) == f.read(f.MANIFEST)
+```
+
+Ten fresh independent jobs each contain both colors at 4,096 shots each. Retain all outcomes. Half-credit passes if the ten-job mean exceeds 0.5085520754767375. Test two-color second only after that pass. Report each score, sample SD, challenge margin, pooled lower limit and individual passes. No mitigation or outcome-based stopping.
+
+Dashboard limits of 100 circuits, 20,000 shots per circuit and 2,000,000 total cover this 81,920-shot design. For planning only, the [earlier Emerald GHZ acquisition](../../results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) took 7.216939 QPU seconds for 8,192 shots across two jobs. Scaling by shots gives 72.17 seconds or 54.13 credits at 0.75 credits/s. Circuit, calibration, billing and job overhead differ. This is neither a quote nor an upper bound.
+
+No dispatch from this preflight. Require verified account balance, project job history and exclusive handoff, a spending limit and explicit authorization. Before each job revalidate the calibration and exact fingerprints. Persist intent before dispatch and ID immediately afterward. Stop on ambiguity, duplicate, resource or metadata mismatch without retrying.
