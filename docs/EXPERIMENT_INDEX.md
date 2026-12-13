@@ -11,12 +11,12 @@ Ten Part 2 rows use 90 distinct jobs. Emerald Cluster-21 is the largest certifie
 | Cluster-15 Garnet | 10 / 81,920 | [Half-credit confirmation](../results/raw/garnet_confirm15_20261213-051104/scores.json) |
 | Cluster-21 Emerald | 10 / 81,920 | [Fresh QB16 series](../results/raw/cluster_confirmation/emerald21_v2_c4624b70) · half-credit lower 0.512957 · prior series excluded |
 | GHZ-10 basis Garnet | 10 / 81,920 total | [Four targets](../results/raw/ghz/orthogonal_garnet_07812df3/ghz10) · shared jobs · simultaneous limits · pilot excluded |
-| GHZ-5 LAGRANGE | 10 / 20,480 | [result row](../results/processed/ghz/ghz5_lagrange_10runs_20261212T143834Z_ad2d80a0_part1.csv); [offline GHZ notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) |
+| GHZ-5 LAGRANGE | 10 / 20,480 | [result row](../results/processed/ghz/ghz5_lagrange_10runs_20261212T143834Z_ad2d80a0_part1.csv); [offline GHZ notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb) |
 | GHZ-5 tomography LAGRANGE | 10 / 1,244,160 | [Fresh jobs](../results/raw/ghz/ghz5_tomography_confirmation) · [Paired analysis](../notebooks/ghz5_tomography_confirmation.ipynb) · Pilot excluded |
 | Cluster-5 LAGRANGE | 10 / 40,960 | [pilot](../results/raw/cluster5_lagrange_pilot_20261213-041730); [follow-ups](../results/raw/cluster5_lagrange_9reps_20261213-041920); [per-run statistics](../results/processed/lagrange/cluster5_runs.csv) |
-| GHZ-10 Garnet | 10 / 20,480 | [summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_summary.json); [notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz_submission_reproduction.ipynb) |
-| GHZ-13 Garnet | 10 / 81,920 | [summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz13_garnet_modular_10runs_summary.json); [analysis](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/notebooks/ghz13_modular_10run_analysis.ipynb) |
-| GHZ-14 Garnet | 10 / 81,920 | [pilot](../results/raw/ghz14_garnet_modular_pilot_20261213-024606); [follow-ups](../results/raw/ghz14_garnet_modular_9reps_20261213-030301); [validation](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/processed/ghz/ghz14_garnet_modular_validation.json) |
+| GHZ-10 Garnet | 10 / 20,480 | [summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/results/processed/ghz/ghz10_garnet_tree_10runs_20261212T170123Z_ea3ab771_summary.json); [notebook](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz_submission_reproduction.ipynb) |
+| GHZ-13 Garnet | 10 / 81,920 | [summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/results/processed/ghz/ghz13_garnet_modular_10runs_summary.json); [analysis](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/notebooks/ghz13_modular_10run_analysis.ipynb) |
+| GHZ-14 Garnet | 10 / 81,920 | [pilot](../results/raw/ghz14_garnet_modular_pilot_20261213-024606); [follow-ups](../results/raw/ghz14_garnet_modular_9reps_20261213-030301); [validation](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/results/processed/ghz/ghz14_garnet_modular_validation.json) |
 | Cluster-20 Emerald | 10 / 81,920 | [raw runs](../results/raw/cluster_confirmation/emerald20_v1); [summary](../results/raw/cluster_confirmation/emerald20_v1/summary.json) |
 
 ## Separate LAGRANGE studies
@@ -61,7 +61,7 @@ The [half-credit proof](research/CLUSTER_PACKING.md) applies to these fixed sett
 |---|---|
 | GHZ-5 tomography LAGRANGE | [Single 124,416-shot pilot](../results/processed/ghz/tomography_512/report.md) excluded from the ten fresh jobs |
 | GHZ-15 Garnet | Not certified at individual 95% rule; [raw pilot](../results/raw/ghz15_garnet_modular_pilot_20261213-022850) |
-| GHZ-20 Emerald | Not certified; [pilot summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/ccc6d5cfa194f7b954f9cd75147f17cc202c22e2/results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) |
+| GHZ-20 Emerald | Not certified; [pilot summary](https://github.com/Solano-Nascimento/QuTO-Beyond-Binary/blob/feature/ghz/results/raw/ghz/ghz20_emerald_modular_pilot_20261212T202812Z_104b3c03/summary.json) |
 | Cluster-5/10/15 Emerald | Exploratory single repetitions; [pilot descriptions](research/README_CLUSTER.md) |
 | Cluster-17/20 Emerald | Exploratory pilots; [archive](../results/raw/cluster_batches/526acd86de6542ccb531951541e0c2c1) |
 | Cluster-20/21 Emerald | [QB16 pilot](../results/raw/cluster_batches/emerald20_21_v1) · 16,384 shots excluded from confirmation · [witness and offline comparisons](research/CLUSTER_PACKING.md) |

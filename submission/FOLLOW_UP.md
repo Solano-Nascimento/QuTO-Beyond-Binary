@@ -27,9 +27,7 @@ matrix to ideal Z and X distributions explains the measured loss. This
 sensitivity check assumes transferable classical errors. It cannot isolate
 coherent cancellation, drift, crosstalk or individual gate infidelity.
 
-38 circuits × 10 blocks = 194,560 shots, ten proposed jobs, roughly
-82–85 execution seconds extrapolating historical throughput. Reprice
-after scheduling and require separate authorization.
+The ten completed jobs used 38 circuits × 512 shots × 10 blocks = 194,560 shots.
 
 ## Garnet GHZ basis · completed
 
@@ -40,7 +38,7 @@ The [GHZ-10 matched series](PART_2_RESONANCE.md#four-ghz-targets-on-the-same-ten
 [All 66 generators](emerald_generators.csv) use the measured parity of
 X_i with the neighboring Z bits on the linear path, q0 rightmost.
 Generator indices start at zero. The 20-qubit rows pool ten fresh
-confirmation runs. The 22/24 rows use one exploratory paired batch.
+confirmation runs. The 22/24 rows use one exploratory paired batch. They exclude the [later Cluster-21 and Cluster-22 series](PART_2_RESONANCE.md#what-scales-and-where-it-stops).
 Wilson intervals are marginal shot-only 95% intervals, without correction
 for inspection of many generators, within-shot dependence or drift.
 
